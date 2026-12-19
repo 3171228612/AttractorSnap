@@ -1,0 +1,43 @@
+B  n=5  train len 512
+   length   512: variable answers 1.0000 0.9998 1.0000 1.0000 1.0000   sequences all correct 1.00 1.00 1.00 1.00 1.00   horizon 512 512 512 512 512   register answers 1.000 1.000 1.000 1.000 1.000
+   length  2048: variable answers 0.9998 0.9975 0.9995 0.9920 0.9988   sequences all correct 0.98 0.88 0.97 0.67 0.92   horizon 2048 2048 2048 1024 2048   register answers 1.000 0.999 1.000 0.999 1.000
+   length  8192: variable answers 0.9985 0.9968 0.9995 0.9647 0.9971   sequences all correct 0.81 0.61 0.91 0.09 0.73   horizon 8192 8192 8192 1024 8192   register answers 0.999 0.999 1.000 1.000 0.999
+   length 32768: variable answers 0.9986 0.9982 0.9994 0.9639 0.9953   sequences all correct 0.62 0.50 0.75 0.00 0.38   horizon 10240 32768 32768 1024 2048   register answers 0.999 0.998 1.000 1.000 1.000
+L2048  n=3  train len 2048
+   length   128: variable answers 1.0000 1.0000 1.0000   sequences all correct 1.00 1.00 1.00   horizon 128 128 128   register answers 1.000 1.000 1.000
+   length   512: variable answers 1.0000 1.0000 1.0000   sequences all correct 1.00 1.00 1.00   horizon 512 512 512   register answers 1.000 1.000 1.000
+   length  2048: variable answers 1.0000 1.0000 1.0000   sequences all correct 1.00 1.00 1.00   horizon 2048 2048 2048   register answers 1.000 1.000 1.000
+   length  8192: variable answers 1.0000 1.0000 1.0000   sequences all correct 1.00 1.00 1.00   horizon 8192 8192 8192   register answers 1.000 1.000 1.000
+   length 32768: variable answers 1.0000 1.0000 1.0000   sequences all correct 1.00 1.00 1.00   horizon 32768 32768 32768   register answers 1.000 1.000 1.000
+L512  n=3  train len 512
+   length   128: variable answers 1.0000 1.0000 1.0000   sequences all correct 1.00 1.00 1.00   horizon 128 128 128   register answers 1.000 1.000 1.000
+   length   512: variable answers 1.0000 1.0000 1.0000   sequences all correct 1.00 1.00 1.00   horizon 512 512 512   register answers 1.000 1.000 1.000
+   length  2048: variable answers 1.0000 1.0000 1.0000   sequences all correct 1.00 1.00 1.00   horizon 2048 2048 2048   register answers 1.000 1.000 1.000
+   length  8192: variable answers 1.0000 1.0000 1.0000   sequences all correct 1.00 1.00 1.00   horizon 8192 8192 8192   register answers 1.000 1.000 1.000
+   length 32768: variable answers 1.0000 1.0000 1.0000   sequences all correct 1.00 1.00 1.00   horizon 32768 32768 32768   register answers 1.000 1.000 1.000
+S2048  n=3  train len 2048
+   length   128: variable answers 1.0000 1.0000 1.0000   sequences all correct 1.00 1.00 1.00   horizon 128 128 128   register answers 1.000 1.000 1.000
+   length   512: variable answers 1.0000 1.0000 1.0000   sequences all correct 1.00 1.00 1.00   horizon 512 512 512   register answers 1.000 1.000 1.000
+   length  2048: variable answers 1.0000 1.0000 1.0000   sequences all correct 1.00 1.00 1.00   horizon 2048 2048 2048   register answers 1.000 1.000 1.000
+   length  8192: variable answers 1.0000 1.0000 1.0000   sequences all correct 1.00 1.00 1.00   horizon 8192 8192 8192   register answers 1.000 1.000 1.000
+S512  n=3  train len 512
+   length   128: variable answers 1.0000 1.0000 1.0000   sequences all correct 1.00 1.00 1.00   horizon 128 128 128   register answers 1.000 1.000 1.000
+   length   512: variable answers 1.0000 1.0000 1.0000   sequences all correct 1.00 1.00 1.00   horizon 512 512 512   register answers 1.000 1.000 1.000
+   length  2048: variable answers 1.0000 1.0000 1.0000   sequences all correct 1.00 1.00 1.00   horizon 2048 2048 2048   register answers 1.000 1.000 1.000
+   length  8192: variable answers 0.9998 0.9996 1.0000   sequences all correct 0.92 0.84 1.00   horizon 8192 8192 8192   register answers 1.000 1.000 1.000
+lstm  n=3  train len 128
+   length   128: variable answers 1.0000 1.0000 0.9998   sequences all correct 1.00 1.00 1.00   horizon 128 128 128   register answers 1.000 1.000 0.999
+   length   512: variable answers 1.0000 0.9999 1.0000   sequences all correct 1.00 1.00 1.00   horizon 512 512 512   register answers 0.999 0.994 0.995
+   length  2048: variable answers 1.0000 1.0000 1.0000   sequences all correct 1.00 1.00 1.00   horizon 2048 2048 2048   register answers 0.996 0.988 0.994
+   length  8192: variable answers 1.0000 1.0000 1.0000   sequences all correct 1.00 1.00 1.00   horizon 8192 8192 8192   register answers 0.996 0.987 0.991
+   length 32768: variable answers 1.0000 1.0000 1.0000   sequences all correct 0.94 1.00 1.00   horizon 32768 32768 32768   register answers 0.995 0.986 0.992
+lstmB  n=3  train len 512
+   length   512: variable answers 0.9939 0.7740 0.7146   sequences all correct 0.91 0.02 0.02   horizon 512 0 0   register answers 0.607 0.597 0.605
+   length  2048: variable answers 0.9923 0.7730 0.7219   sequences all correct 0.67 0.00 0.00   horizon 2048 0 0   register answers 0.248 0.258 0.248
+   length  8192: variable answers 0.9905 0.7502 0.7030   sequences all correct 0.11 0.00 0.00   horizon 0 0 0   register answers 0.180 0.163 0.161
+   length 32768: variable answers 0.9884 0.7608 0.7060   sequences all correct 0.00 0.00 0.00   horizon 1024 0 0   register answers 0.132 0.138 0.145
+none  n=5  train len 128
+   length   128: variable answers 1.0000 1.0000 1.0000 1.0000 1.0000   sequences all correct 1.00 1.00 1.00 1.00 1.00   horizon 128 128 128 128 128   register answers 1.000 1.000 1.000 1.000 1.000
+   length   512: variable answers 0.9197 0.9836 0.7760 0.9781 0.9996   sequences all correct 0.02 0.50 0.00 0.38 0.97   horizon 256 256 0 256 512   register answers 0.983 1.000 0.991 1.000 1.000
+   length  2048: variable answers 0.6917 0.5746 0.3402 0.8016 0.9963   sequences all correct 0.00 0.00 0.00 0.00 0.56   horizon 256 256 0 256 2048   register answers 0.923 1.000 0.963 1.000 0.999
+   length  8192: variable answers 0.6292 0.3979 0.1905 0.7678 0.9957   sequences all correct 0.00 0.00 0.00 0.00 0.36   horizon 256 256 0 256 8192   register answers 0.896 0.999 0.939 1.000 0.998

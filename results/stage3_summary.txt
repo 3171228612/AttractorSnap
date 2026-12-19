@@ -1,0 +1,35 @@
+== none  (n=3)
+  seed 0: 1-128 1.000  129-512 0.325  513-2048 0.266  perfect@2048 0.00  perfect@8192 0.00  angle err 0.68 deg  |pole| 0.9955  | other test K: K=16 perfect 0.00, K=64 perfect 0.00
+           noise r -> acc 65-128: 0.05:1.00, 0.1:1.00, 0.2:1.00, 0.5:1.00, 1.0:1.00
+  seed 1: 1-128 1.000  129-512 0.312  513-2048 0.306  perfect@2048 0.00  perfect@8192 0.00  angle err 0.75 deg  |pole| 0.9945  | other test K: K=16 perfect 0.00, K=64 perfect 0.00
+           noise r -> acc 65-128: 0.05:1.00, 0.1:1.00, 0.2:1.00, 0.5:1.00, 1.0:1.00
+  seed 2: 1-128 1.000  129-512 0.317  513-2048 0.324  perfect@2048 0.00  perfect@8192 0.00  angle err 0.66 deg  |pole| 0.9945  | other test K: K=16 perfect 0.00, K=64 perfect 0.00
+           noise r -> acc 65-128: 0.05:1.00, 0.1:1.00, 0.2:1.00, 0.5:1.00, 1.0:1.00
+== vq32  (n=3)
+  seed 0: 1-128 0.628  129-512 0.328  513-2048 0.333  perfect@2048 0.00  perfect@8192 0.00  angle err 2.87 deg  |pole| 0.9998  codes used 2  purity 0.354  | other test K: K=16 perfect 0.00, K=64 perfect 0.00
+           noise r -> acc 65-128: 0.05:0.40, 0.1:0.39, 0.2:0.40, 0.5:0.40, 1.0:0.39
+  seed 1: 1-128 0.727  129-512 0.339  513-2048 0.336  perfect@2048 0.00  perfect@8192 0.00  angle err 0.55 deg  |pole| 0.9999  codes used 2  purity 0.352  | other test K: K=16 perfect 0.00, K=64 perfect 0.00
+           noise r -> acc 65-128: 0.05:0.48, 0.1:0.48, 0.2:0.48, 0.5:0.48, 1.0:0.48
+  seed 2: 1-128 0.797  129-512 0.360  513-2048 0.332  perfect@2048 0.00  perfect@8192 0.00  angle err 0.56 deg  |pole| 0.9998  codes used 3  purity 0.360  | other test K: K=16 perfect 0.00, K=64 perfect 0.00
+           noise r -> acc 65-128: 0.05:0.59, 0.1:0.59, 0.2:0.59, 0.5:0.59, 1.0:0.57
+== hop32  (n=3)
+  seed 0: 1-128 1.000  129-512 0.986  513-2048 0.883  perfect@2048 0.79  perfect@8192 0.36  angle err 0.92 deg  |pole| 0.9959  codes used 3  purity 0.908  | other test K: K=16 perfect 1.00, K=64 perfect 0.00
+           noise r -> acc 65-128: 0.05:1.00, 0.1:1.00, 0.2:1.00, 0.5:1.00, 1.0:1.00
+  seed 1: 1-128 1.000  129-512 1.000  513-2048 1.000  perfect@2048 1.00  perfect@8192 1.00  angle err 0.20 deg  |pole| 0.9963  codes used 4  purity 1.000  | other test K: K=16 perfect 1.00, K=64 perfect 1.00
+           noise r -> acc 65-128: 0.05:1.00, 0.1:1.00, 0.2:1.00, 0.5:1.00, 1.0:1.00
+  seed 2: 1-128 1.000  129-512 1.000  513-2048 1.000  perfect@2048 1.00  perfect@8192 1.00  angle err 0.88 deg  |pole| 0.9963  codes used 6  purity 1.000  | other test K: K=16 perfect 1.00, K=64 perfect 0.22
+           noise r -> acc 65-128: 0.05:1.00, 0.1:1.00, 0.2:1.00, 0.5:1.00, 1.0:1.00
+== mlp32  (n=3)
+  seed 0: 1-128 1.000  129-512 1.000  513-2048 1.000  perfect@2048 1.00  perfect@8192 0.00  angle err 3.10 deg  |pole| 0.9916  | other test K: K=16 perfect 0.00, K=64 perfect 0.00
+           noise r -> acc 65-128: 0.05:1.00, 0.1:1.00, 0.2:1.00, 0.5:1.00, 1.0:1.00
+  seed 1: 1-128 1.000  129-512 0.636  513-2048 0.334  perfect@2048 0.00  perfect@8192 0.00  angle err 1.01 deg  |pole| 0.9922  | other test K: K=16 perfect 0.00, K=64 perfect 0.00
+           noise r -> acc 65-128: 0.05:1.00, 0.1:1.00, 0.2:1.00, 0.5:1.00, 1.0:1.00
+  seed 2: 1-128 1.000  129-512 0.963  513-2048 0.522  perfect@2048 0.01  perfect@8192 0.00  angle err 1.96 deg  |pole| 0.9925  | other test K: K=16 perfect 0.00, K=64 perfect 0.00
+           noise r -> acc 65-128: 0.05:1.00, 0.1:1.00, 0.2:1.00, 0.5:1.00, 1.0:1.00
+== vq1  (n=3)
+  seed 0: 1-128 1.000  129-512 1.000  513-2048 1.000  perfect@2048 1.00  perfect@8192 1.00  angle err 0.01 deg  |pole| 0.9969  codes used 3  purity 1.000
+           noise r -> acc 65-128: 0.05:1.00, 0.1:1.00, 0.2:1.00, 0.5:1.00, 1.0:1.00
+  seed 1: 1-128 1.000  129-512 1.000  513-2048 1.000  perfect@2048 1.00  perfect@8192 1.00  angle err 0.00 deg  |pole| 0.9959  codes used 6  purity 1.000
+           noise r -> acc 65-128: 0.05:1.00, 0.1:1.00, 0.2:1.00, 0.5:1.00, 1.0:1.00
+  seed 2: 1-128 1.000  129-512 1.000  513-2048 1.000  perfect@2048 1.00  perfect@8192 1.00  angle err 0.00 deg  |pole| 0.9957  codes used 6  purity 1.000
+           noise r -> acc 65-128: 0.05:1.00, 0.1:1.00, 0.2:1.00, 0.5:1.00, 1.0:1.00

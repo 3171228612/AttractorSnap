@@ -1,0 +1,11 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+34 heads from the movement spectrum
+largest agreements between two heads: 0.602 0.598 0.582 0.494 0.480 0.478 0.388 0.381 0.341 0.206 0.203 0.199
+group 0: L10H6+L12H6+L12H7+L14H6  agreement inside 0.478-0.602, with other heads at most 0.024; joint clustering: 256 codewords, purity by state 0.997
+group 1: L15H6+L15H7+L17H3  agreement inside 0.341-0.388, with other heads at most 0.181; joint clustering: 256 codewords, purity by state 0.065
+64 commands, snap after command 40; without a snap, two runs differ by at most 0.0000 in the logits
+  group 0 (L10H6+L12H6+L12H7+L14H6): change of the memory / its size, per head 0.56 0.60 0.52 0.54; logits change mean 0.0384 max 1.977, at the answers max 1.977; predicted tokens changed 0.0188, answers changed 0.000
+  group 1 (L15H6+L15H7+L17H3): change of the memory / its size, per head 0.28 0.39 0.39; logits change mean 0.0413 max 1.945, at the answers max 0.586; predicted tokens changed 0.0132, answers changed 0.000
+512 commands, snap after command 400; without a snap, two runs differ by at most 0.0000 in the logits
+  group 0 (L10H6+L12H6+L12H7+L14H6): change of the memory / its size, per head 0.71 0.78 0.91 1.00; logits change mean 0.1048 max 14.375, at the answers max 14.375; predicted tokens changed 0.0316, answers changed 0.688
+  group 1 (L15H6+L15H7+L17H3): change of the memory / its size, per head 0.82 0.82 0.77; logits change mean 0.2290 max 8.971, at the answers max 6.250; predicted tokens changed 0.0261, answers changed 0.031

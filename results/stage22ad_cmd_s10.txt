@@ -1,0 +1,27 @@
+heads from stage19dad_thr0.25_eq_K1024_v2_criteria_s10.json: L11H2 + L15H3 + L16H4
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+3 heads
+L11H2: 1024 codewords, distortion / variance 0.501, purity by state 0.443
+L15H3: 1024 codewords, distortion / variance 0.428, purity by state 0.809
+L16H4: 1024 codewords, distortion / variance 0.492, purity by state 0.815
+largest agreements between two heads: 0.366 0.140 0.122
+group 0: L11H2+L15H3+L16H4  agreement inside 0.122-0.366, with other heads at most nan; joint clustering: 1024 codewords, purity by state 0.776
+none    : snap in range (64 commands) mean 0.989 final 0.957   snap on 256 commands mean 0.637 final 0.359
+group 0 : snap in range (64 commands) mean 0.765 final 0.684   snap on 256 commands mean 0.647 final 0.500
+none    : transplant in range: follows P 0.969   (follows Q 0.258)
+group 0 : transplant in range: follows P 0.266   (follows Q 1.000)
+chosen by C (lowest follows P): group 0 = L11H2+L15H3+L16H4
+chosen by B (highest mean on 256 commands): group 0 = L11H2+L15H3+L16H4
+evaluation table, selected: L11H2+L15H3+L16H4
+selected    64 commands, spacing   1: mean 0.823  final 0.812  all correct 0.36
+selected    64 commands, spacing   8: mean 0.752  final 0.672  all correct 0.42
+selected    64 commands, spacing  64: mean 0.688  final 0.688  all correct 0.69
+selected   256 commands, spacing   1: mean 0.689  final 0.531  all correct 0.12
+selected   256 commands, spacing   8: mean 0.623  final 0.547  all correct 0.12
+selected   256 commands, spacing  64: mean 0.547  final 0.391  all correct 0.19
+selected   512 commands, spacing   1: mean 0.537  final 0.297  all correct 0.00
+selected   512 commands, spacing   8: mean 0.485  final 0.297  all correct 0.00
+selected   512 commands, spacing  64: mean 0.486  final 0.391  all correct 0.02
+selected  1024 commands, spacing   1: mean 0.396  final 0.203  all correct 0.00
+selected  1024 commands, spacing   8: mean 0.420  final 0.219  all correct 0.00
+selected  1024 commands, spacing  64: mean 0.371  final 0.266  all correct 0.00

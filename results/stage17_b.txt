@@ -1,0 +1,26 @@
+   run: stage13_repl.py --level B --run B:8 --n-var 3 --train-len 512 --batch 64 --steps 3000
+   run: stage16_labelfree.py all 5 --variant B
+   run: stage16b_ablate.py 5 --variant B
+   run: stage16_labelfree.py 1:2 5 --ref model --variant B
+   run: stage15_snaptrain.py ctrl_sparse 5 --variant B
+B seed 5: base in range 1.0000 | picked L1H2 (1.000, next 0.999, all off 0.999) | all heads: 1.0000, reg 1.0000 | one head (4d): before 0.4195 -> 1.0000 (all correct 1.00), 8192/64 1.0000, in range 1.0000, reg 8192 0.9990, snap off 0.5896, ends [0.1796, 1] | ctrl_sparse 0.3946
+   run: stage16_labelfree.py all 6 --variant B
+   run: stage16b_ablate.py 6 --variant B
+   run: stage16_labelfree.py 1:0 6 --ref model --variant B
+   run: stage15_snaptrain.py ctrl_sparse 6 --variant B
+B seed 6: base in range 1.0000 | picked L1H0 (1.000, next 0.871, all off 0.871) | all heads: 0.9592, reg 0.9986 | one head (6d): before 0.3492 -> 1.0000 (all correct 1.00), 8192/64 1.0000, in range 1.0000, reg 8192 0.9994, snap off 0.5737, ends [1.0, 6] | ctrl_sparse 0.3923
+   run: stage16_labelfree.py all 7 --variant B
+   run: stage16b_ablate.py 7 --variant B
+   run: stage16_labelfree.py 1:2 7 --ref model --variant B
+   run: stage15_snaptrain.py ctrl_sparse 7 --variant B
+B seed 7: base in range 1.0000 | picked L1H2 (1.000, next 0.704, all off 0.704) | all heads: 1.0000, reg 0.9962 | one head (5d): before 0.3923 -> 1.0000 (all correct 1.00), 8192/64 0.9988, in range 1.0000, reg 8192 0.9983, snap off 0.5079, ends [1.0, 6] | ctrl_sparse 0.4558
+   run: stage16_labelfree.py all 8 --variant B
+   run: stage16b_ablate.py 8 --variant B
+   run: stage16_labelfree.py 1:3 8 --ref model --variant B
+   run: stage15_snaptrain.py ctrl_sparse 8 --variant B
+B seed 8: base in range 1.0000 | picked L1H3 (0.863, next 0.771, all off 0.620) | all heads: 0.8571, reg 0.9992 | one head (5d): before 0.4717 -> 0.7279 (all correct 0.17), 8192/64 0.8653, in range 1.0000, reg 8192 0.9994, snap off 0.4717, ends [0.514, 3] | ctrl_sparse 0.4626
+   run: stage16_labelfree.py all 9 --variant B
+   run: stage16b_ablate.py 9 --variant B
+   run: stage16_labelfree.py 1:1 9 --ref model --variant B
+   run: stage15_snaptrain.py ctrl_sparse 9 --variant B
+B seed 9: base in range 1.0000 | picked L1H1 (1.000, next 0.983, all off 0.983) | all heads: 1.0000, reg 0.9952 | one head (7d): before 0.4263 -> 1.0000 (all correct 1.00), 8192/64 1.0000, in range 1.0000, reg 8192 0.9992, snap off 0.6054, ends [1.0, 6] | ctrl_sparse 0.4059

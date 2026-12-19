@@ -1,0 +1,18 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+4 heads: L10H6 L12H6 L12H7 L14H6
+L10H6: 1024 codewords, distortion / variance 0.436, purity by state 0.908
+L12H6: 1024 codewords, distortion / variance 0.477, purity by state 0.914
+L12H7: 1024 codewords, distortion / variance 0.279, purity by state 0.998
+L14H6: 1024 codewords, distortion / variance 0.303, purity by state 0.986
+10.6+12.6+12.7+14.6_fit512 K1024 every 1     64 commands, spacing   1: mean 0.981  final 0.938  all correct 0.81
+10.6+12.6+12.7+14.6_fit512 K1024 every 1     64 commands, spacing   8: mean 0.984  final 0.984  all correct 0.92
+10.6+12.6+12.7+14.6_fit512 K1024 every 1     64 commands, spacing  64: mean 0.969  final 0.969  all correct 0.97
+10.6+12.6+12.7+14.6_fit512 K1024 every 1    256 commands, spacing   1: mean 0.973  final 0.922  all correct 0.64
+10.6+12.6+12.7+14.6_fit512 K1024 every 1    256 commands, spacing   8: mean 0.974  final 0.969  all correct 0.78
+10.6+12.6+12.7+14.6_fit512 K1024 every 1    256 commands, spacing  64: mean 0.992  final 1.000  all correct 0.97
+10.6+12.6+12.7+14.6_fit512 K1024 every 1    512 commands, spacing   1: mean 0.965  final 0.938  all correct 0.58
+10.6+12.6+12.7+14.6_fit512 K1024 every 1    512 commands, spacing   8: mean 0.957  final 0.953  all correct 0.55
+10.6+12.6+12.7+14.6_fit512 K1024 every 1    512 commands, spacing  64: mean 0.963  final 0.953  all correct 0.75
+10.6+12.6+12.7+14.6_fit512 K1024 every 1   1024 commands, spacing   1: mean 0.941  final 0.922  all correct 0.34
+10.6+12.6+12.7+14.6_fit512 K1024 every 1   1024 commands, spacing   8: mean 0.941  final 0.891  all correct 0.28
+10.6+12.6+12.7+14.6_fit512 K1024 every 1   1024 commands, spacing  64: mean 0.931  final 0.906  all correct 0.48

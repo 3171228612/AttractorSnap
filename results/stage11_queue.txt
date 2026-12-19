@@ -1,0 +1,22 @@
+0 already done, 10 to run
+started s3c_r32:0, free RAM 18.0 GB
+finished s3c_r32:0 (exit 0), free RAM 17.3 GB
+started s3c_r32:1, free RAM 17.3 GB
+finished s3c_r32:1 (exit 0), free RAM 17.3 GB
+started s3c_r32:2, free RAM 17.3 GB
+finished s3c_r32:2 (exit 0), free RAM 17.3 GB
+started s3c_r32:3, free RAM 17.3 GB
+finished s3c_r32:3 (exit 0), free RAM 17.3 GB
+started s3c_r32:4, free RAM 17.3 GB
+finished s3c_r32:4 (exit 0), free RAM 17.3 GB
+started s3c_none:0, free RAM 17.3 GB
+finished s3c_none:0 (exit 0), free RAM 17.3 GB
+started s3c_none:1, free RAM 17.3 GB
+finished s3c_none:1 (exit 0), free RAM 17.3 GB
+started s3c_none:2, free RAM 17.3 GB
+finished s3c_none:2 (exit 0), free RAM 17.2 GB
+started s3c_none:3, free RAM 17.2 GB
+finished s3c_none:3 (exit 0), free RAM 17.2 GB
+started s3c_none:4, free RAM 17.2 GB
+finished s3c_none:4 (exit 0), free RAM 18.7 GB
+all done

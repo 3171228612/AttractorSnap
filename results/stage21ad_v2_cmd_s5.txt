@@ -1,0 +1,25 @@
+heads from stage19dad_thr0.25_eq_K1024_v2_criteria_s5.json: L15H6
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+1 heads
+L15H6: 1024 codewords, distortion / variance 0.291, purity by state 0.876
+largest agreements between two heads: 
+group 0: L15H6  agreement inside nan-nan, with other heads at most nan; joint clustering: 1024 codewords, purity by state 0.876
+none    : snap in range (64 commands) mean 0.999 final 0.996   snap on 256 commands mean 0.788 final 0.359
+group 0 : snap in range (64 commands) mean 0.789 final 0.625   snap on 256 commands mean 0.485 final 0.219
+none    : transplant in range: follows P 1.000   (follows Q 0.266)
+group 0 : transplant in range: follows P 0.266   (follows Q 1.000)
+chosen by C (lowest follows P): group 0 = L15H6
+chosen by B (highest mean on 256 commands): group 0 = L15H6
+evaluation table, selected: L15H6
+selected    64 commands, spacing   1: mean 0.833  final 0.672  all correct 0.30
+selected    64 commands, spacing   8: mean 0.799  final 0.641  all correct 0.39
+selected    64 commands, spacing  64: mean 0.656  final 0.656  all correct 0.66
+selected   256 commands, spacing   1: mean 0.495  final 0.266  all correct 0.00
+selected   256 commands, spacing   8: mean 0.507  final 0.344  all correct 0.02
+selected   256 commands, spacing  64: mean 0.484  final 0.359  all correct 0.11
+selected   512 commands, spacing   1: mean 0.338  final 0.094  all correct 0.00
+selected   512 commands, spacing   8: mean 0.392  final 0.297  all correct 0.00
+selected   512 commands, spacing  64: mean 0.334  final 0.312  all correct 0.00
+selected  1024 commands, spacing   1: mean 0.272  final 0.156  all correct 0.00
+selected  1024 commands, spacing   8: mean 0.280  final 0.219  all correct 0.00
+selected  1024 commands, spacing  64: mean 0.273  final 0.172  all correct 0.00

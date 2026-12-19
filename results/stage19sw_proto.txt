@@ -1,0 +1,44 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+prototypes from 16384 command ends; states seen 120, fewest samples 100
+-- held-out traces of the training regime (64 commands): per block of 64 commands
+L10H6  distance to true prototype / variance: 0.601  | to nearest: 0.601  | nearest is the true state: 0.993
+L12H6  distance to true prototype / variance: 0.609  | to nearest: 0.609  | nearest is the true state: 0.999
+L12H7  distance to true prototype / variance: 0.368  | to nearest: 0.368  | nearest is the true state: 1.000
+L14H6  distance to true prototype / variance: 0.405  | to nearest: 0.405  | nearest is the true state: 1.000
+all heads together, nearest is the true state: 1.000
+-- long traces (512 commands, spacing 8): per block of 64 commands
+L10H6  distance to true prototype / variance: 0.597 0.835 1.243 1.594 1.908 2.192 2.459 2.713  | to nearest: 0.597 0.807 1.140 1.444 1.731 2.000 2.266 2.522  | nearest is the true state: 0.996 0.563 0.080 0.017 0.006 0.003 0.006 0.005
+L12H6  distance to true prototype / variance: 0.593 0.949 1.215 1.448 1.667 1.855 2.012 2.146  | to nearest: 0.593 0.939 1.163 1.353 1.539 1.709 1.865 2.004  | nearest is the true state: 0.998 0.823 0.315 0.071 0.025 0.005 0.007 0.003
+L12H7  distance to true prototype / variance: 0.370 0.680 0.944 1.193 1.388 1.538 1.645 1.726  | to nearest: 0.370 0.680 0.943 1.173 1.324 1.435 1.522 1.605  | nearest is the true state: 1.000 1.000 0.956 0.598 0.146 0.037 0.026 0.014
+L14H6  distance to true prototype / variance: 0.404 1.036 1.347 1.521 1.652 1.761 1.833 1.875  | to nearest: 0.404 1.035 1.345 1.490 1.562 1.601 1.635 1.680  | nearest is the true state: 1.000 0.997 0.958 0.674 0.272 0.051 0.019 0.017
+all heads together, nearest is the true state: 1.000 1.000 0.928 0.542 0.143 0.032 0.016 0.008
+whole-memory snap every 1 commands     64 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 1 commands     64 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 1 commands     64 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 1 commands    128 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 1 commands    128 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 1 commands    128 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 1 commands    256 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 1 commands    256 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 1 commands    256 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 1 commands    512 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 1 commands    512 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 1 commands    512 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 1 commands   1024 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 1 commands   1024 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 1 commands   1024 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 8 commands     64 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 8 commands     64 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 8 commands     64 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 8 commands    128 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 8 commands    128 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 8 commands    128 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 8 commands    256 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 8 commands    256 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 8 commands    256 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 8 commands    512 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 8 commands    512 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 8 commands    512 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 8 commands   1024 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 8 commands   1024 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+whole-memory snap every 8 commands   1024 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00

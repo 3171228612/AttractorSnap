@@ -1,0 +1,79 @@
+{
+  "heads": [
+    "L12H3",
+    "L12H4",
+    "L14H0",
+    "L16H7"
+  ],
+  "position": "cmd",
+  "fit_purity": 0.991912841796875,
+  "cells": {
+    "2048_1": {
+      "answers": 131072,
+      "answer_mean": 0.8800430297851562,
+      "answer_final": 0.234375,
+      "state_ok_snaps": 0.808258056640625,
+      "state_ok_at_answers": 0.808258056640625,
+      "wrong_total": 15723,
+      "wrong_with_state_ok": 0,
+      "wrong_digits_fraction": 1.0,
+      "wrong_nondigit_fraction": 0.0,
+      "wrong_tokens": {
+        "digit_1": 3313,
+        "digit_3": 3257,
+        "digit_2": 3207,
+        "digit_4": 3077,
+        "digit_5": 2869
+      }
+    },
+    "4096_1": {
+      "answers": 262144,
+      "answer_mean": 0.5418815612792969,
+      "answer_final": 0.296875,
+      "state_ok_snaps": 0.414703369140625,
+      "state_ok_at_answers": 0.414703369140625,
+      "wrong_total": 120093,
+      "wrong_with_state_ok": 0,
+      "wrong_digits_fraction": 0.9998417892799747,
+      "wrong_nondigit_fraction": 0.00015821072002530912,
+      "wrong_tokens": {
+        "digit_4": 24355,
+        "digit_2": 24297,
+        "digit_3": 24115,
+        "digit_5": 23868,
+        "digit_1": 23439,
+        "print": 19
+      }
+    },
+    "4096_8": {
+      "answers": 32768,
+      "answer_mean": 0.976715087890625,
+      "answer_final": 0.765625,
+      "state_ok_snaps": 0.9505081176757812,
+      "state_ok_at_answers": 0.950286865234375,
+      "wrong_total": 763,
+      "wrong_with_state_ok": 0,
+      "wrong_digits_fraction": 1.0,
+      "wrong_nondigit_fraction": 0.0,
+      "wrong_tokens": {
+        "digit_2": 184,
+        "digit_5": 182,
+        "digit_3": 144,
+        "digit_1": 137,
+        "digit_4": 116
+      }
+    },
+    "4096_32": {
+      "answers": 8192,
+      "answer_mean": 1.0,
+      "answer_final": 1.0,
+      "state_ok_snaps": 1.0,
+      "state_ok_at_answers": 1.0,
+      "wrong_total": 0,
+      "wrong_with_state_ok": 0,
+      "wrong_digits_fraction": null,
+      "wrong_nondigit_fraction": null,
+      "wrong_tokens": {}
+    }
+  }
+}

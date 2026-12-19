@@ -1,0 +1,86 @@
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\usepackage{xcolor}
+\usepackage[authoryear,round]{natbib}
+\usepackage[colorlinks=true,linkcolor=blue!55!black,citecolor=blue!55!black,urlcolor=blue!55!black]{hyperref}
+
+\input{tables/macros.tex}
+
+\newcommand{\mname}{\textsc{AttractorSnap}}
+
+\newtheorem{proposition}{Proposition}
+\newtheorem{theorem}{Theorem}
+\newtheorem{definition}{Definition}
+\newtheorem{remark}{Remark}
+
+\title{Fixing Recurrence Drift in Fast-Weight Transformers by\\Sparse Inference-Time Attractor Snapping}
+
+\author{
+Wuyang Luan\textsuperscript{1}\thanks{E-mail: \texttt{luanwy25@mails.jlu.edu.cn} \, ORCID: \texttt{0009-0005-6715-5706}} \quad
+Junhui Li\textsuperscript{2}\thanks{Corresponding author. E-mail: \texttt{junhuili@stu.cqu.edu.cn} \, ORCID: \texttt{0009-0001-5681-2273}} \\
+\small \textsuperscript{1}School of Artificial Intelligence, Jilin University, Changchun, China \\
+\small \textsuperscript{2}College of Computer Science, Chongqing University, Chongqing, China
+}
+
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\input{sections/abstract}
+
+\noindent\textbf{Keywords:} Fast-weight transformers $\cdot$ DeltaNet $\cdot$ Recurrence drift $\cdot$ State tracking $\cdot$ Vector quantization $\cdot$ Length generalization
+
+\input{sections/intro}
+\input{sections/related}
+\input{sections/mechanism}
+\input{sections/method}
+\input{sections/experiments}
+\input{sections/conclusion}
+
+\section*{Declarations}
+
+\paragraph{Funding}
+[TO\_FILL: State funding sources, grant numbers, or state ``Not applicable.'' if no funding was received.]
+
+\paragraph{Competing interests}
+The authors have no competing interests to declare that are relevant to the content of this article.
+
+\paragraph{Ethics approval}
+Not applicable.
+
+\paragraph{Consent to participate}
+Not applicable.
+
+\paragraph{Consent for publication}
+Not applicable.
+
+\paragraph{Data availability}
+All synthetic finite-group and Python execution benchmarks are generated deterministically from released scripts and evaluation seeds; no external private datasets are used.
+
+\paragraph{Code availability}
+Training, discovery, snapping, and evaluation code, together with experimental logs and summary JSONs, are publicly available at \url{https://github.com/3171228612/AttractorSnap}.
+
+\paragraph{Author contributions}
+Wuyang Luan designed the theory and experiments, implemented the discovery and evaluation pipeline, and drafted the manuscript. Junhui Li supervised the project, served as corresponding author, and revised the manuscript.
+
+\paragraph{Use of generative AI}
+[TO\_FILL: Disclose any generative AI assistance in manuscript preparation per Springer policy, or state that none was used.]
+
+\setlength{\bibsep}{2.5pt plus 0.5pt}
+\bibliographystyle{plainnat}
+\bibliography{refs}
+
+\end{document}

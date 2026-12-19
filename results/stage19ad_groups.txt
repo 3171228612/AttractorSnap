@@ -1,0 +1,98 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+54 heads from the movement spectrum
+L0H0: 256 codewords, distortion / variance 0.225, purity by state 0.049
+L0H3: 256 codewords, distortion / variance 0.184, purity by state 0.049
+L0H5: 256 codewords, distortion / variance 0.254, purity by state 0.049
+L4H6: 256 codewords, distortion / variance 0.322, purity by state 0.048
+L5H2: 256 codewords, distortion / variance 0.285, purity by state 0.049
+L6H5: 256 codewords, distortion / variance 0.265, purity by state 0.048
+L7H1: 256 codewords, distortion / variance 0.278, purity by state 0.048
+L7H6: 256 codewords, distortion / variance 0.254, purity by state 0.049
+L8H0: 256 codewords, distortion / variance 0.312, purity by state 0.049
+L8H2: 256 codewords, distortion / variance 0.385, purity by state 0.049
+L8H3: 256 codewords, distortion / variance 0.305, purity by state 0.049
+L8H4: 256 codewords, distortion / variance 0.299, purity by state 0.048
+L8H7: 256 codewords, distortion / variance 0.464, purity by state 0.049
+L9H0: 256 codewords, distortion / variance 0.280, purity by state 0.049
+L9H4: 256 codewords, distortion / variance 0.369, purity by state 0.049
+L9H6: 256 codewords, distortion / variance 0.490, purity by state 0.048
+L10H3: 256 codewords, distortion / variance 0.160, purity by state 0.047
+L10H4: 256 codewords, distortion / variance 0.294, purity by state 0.047
+L10H7: 256 codewords, distortion / variance 0.277, purity by state 0.048
+L11H1: 256 codewords, distortion / variance 0.188, purity by state 0.048
+L11H4: 256 codewords, distortion / variance 0.339, purity by state 0.047
+L11H7: 256 codewords, distortion / variance 0.226, purity by state 0.048
+L12H1: 256 codewords, distortion / variance 0.290, purity by state 0.049
+L12H2: 256 codewords, distortion / variance 0.238, purity by state 0.048
+L12H3: 256 codewords, distortion / variance 0.230, purity by state 0.047
+L12H5: 256 codewords, distortion / variance 0.384, purity by state 0.048
+L12H7: 256 codewords, distortion / variance 0.303, purity by state 0.049
+L13H3: 256 codewords, distortion / variance 0.327, purity by state 0.047
+L13H4: 256 codewords, distortion / variance 0.380, purity by state 0.551
+L13H5: 256 codewords, distortion / variance 0.255, purity by state 0.049
+L13H6: 256 codewords, distortion / variance 0.348, purity by state 0.047
+L14H0: 256 codewords, distortion / variance 0.368, purity by state 0.049
+L14H1: 256 codewords, distortion / variance 0.327, purity by state 0.049
+L14H3: 256 codewords, distortion / variance 0.414, purity by state 0.049
+L14H5: 256 codewords, distortion / variance 0.661, purity by state 0.048
+L14H6: 256 codewords, distortion / variance 0.366, purity by state 0.049
+L15H0: 256 codewords, distortion / variance 0.600, purity by state 0.512
+L15H2: 256 codewords, distortion / variance 0.539, purity by state 0.047
+L15H3: 256 codewords, distortion / variance 0.485, purity by state 0.048
+L15H6: 256 codewords, distortion / variance 0.240, purity by state 0.048
+L15H7: 256 codewords, distortion / variance 0.351, purity by state 0.047
+L16H0: 256 codewords, distortion / variance 0.383, purity by state 0.047
+L16H1: 256 codewords, distortion / variance 0.238, purity by state 0.049
+L16H2: 256 codewords, distortion / variance 0.271, purity by state 0.047
+L16H3: 256 codewords, distortion / variance 0.336, purity by state 0.046
+L16H4: 256 codewords, distortion / variance 0.635, purity by state 0.047
+L16H5: 256 codewords, distortion / variance 0.299, purity by state 0.048
+L16H6: 256 codewords, distortion / variance 0.263, purity by state 0.049
+L17H0: 256 codewords, distortion / variance 0.274, purity by state 0.049
+L17H1: 256 codewords, distortion / variance 0.171, purity by state 0.048
+L17H2: 256 codewords, distortion / variance 0.293, purity by state 0.049
+L17H3: 256 codewords, distortion / variance 0.247, purity by state 0.048
+L17H5: 256 codewords, distortion / variance 0.463, purity by state 0.047
+L17H7: 256 codewords, distortion / variance 0.574, purity by state 0.047
+largest agreements between two heads: 0.401 0.341 0.320 0.319 0.313 0.304 0.297 0.285 0.272 0.262 0.256 0.255
+group 0: L0H0+L0H3+L0H5  agreement inside 0.297-0.319, with other heads at most 0.127; joint clustering: 256 codewords, purity by state 0.049
+group 1: L10H3+L15H7+L16H1+L16H3+L17H1+L17H3  agreement inside 0.173-0.341, with other heads at most 0.241; joint clustering: 256 codewords, purity by state 0.048
+group 2: L13H4+L15H0  agreement inside 0.401-0.401, with other heads at most 0.027; joint clustering: 256 codewords, purity by state 0.550
+none    : snap in range (64 commands) mean 1.000 final 1.000   snap on 256 commands mean 0.737 final 0.281
+group 0 : snap in range (64 commands) mean 1.000 final 1.000   snap on 256 commands mean 0.742 final 0.297
+group 1 : snap in range (64 commands) mean 1.000 final 1.000   snap on 256 commands mean 0.740 final 0.297
+group 2 : snap in range (64 commands) mean 0.350 final 0.219   snap on 256 commands mean 0.237 final 0.312
+union   : snap in range (64 commands) mean 0.355 final 0.250   snap on 256 commands mean 0.239 final 0.312
+none    : transplant in range: follows P 1.000   (follows Q 0.266)
+group 0 : transplant in range: follows P 1.000   (follows Q 0.266)
+group 1 : transplant in range: follows P 1.000   (follows Q 0.266)
+group 2 : transplant in range: follows P 0.266   (follows Q 1.000)
+union   : transplant in range: follows P 0.266   (follows Q 1.000)
+chosen by C (lowest follows P): group 2 = L13H4+L15H0
+chosen by B (highest mean on 256 commands): group 0 = L0H0+L0H3+L0H5
+evaluation table, selected: L13H4+L15H0
+selected    64 commands, spacing   1: mean 0.377  final 0.219  all correct 0.00
+selected    64 commands, spacing   8: mean 0.359  final 0.172  all correct 0.00
+selected    64 commands, spacing  64: mean 0.188  final 0.188  all correct 0.19
+selected   128 commands, spacing   1: mean 0.272  final 0.172  all correct 0.00
+selected   128 commands, spacing   8: mean 0.311  final 0.125  all correct 0.00
+selected   128 commands, spacing  64: mean 0.180  final 0.234  all correct 0.03
+selected   256 commands, spacing   1: mean 0.241  final 0.141  all correct 0.00
+selected   256 commands, spacing   8: mean 0.247  final 0.141  all correct 0.00
+selected   256 commands, spacing  64: mean 0.223  final 0.141  all correct 0.00
+selected   512 commands, spacing   1: mean 0.237  final 0.250  all correct 0.00
+selected   512 commands, spacing   8: mean 0.223  final 0.250  all correct 0.00
+selected   512 commands, spacing  64: mean 0.180  final 0.125  all correct 0.00
+evaluation table, union: L0H0+L0H3+L0H5 | L10H3+L15H7+L16H1+L16H3+L17H1+L17H3 | L13H4+L15H0
+union    64 commands, spacing   1: mean 0.372  final 0.203  all correct 0.00
+union    64 commands, spacing   8: mean 0.359  final 0.188  all correct 0.00
+union    64 commands, spacing  64: mean 0.203  final 0.203  all correct 0.20
+union   128 commands, spacing   1: mean 0.269  final 0.234  all correct 0.00
+union   128 commands, spacing   8: mean 0.318  final 0.156  all correct 0.00
+union   128 commands, spacing  64: mean 0.242  final 0.234  all correct 0.06
+union   256 commands, spacing   1: mean 0.239  final 0.219  all correct 0.00
+union   256 commands, spacing   8: mean 0.254  final 0.156  all correct 0.00
+union   256 commands, spacing  64: mean 0.199  final 0.109  all correct 0.00
+union   512 commands, spacing   1: mean 0.228  final 0.203  all correct 0.00
+union   512 commands, spacing   8: mean 0.217  final 0.203  all correct 0.00
+union   512 commands, spacing  64: mean 0.205  final 0.250  all correct 0.00

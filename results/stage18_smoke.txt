@@ -1,0 +1,19 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+start
+parameters 80.59776 M
+DeltaNet(
+  (q_proj): Linear(in_features=512, out_features=1024, bias=False)
+  (k_proj): Linear(in_features=512, out_features=1024, bias=False)
+  (v_proj): Linear(in_features=512, out_features=1024, bias=False)
+  (b_proj): Linear(in_features=512, out_features=8, bias=False)
+  (q_conv1d): ShortConvolution(1024, 1024, kernel_size=(4,), stride=(1,), padding=(3,), groups=1024, bias=False, activation=silu, backend=triton)
+  (k_conv1d): ShortConvolution(1024, 1024, kernel_size=(4,), stride=(1,), padding=(3,), groups=1024, bias=False, activation=silu, backend=triton)
+  (v_conv1d): ShortConvolution(1024, 1024, kernel_size=(4,), stride=(1,), padding=(3,), groups=1024, bias=False, activation=silu, backend=triton)
+  (o_norm): RMSNorm(128, eps=1e-06)
+  (o_proj): Linear(in_features=1024, out_features=512, bias=False)
+)
+train length 1500: 0.176 s per batch of 3, peak 3.67 GB, loss 3.583
+cache type Cache layers 18
+{'recurrent_state': ((2, 8, 128, 128), torch.float32), 'attn_state': 'NoneType', 'conv_state': 'tuple', 'ffn_state': 'NoneType'}
+max |full - chunked| logits 0.0 argmax agreement 1.0
+inference 2 x 4400 tokens: 4.81 s, peak 1.49 GB

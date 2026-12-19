@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+  \centering
+  \caption{Dense-query failure audit (Stage~25, left; refitted \texttt{fla\_compat} codebook at batch $64$, giving $4096_8$ final $0.766$ vs Stage~24's $0.500$) and capacity/cadence mitigation on \texttt{sw\_s9} (Stage~26 Exp-C, right). When snapped state agrees (\texttt{wrong\_with\_state\_ok=0}), $0$ token errors occur; doubling fit traces ($512 \to 1024$) restores purity ($0.9760 \to 0.9930$), and sparse $\Delta=8$ improves three of four dense-query settings ($n=16$--$32$ traces).}
+  \label{tab:sw_s9_diag}
+  \small
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{lcccc|lccc}
+    \toprule
+    \multicolumn{5}{c|}{Stage 25 Audit ($K=1024$, fit $512$, $\Delta=1$)} & \multicolumn{4}{c}{Capacity \& Cadence Mitigation on \texttt{sw\_s9}} \\
+    Cell & Answer acc. & State ok & Wrong$|$ok & Digit err. \% & Regime & Purity & $2048_1$ Final ($\Delta=1/\Delta=8$) & $4096_8$ Final ($\Delta=1/\Delta=8$) \\
+    \midrule
+    $2048_1$ & $0.8800$ & $0.8083$ & $0$ & $100.00\%$ & $K=1024$, fit $512$ & $0.9919$ & $0.156$ / -- & $0.500 / 0.719$ \\
+    $4096_1$ & $0.5419$ & $0.4147$ & $0$ & $99.98\%$ & $K=2048$, fit $512$ & $0.9760$ & $0.188 / 0.375$ & $0.562 / 0.719$ \\
+    $4096_8$ & $0.9767$ & $0.9503$ & $0$ & $100.00\%$ & $K=2048$, fit $1024$ & $0.9930$ & $0.219 / 0.312$ & $0.688 / 0.625$ \\
+    $4096_{32}$ & $1.0000$ & $1.0000$ & $0$ & $0$ err & $K=1024$, fit $512$ ($S=64$) & $0.9919$ & -- & $1.000 / 1.000$ \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}

@@ -1,0 +1,4 @@
+stage20dev_sw3t_cmd_K1024.txt stage19d_groups.py 3 --name sw --task swap --heads L13H7 L16H4 L16H7 L17H0 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_sw3t_cmd_K1024
+stage20dev_sw3t_eq_K1024.txt stage19d_groups.py 3 --name sw --task swap --heads L13H7 L16H4 L16H7 L17H0 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw3t_eq_K1024
+stage20dev_sw4t_eq_K1024.txt stage19d_groups.py 4 --name sw --task swap --heads L13H3 L14H7 L16H0 L17H2 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw4t_eq_K1024
+stage20dev_sw1n_eq_K1024.txt stage19d_groups.py 1 --name sw --task swap --heads L15H0 L15H7 L16H1 L17H7 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw1n_eq_K1024

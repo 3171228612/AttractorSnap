@@ -1,0 +1,25 @@
+stage20dev_sw1_eq_K1024.txt stage19d_groups.py 1 --name sw --task swap --heads L15H0 L16H1 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw1_eq_K1024
+stage20dev_sw3_eq_K1024.txt stage19d_groups.py 3 --name sw --task swap --heads L13H7 L16H4 L17H0 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw3_eq_K1024
+stage20dev_ad0_eq_K1024.txt stage19d_groups.py 0 --name ad --task perm --long 256 --heads L13H4 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_ad0_eq_K1024
+stage20dev_sw3_cmd_K256.txt stage19d_groups.py 3 --name sw --task swap --heads L13H7 L16H4 L17H0 --only-heads --at cmd --out-tag _dev_sw3_cmd_K256
+stage20dev_sw1_cmd_K256.txt stage19d_groups.py 1 --name sw --task swap --heads L15H0 L16H1 --only-heads --at cmd --out-tag _dev_sw1_cmd_K256
+stage20dev_sw1t_eq_K256.txt stage19d_groups.py 1 --name sw --task swap --heads L15H0 L16H1 L17H7 --only-heads --at eq --out-tag _dev_sw1t_eq_K256
+stage20dev_sw1b_eq_K256.txt stage19d_groups.py 1 --name sw --task swap --heads L15H0 L17H7 --only-heads --at eq --out-tag _dev_sw1b_eq_K256
+stage20dev_sw0t_eq_K256.txt stage19d_groups.py 0 --name sw --task swap --heads L10H6 L12H6 L12H7 L14H6 --only-heads --at eq --out-tag _dev_sw0t_eq_K256
+stage20dev_ad4t_eq_K256.txt stage19d_groups.py 4 --name ad --task perm --long 256 --heads L13H5 L14H5 L17H2 --only-heads --at eq --out-tag _dev_ad4t_eq_K256
+stage20dev_sw0_eq_K1024.txt stage19d_groups.py 0 --name sw --task swap --heads L10H6 L12H7 L14H6 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw0_eq_K1024
+stage20dev_sw2_eq_K1024.txt stage19d_groups.py 2 --name sw --task swap --heads L13H7 L17H1 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw2_eq_K1024
+stage20dev_sw4_eq_K1024.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw4_eq_K1024
+stage20dev_ad1_eq_K1024.txt stage19d_groups.py 1 --name ad --task perm --long 256 --heads L16H3 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_ad1_eq_K1024
+stage20dev_ad2_eq_K1024.txt stage19d_groups.py 2 --name ad --task perm --long 256 --heads L12H1 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_ad2_eq_K1024
+stage20dev_ad3_eq_K1024.txt stage19d_groups.py 3 --name ad --task perm --long 256 --heads L16H1 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_ad3_eq_K1024
+stage20dev_ad4_eq_K1024.txt stage19d_groups.py 4 --name ad --task perm --long 256 --heads L13H5 L17H2 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_ad4_eq_K1024
+stage20dev_sw1t_eq_K1024.txt stage19d_groups.py 1 --name sw --task swap --heads L15H0 L16H1 L17H7 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw1t_eq_K1024
+stage20dev_sw0t_eq_K1024.txt stage19d_groups.py 0 --name sw --task swap --heads L10H6 L12H6 L12H7 L14H6 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw0t_eq_K1024
+stage20dev_ad4t_eq_K1024.txt stage19d_groups.py 4 --name ad --task perm --long 256 --heads L13H5 L14H5 L17H2 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_ad4t_eq_K1024
+stage20dev_sw3_cmd_K1024.txt stage19d_groups.py 3 --name sw --task swap --heads L13H7 L16H4 L17H0 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_sw3_cmd_K1024
+stage20dev_sw1_cmd_K1024.txt stage19d_groups.py 1 --name sw --task swap --heads L15H0 L16H1 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_sw1_cmd_K1024
+stage20dev_sw0_cmd_K1024.txt stage19d_groups.py 0 --name sw --task swap --heads L10H6 L12H7 L14H6 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_sw0_cmd_K1024
+stage20dev_sw2_cmd_K1024.txt stage19d_groups.py 2 --name sw --task swap --heads L13H7 L17H1 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_sw2_cmd_K1024
+stage20dev_sw0_cmd_K256.txt stage19d_groups.py 0 --name sw --task swap --heads L10H6 L12H7 L14H6 --only-heads --at cmd --out-tag _dev_sw0_cmd_K256
+stage20dev_sw2_cmd_K256.txt stage19d_groups.py 2 --name sw --task swap --heads L13H7 L17H1 --only-heads --at cmd --out-tag _dev_sw2_cmd_K256

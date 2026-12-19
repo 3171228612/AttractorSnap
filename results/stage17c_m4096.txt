@@ -1,0 +1,3 @@
+B5 seed 0 M 4096: in range 1.000 | 8192 dense: var 0.826 reg 0.999 | 8192/64 0.995 | 32768/512 0.936 (all correct 0.83)
+B5 seed 1 M 4096: in range 1.000 | 8192 dense: var 0.758 reg 0.998 | 8192/64 0.970 | 32768/512 0.837 (all correct 0.56)
+B5 seed 2 M 4096: in range 1.000 | 8192 dense: var 0.488 reg 0.999 | 8192/64 0.736 | 32768/512 0.365 (all correct 0.00)

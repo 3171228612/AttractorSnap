@@ -1,0 +1,72 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+cmd1_M1024: 54 heads snapped: L0H0 1d 1024cw q0.112; L0H3 1d 1024cw q0.168; L0H5 1d 1024cw q0.234; L4H6 1d 1024cw q0.265; L5H2 1d 1024cw q0.230; L6H5 1d 1024cw q0.135; L7H1 1d 1024cw q0.261; L7H6 1d 1024cw q0.240; L8H0 3d 1024cw q0.214; L8H2 2d 1024cw q0.054; L8H3 1d 1024cw q0.227; L8H4 2d 1024cw q0.211; L8H7 3d 1024cw q0.250; L9H0 1d 1024cw q0.154; L9H4 2d 1024cw q0.154; L9H6 5d 1024cw q0.292; L10H3 4d 1024cw q0.036; L10H4 1d 1024cw q0.180; L10H7 2d 1024cw q0.091; L11H1 1d 1024cw q0.192; L11H4 3d 1024cw q0.266; L11H7 1d 1024cw q0.159; L12H1 1d 1024cw q0.041; L12H2 1d 1024cw q0.127; L12H3 2d 1024cw q0.113; L12H5 6d 1024cw q0.351; L12H7 1d 1024cw q0.174; L13H3 2d 1024cw q0.212; L13H4 7d 1024cw q0.167; L13H5 1d 1024cw q0.149; L13H6 3d 1024cw q0.321; L14H0 3d 1024cw q0.303; L14H1 2d 1024cw q0.163; L14H3 2d 1024cw q0.179; L14H5 7d 1024cw q0.634; L14H6 1d 1024cw q0.300; L15H0 8d 1024cw q0.325; L15H2 6d 1024cw q0.488; L15H3 3d 1024cw q0.186; L15H6 1d 1024cw q0.093; L15H7 5d 1024cw q0.112; L16H0 5d 1024cw q0.366; L16H1 2d 1024cw q0.140; L16H2 3d 1024cw q0.314; L16H3 2d 1024cw q0.078; L16H4 6d 1024cw q0.624; L16H5 1d 1024cw q0.091; L16H6 2d 1024cw q0.128; L17H0 1d 1024cw q0.189; L17H1 3d 1024cw q0.117; L17H2 1d 1024cw q0.181; L17H3 2d 1024cw q0.055; L17H5 6d 1024cw q0.485; L17H7 6d 1024cw q0.549
+   L0H0: purity 0.173, 850 codewords used, 120 states seen
+   L0H3: purity 0.166, 787 codewords used, 120 states seen
+   L0H5: purity 0.172, 832 codewords used, 120 states seen
+   L4H6: purity 0.174, 867 codewords used, 120 states seen
+   L5H2: purity 0.180, 878 codewords used, 120 states seen
+   L6H5: purity 0.185, 946 codewords used, 120 states seen
+   L7H1: purity 0.183, 925 codewords used, 120 states seen
+   L7H6: purity 0.178, 900 codewords used, 120 states seen
+   L8H0: purity 0.182, 917 codewords used, 120 states seen
+   L8H2: purity 0.190, 983 codewords used, 120 states seen
+   L8H3: purity 0.186, 919 codewords used, 120 states seen
+   L8H4: purity 0.182, 896 codewords used, 120 states seen
+   L8H7: purity 0.184, 956 codewords used, 120 states seen
+   L9H0: purity 0.192, 962 codewords used, 120 states seen
+   L9H4: purity 0.183, 918 codewords used, 120 states seen
+   L9H6: purity 0.176, 914 codewords used, 120 states seen
+   L10H3: purity 0.188, 995 codewords used, 120 states seen
+   L10H4: purity 0.188, 945 codewords used, 120 states seen
+   L10H7: purity 0.188, 963 codewords used, 120 states seen
+   L11H1: purity 0.182, 908 codewords used, 120 states seen
+   L11H4: purity 0.177, 862 codewords used, 120 states seen
+   L11H7: purity 0.185, 962 codewords used, 120 states seen
+   L12H1: purity 0.188, 961 codewords used, 120 states seen
+   L12H2: purity 0.187, 928 codewords used, 120 states seen
+   L12H3: purity 0.190, 966 codewords used, 120 states seen
+   L12H5: purity 0.178, 895 codewords used, 120 states seen
+   L12H7: purity 0.187, 957 codewords used, 120 states seen
+   L13H3: purity 0.187, 939 codewords used, 120 states seen
+   L13H4: purity 0.654, 994 codewords used, 120 states seen
+   L13H5: purity 0.179, 929 codewords used, 120 states seen
+   L13H6: purity 0.172, 831 codewords used, 120 states seen
+   L14H0: purity 0.174, 864 codewords used, 120 states seen
+   L14H1: purity 0.182, 900 codewords used, 120 states seen
+   L14H3: purity 0.184, 930 codewords used, 120 states seen
+   L14H5: purity 0.178, 737 codewords used, 120 states seen
+   L14H6: purity 0.187, 907 codewords used, 120 states seen
+   L15H0: purity 0.635, 945 codewords used, 120 states seen
+   L15H2: purity 0.165, 784 codewords used, 120 states seen
+   L15H3: purity 0.186, 951 codewords used, 120 states seen
+   L15H6: purity 0.188, 938 codewords used, 120 states seen
+   L15H7: purity 0.183, 976 codewords used, 120 states seen
+   L16H0: purity 0.180, 899 codewords used, 120 states seen
+   L16H1: purity 0.187, 986 codewords used, 120 states seen
+   L16H2: purity 0.189, 952 codewords used, 120 states seen
+   L16H3: purity 0.186, 995 codewords used, 120 states seen
+   L16H4: purity 0.155, 746 codewords used, 120 states seen
+   L16H5: purity 0.190, 975 codewords used, 120 states seen
+   L16H6: purity 0.186, 959 codewords used, 120 states seen
+   L17H0: purity 0.189, 970 codewords used, 120 states seen
+   L17H1: purity 0.191, 987 codewords used, 120 states seen
+   L17H2: purity 0.191, 959 codewords used, 120 states seen
+   L17H3: purity 0.184, 964 codewords used, 120 states seen
+   L17H5: purity 0.163, 790 codewords used, 120 states seen
+   L17H7: purity 0.158, 769 codewords used, 120 states seen
+cmd1_M1024        64 commands, spacing   1: mean 0.848  final 0.750  all correct 0.19
+cmd1_M1024        64 commands, spacing   8: mean 0.854  final 0.641  all correct 0.42
+cmd1_M1024        64 commands, spacing  16: mean 0.852  final 0.703  all correct 0.58
+cmd1_M1024        64 commands, spacing  64: mean 0.688  final 0.688  all correct 0.69
+cmd1_M1024       128 commands, spacing   1: mean 0.755  final 0.656  all correct 0.09
+cmd1_M1024       128 commands, spacing   8: mean 0.716  final 0.469  all correct 0.14
+cmd1_M1024       128 commands, spacing  16: mean 0.691  final 0.438  all correct 0.22
+cmd1_M1024       128 commands, spacing  64: mean 0.609  final 0.500  all correct 0.39
+cmd1_M1024       256 commands, spacing   1: mean 0.579  final 0.266  all correct 0.00
+cmd1_M1024       256 commands, spacing   8: mean 0.550  final 0.281  all correct 0.00
+cmd1_M1024       256 commands, spacing  16: mean 0.471  final 0.219  all correct 0.00
+cmd1_M1024       256 commands, spacing  64: mean 0.453  final 0.281  all correct 0.08
+cmd1_M1024       512 commands, spacing   1: mean 0.439  final 0.172  all correct 0.00
+cmd1_M1024       512 commands, spacing   8: mean 0.387  final 0.172  all correct 0.00
+cmd1_M1024       512 commands, spacing  16: mean 0.359  final 0.234  all correct 0.00
+cmd1_M1024       512 commands, spacing  64: mean 0.363  final 0.203  all correct 0.00

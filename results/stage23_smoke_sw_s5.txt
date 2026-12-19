@@ -1,0 +1,17 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+continuing stage18sw_s5: stages [(128, 16), (256, 32)], 20 optimizer steps per stage, at most 20, 4 warm-up steps
+stage (128, 16): 1282 tokens per trace, 3 traces x 12 accumulation steps
+step 10  (128 commands, spacing 16, 10 steps in this stage)  loss 0.3352  answers 0.918 (last 0.750)  70s
+step 20  (128 commands, spacing 16, 20 steps in this stage)  loss 0.3307  answers 0.984 (last 0.969)  83s
+stage (128, 16) ended after 20 steps (720 traces)
+stage (256, 32): 2434 tokens per trace, 2 traces x 18 accumulation steps
+step 30  (256 commands, spacing 32, 10 steps in this stage)  loss 0.3336  answers 0.982 (last 0.922)  129s
+step 40  (256 commands, spacing 32, 20 steps in this stage)  loss 0.3329  answers 0.998 (last 0.984)  146s
+stage (256, 32) ended after 20 steps (720 traces)
+peak GPU memory 4329 MiB
+base     seed 5     64 commands, spacing   8 (   706 tokens,    8 reveals): mean 1.000  final 1.000  all correct 1.00
+base     seed 5     64 commands, spacing  32 (   628 tokens,    2 reveals): mean 1.000  final 1.000  all correct 1.00
+base     seed 5    256 commands, spacing   8 (  2746 tokens,   32 reveals): mean 0.986  final 0.938  all correct 0.77
+base     seed 5    256 commands, spacing  32 (  2434 tokens,    8 reveals): mean 0.994  final 0.969  all correct 0.97
+base     seed 5   4096 commands, spacing   8 ( 43546 tokens,  512 reveals): mean 0.325  final 0.141  all correct 0.00
+base     seed 5   4096 commands, spacing  32 ( 38554 tokens,  128 reveals): mean 0.315  final 0.250  all correct 0.00

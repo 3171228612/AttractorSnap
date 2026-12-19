@@ -1,0 +1,55 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+continuing stage18ad_s10: stages [(128, 16), (256, 32)], 416 optimizer steps per stage, at most 3328, 83 warm-up steps
+stage (128, 16): 2818 tokens per trace, 2 traces x 18 accumulation steps
+VRAM 14168 MiB: stopped my WSL process
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+continuing stage18ad_s10: stages [(128, 16), (256, 32)], 416 optimizer steps per stage, at most 3328, 83 warm-up steps
+stage (128, 16): 2818 tokens per trace, 2 traces x 18 accumulation steps
+step 100  (128 commands, spacing 16, 100 steps in this stage)  loss 0.2227  answers 0.979 (last 0.891)  436s
+step 200  (128 commands, spacing 16, 200 steps in this stage)  loss 0.2228  answers 0.990 (last 0.953)  809s
+step 300  (128 commands, spacing 16, 300 steps in this stage)  loss 0.2231  answers 1.000 (last 1.000)  1197s
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+resumed at step 300 (stage 0, 300 steps in it)
+continuing stage18ad_s10: stages [(128, 16), (256, 32)], 416 optimizer steps per stage, at most 3328, 83 warm-up steps
+Traceback (most recent call last):
+  File "/mnt/d/Pycharm Project/fastweight_control/stage23_longer.py", line 122, in <module>
+    net, failed = train_more(a.seed, a.name, a.tag, stages, a.samples, a.max_mult, a.target, a.check_every, warm=a.warm)
+  File "/mnt/d/Pycharm Project/fastweight_control/stage23_longer.py", line 62, in train_more
+    (out.loss / accum).backward()
+  File "/usr/local/lib/python3.10/dist-packages/torch/_tensor.py", line 648, in backward
+    torch.autograd.backward(
+  File "/usr/local/lib/python3.10/dist-packages/torch/autograd/__init__.py", line 353, in backward
+    _engine_run_backward(
+  File "/usr/local/lib/python3.10/dist-packages/torch/autograd/graph.py", line 824, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+  File "/usr/local/lib/python3.10/dist-packages/torch/autograd/function.py", line 307, in apply
+    return user_fn(self, *args)
+  File "/root/fwc_venv/lib/python3.10/site-packages/fla/utils/decorators.py", line 152, in wrapper
+    return fn(*processed_args, **processed_kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch/amp/autocast_mode.py", line 556, in decorate_bwd
+    return bwd(*args, **kwargs)
+  File "/root/fwc_venv/lib/python3.10/site-packages/fla/modules/activations/ops.py", line 697, in backward
+    dx, dy, z = swiglu_fwdbwd(x=x, y=y, g=dz, use_weight=True, output_contiguous=True)
+  File "/usr/local/lib/python3.10/dist-packages/torch/_dynamo/eval_frame.py", line 838, in _fn
+    return fn(*args, **kwargs)
+  File "/root/fwc_venv/lib/python3.10/site-packages/fla/backends.py", line 202, in wrapper
+    return default_function(*args, **kwargs)
+  File "/root/fwc_venv/lib/python3.10/site-packages/fla/modules/activations/ops.py", line 626, in swiglu_fwdbwd
+    swiglu_fwdbwd_kernel[lambda meta: (triton.cdiv(T, meta['B']),)](
+  File "/usr/local/lib/python3.10/dist-packages/triton/runtime/jit.py", line 347, in <lambda>
+    return lambda *args, **kwargs: self.run(grid=grid, warmup=False, *args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/triton/runtime/autotuner.py", line 395, in run
+    return self.fn.run(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/triton/runtime/autotuner.py", line 192, in run
+    timings = {config: self._bench(*args, config=config, **kwargs) for config in pruned_configs}
+  File "/usr/local/lib/python3.10/dist-packages/triton/runtime/autotuner.py", line 192, in <dictcomp>
+    timings = {config: self._bench(*args, config=config, **kwargs) for config in pruned_configs}
+  File "/usr/local/lib/python3.10/dist-packages/triton/runtime/autotuner.py", line 170, in _bench
+    return self.do_bench(kernel_call, quantiles=(0.5, 0.2, 0.8))
+  File "/root/fwc_venv/lib/python3.10/site-packages/fla/utils/env.py", line 176, in bench
+    return (do_bench or triton.runtime.driver.active.get_benchmarker())(kernel_call, quantiles=quantiles)
+  File "/usr/local/lib/python3.10/dist-packages/triton/testing.py", line 148, in do_bench
+    cache = runtime.driver.active.get_empty_cache_for_benchmark()
+  File "/usr/local/lib/python3.10/dist-packages/triton/backends/nvidia/driver.py", line 573, in get_empty_cache_for_benchmark
+    return torch.empty(int(cache_size // 4), dtype=torch.int, device='cuda')
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 256.00 MiB. GPU 0 has a total capacity of 15.99 GiB of which 9.58 GiB is free. Including non-PyTorch memory, this process has 17179869184.00 GiB memory in use. 5.12 GiB allowed; Of the allocated memory 4.68 GiB is allocated by PyTorch, and 353.51 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

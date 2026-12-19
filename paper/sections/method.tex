@@ -1,0 +1,82 @@
+\section{Post-Hoc Discovery and Control for Pretrained DeltaNet}\label{sec:method}
+
+Translating attractor snapping from synthetic toy RNNs to pretrained $80.6\text{M}$-parameter DeltaNet language models poses three practical requirements: persistent recurrent states hide in unknown attention heads among $144$ candidates, independent training seeds scatter state across $1$ to $4$ heads with optional auxiliary formatting heads, and optimal reset alignment differs between pre-evaluation commands and post-assignment delimiters. Figure~\ref{fig:pipeline} outlines our zero-retraining inference controller (\mname).
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=\textwidth]{figs/fig3_pipeline.pdf}
+  \caption{End-to-end architecture of \mname{}. Offline Stage~A uses $L=64$ traces (labels solely for Criterion~A; zero labels beyond $L=64$) and unlabelled $L=1024$ syntactic checks to isolate primary state group $G_1$ via greedy forward patching, fit RMS-whitened JL-projected joint $K=1024$ k-means++ codebooks, choose boundary timing, and add an optional format group $G_2$. Online Stage~B snaps only discovered head groups every $\Delta \in \{8, 16\}$ commands while leaving $\ge 140$ heads untouched.}
+  \label{fig:pipeline}
+\end{figure}
+
+\subsection{Pretrained DeltaNet architecture and Python execution tasks}\label{sec:method_arch}
+Every model is an $80.6\text{M}$-parameter causal \texttt{DeltaNet} \citep{yang2024deltanet,grazzi2025negative} with $18$ layers, $8$ heads per layer ($144$ total heads), hidden dimension $512$, and square per-head recurrent memory $\mathbf{S}_{\ell,h} \in \mathbb{R}^{128 \times 128}$. Crucially, following \citet{grazzi2025negative}, all layers enable negative transition eigenvalues (\texttt{allow\_neg\_eigval=True}, learning step size $\beta_t \in (0, 2)$) without a scalar forgetting gate ($\alpha_t \equiv 1$ in Eq.~\ref{eq:deltanet_update}).
+
+Models are pretrained from scratch on synthetic Python REPL execution streams generated over a deterministic $21$-token vocabulary (\texttt{a}, \texttt{b}, \texttt{c}, \texttt{d}, \texttt{e}, digits \texttt{1}--\texttt{5}, punctuation tokens \texttt{=}, \texttt{,}, \texttt{;}, \texttt{'}, \texttt{(}, \texttt{)}, \texttt{>}, spaces, newlines, and \texttt{print}). Each trace initializes five register variables \texttt{a, b, c, d, e = <perm>} and applies $L$ sequential updates interspersed with readouts every $S$ commands:
+\begin{itemize}
+  \item \textbf{Swap tracking (\texttt{sw}):} Simultaneous two-register assignments formatted as \texttt{>{}>{}> a, b = b, a; ...} followed at each $S$-step reveal by a single-variable query \texttt{print('a', a)} producing target digit answer tokens \texttt{1}--\texttt{5} (with padding between readouts).
+  \item \textbf{Permutation composition (\texttt{ad}):} Full five-register non-abelian $S_5$ assignments formatted as \texttt{>{}>{}> a, b, c, d, e = <perm>} with single-variable query readouts \texttt{print('b', b)} every $S$ steps.
+\end{itemize}
+Baseline checkpoints are trained solely with AdamW ($\text{lr}=5\times 10^{-4}$) across a four-stage short curriculum covering $(L, S) \in \{(8, 1), (16, 2), (32, 4), (64, 8)\}$ up to $L=64$ commands. For comparison against brute-force horizon scaling, we also train $4\times$-longer curriculum checkpoints extending stages up to $(128, 16)$ and $(256, 32)$ ($8\times$ total step budget). At test horizons $L \in \{64, 256, 512, 1024, 2048, 4096\}$ and reveal spacings $S \in \{1, 8, 32, 64\}$, we evaluate \textit{mean} accuracy across all reveals, \textit{final} accuracy on the terminal reveal, and sequence-wide \textit{all-correct} exact execution rate.
+
+\subsection{Stage A: Offline greedy localization, joint calibration, and format repair}\label{sec:method_stageA}
+All discovery choices were developed and frozen on development seeds $1$ to $8$ prior to held-out evaluation on seeds $9$ to $12$. Offline discovery requires no labels past training length $L=64$ and zero gradient updates (Algorithm~\ref{alg:discover}):
+
+\begin{enumerate}
+  \item \textbf{Greedy causal head patching directly yielding $G_1$ ($L=64$, unlabelled).} Given $128$ paired $L=64, S=8$ traces $P$ and $Q$ whose initial registers differ before sharing identical commands for $N=56$ steps, we substitute per-head recurrent caches $\mathbf{S}_{\ell,h}^{(Q)}$ from $Q$ into $P$ immediately before the shared suffix and measure forward agreement $\mathrm{agree}(S = \mathrm{all})$ against replacing all $144$ heads. Starting from $S = \emptyset$ and baseline agreement $c = \mathrm{agree}(\emptyset = \mathrm{all})$, while $c < 1.0$, each round adds the unused head $h$ maximizing $\mathrm{agree}(S \cup \{h\} = \mathrm{all})$ (ties broken by lowest layer then head index) and stops as soon as the best candidate fails to improve agreement ($\max_h \mathrm{agree}(S \cup \{h\}) \le c + 10^{-9}$). This label-free procedure directly forms the coupled primary state group $G_1$ ($1$ to $4$ heads per checkpoint), replacing early development ARI clustering (\texttt{v1}, Section~\ref{sec:exp_cohort}, where $0.25$ was the ARI merge threshold retained in legacy file tags).
+  \item \textbf{RMS normalization, JL projection, and joint k-means++ ($L=64$, unlabelled).} For each candidate boundary rule $b \in \{\mathrm{cmd}, \mathrm{eq}\}$ (snapping right after each command semicolon or right at the assignment \texttt{=} delimiter), we extract post-step matrices for all heads $h \in G_1$ across $512$ training-horizon traces ($L=64, S=8$). We project each flattened matrix through a fixed deterministic matrix $\mathbf{R} \in \mathbb{R}^{16{,}384 \times 512}$ with entries $\mathcal{N}(0, 1/128^2)$ and rescale each head by its empirical centered RMS norm $\sigma_h$. We then fit a joint $K=1024$ k-means++ codebook ($30$ iterations) over the concatenated normalized projections $\mathcal{C}_1 \in \mathbb{R}^{K \times |G_1|\cdot 512}$ alongside exact \texttt{fp16} cluster mean matrices $\mathbf{M}_1 \in \mathbb{R}^{K \times |G_1| \times 128 \times 128}$.
+  \item \textbf{Criterion A boundary selection ($L=64$, training-horizon labels only).} Between boundary placements $b \in \{\mathrm{cmd}, \mathrm{eq}\}$, Criterion~A selects whichever placement maximizes joint $G_1$-snapped answer accuracy against training-horizon ($L=64, S=8$) labels across $256$ rollouts (breaking ties in favor of $\mathrm{cmd}$; zero labels beyond $L=64$ are ever used).
+  \item \textbf{Unlabelled autoregressive syntactic audit and single-head repair ($L=1024$).} Secondary heads outside $G_1$ occasionally drift into printing variable identifiers instead of digits under autoregressive rollouts without corrupting internal symbolic state. To detect this failure without labels, Stage~A runs an autoregressive syntactic check across $64$ traces at $L=1024, S \in \{1, 8, 64\}$ substituting predicted answer tokens back into the stream. Whenever the fraction of legal digit tokens (\texttt{1}--\texttt{5}) falls below $0.999$ with at least $10$ non-digit emissions, we scan each remaining head outside $G_1$ on $128$ traces across $9$ stops $\{512, 576, \dots, 1024\}$ using a $24$-command reference cache. Any head removing $\ge 50\%$ of non-digit tokens enters auxiliary group $G_2$, whose joint $K=1024$ codebook is fitted on the $L=64$ corpus.
+\end{enumerate}
+
+\begin{algorithm}[htbp]
+  \caption{Stage A: Offline Head Discovery and Codebook Calibration (Zero Gradient Steps)}
+  \label{alg:discover}
+  \begin{algorithmic}[1]
+    \REQUIRE Pretrained DeltaNet $\mathcal{M}$, $128$ paired $L=64$ traces $\{(P_i,Q_i)\}$, $512$ unlabelled $L=64$ traces $\mathcal{D}_{64}$, $256$ labelled $L=64$ traces $\mathcal{D}_{64}^{\mathrm{lbl}}$, $64$ unlabelled $L=1024$ prompts $\mathcal{D}_{1024}$, codebook size $K=1024$, projection $\mathbf{R}\sim\mathcal{N}(0,1/128^2)$.
+    \STATE Initialize $G_1 \leftarrow \emptyset$ and $c \leftarrow \mathrm{agree}(\emptyset = \mathrm{all})$ at $N=56$ over all $144$ heads.
+    \WHILE{$c < 1.0$}
+      \STATE $h^\star \leftarrow \arg\max_{h \notin G_1} \mathrm{agree}(G_1 \cup \{h\} = \mathrm{all})$; \textbf{if} $\mathrm{agree}(G_1 \cup \{h^\star\}) \le c + 10^{-9}$ \textbf{then break}
+      \STATE $G_1 \leftarrow G_1 \cup \{h^\star\}$; $c \leftarrow \mathrm{agree}(G_1 = \mathrm{all})$.
+    \ENDWHILE
+    \FOR{boundary rule $b \in \{\mathrm{cmd}, \mathrm{eq}\}$}
+      \STATE Collect flattened head matrices on $\mathcal{D}_{64}$ for $G_1$; compute RMS scales $\{\sigma_h\}$ and project with $\mathbf{R}$.
+      \STATE Fit joint $K$-means++ codebook $(\mathcal{C}_1^{(b)}, \mathbf{M}_1^{(b)})$ over concatenated scaled projections of $G_1$.
+      \STATE Measure snapped answer accuracy $A_b$ on $\mathcal{D}_{64}^{\mathrm{lbl}}$ (\textbf{Criterion A}, $L=64$ labels only).
+    \ENDFOR
+    \STATE Choose $b^\star \leftarrow \arg\max_{b \in \{\mathrm{cmd},\mathrm{eq}\}} A_b$ (ties $\to \mathrm{cmd}$), yielding $G_1$ and $(\mathcal{C}_1, \mathbf{M}_1)$.
+    \STATE Run autoregressive $G_1$-snapped rollout on $\mathcal{D}_{1024}$ and compute legal digit fraction $f_{\mathrm{dig}}$.
+    \IF{$f_{\mathrm{dig}} < 0.999$ and non-digit count $\ge 10$}
+      \STATE Scan non-$G_1$ heads across $9$ stops $\{512,\dots,1024\}$ and add heads reducing non-digit tokens by $\ge 50\%$ into auxiliary format group $G_2$; fit joint codebook $(\mathcal{C}_2, \mathbf{M}_2)$ on $\mathcal{D}_{64}$.
+    \ENDIF
+    \RETURN Discovered groups $\{G_m\}$, boundary rule $b^\star$, scales $\{\sigma_h\}$, and codebooks $\{(\mathcal{C}_m, \mathbf{M}_m)\}$.
+  \end{algorithmic}
+\end{algorithm}
+
+\subsection{Stage B: Sparse online piece-wise attractor snapping}\label{sec:method_stageB}
+At deployment, incoming sequences of arbitrary length $L$ are segmented at command boundaries $t_1 < t_2 < \dots < t_M$ separated by fixed cadence $\Delta$ (default $\Delta = 8$ or $\Delta = 16$). Between consecutive snap points $[t_{j-1}, t_j)$, $\mathcal{M}$ runs its standard parallel DeltaNet pass with recurrent caches enabled. Strictly at each boundary $t_j$, Stage~B projects and whitens each active group state $\mathcal{S}[G_m]$ using fixed $\mathbf{R}$ and scales $\sigma_h$, selects its nearest codebook entry in Euclidean distance on the projected subspace, and overwrites only the active group matrices in \texttt{fp16}/\texttt{bf16} (Algorithm~\ref{alg:snap}):
+\begin{equation}\label{eq:snap_rule}
+  k^\star = \arg\min_{k \in \{1,\dots,K\}} \left\| \bigoplus_{h \in G_m} \frac{\mathbf{R}^\top \mathrm{vec}(\mathbf{S}_h(t_j))}{\sigma_h}-\mathbf{c}_{m,k} \right\|_2^2,
+  \qquad
+  \mathbf{S}_{G_m}(t_j) \leftarrow \mathbf{M}_{m, k^\star}.
+\end{equation}
+All remaining $\ge 140$ heads retain their continuous fast-weight caches intact without interruption.
+
+\begin{algorithm}[htbp]
+  \caption{Stage B: Sparse Inference-Time Attractor Snapping (\mname)}
+  \label{alg:snap}
+  \begin{algorithmic}[1]
+    \REQUIRE Pretrained DeltaNet $\mathcal{M}$, active head groups $\{G_m\}$, projection $\mathbf{R}$, scales $\{\sigma_h\}$, codebooks $\{(\mathcal{C}_m, \mathbf{M}_m)\}$, boundary rule $b^\star$, snap cadence $\Delta$.
+    \STATE Identify boundary indices $t_1 < t_2 < \dots < t_M$ every $\Delta$ commands under rule $b^\star$.
+    \STATE Initialize recurrent cache $\mathcal{S} \leftarrow \text{None}$.
+    \FOR{$j = 1, \dots, M + 1$}
+      \STATE Forward segment $\mathbf{x}_{t_{j-1}:t_j}$ through $\mathcal{M}$ in chunkwise mode, updating $\mathcal{S}$ in-place.
+      \IF{$j \le M$}
+        \FOR{each active group $G_m$}
+          \STATE Project and normalize $\mathbf{q} \leftarrow \bigoplus_{h \in G_m} \sigma_h^{-1} \mathbf{R}^\top \mathrm{vec}(\mathcal{S}[h])$.
+          \STATE Find $k^\star \leftarrow \arg\min_{k} \|\mathbf{q}-\mathbf{c}_{m,k}\|_2^2$ and set $\mathcal{S}[G_m] \leftarrow \mathbf{M}_{m, k^\star}$.
+        \ENDFOR
+      \ENDIF
+    \ENDFOR
+  \end{algorithmic}
+\end{algorithm}

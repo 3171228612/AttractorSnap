@@ -1,0 +1,9 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+clip q0.95     64 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00  (head-states scaled back: 0.04)
+clip q0.95     64 commands, spacing  16: mean 1.000  final 1.000  all correct 1.00  (head-states scaled back: 0.00)
+clip q0.95    128 commands, spacing   8: mean 0.966  final 0.812  all correct 0.67  (head-states scaled back: 0.43)
+clip q0.95    128 commands, spacing  16: mean 0.984  final 0.969  all correct 0.88  (head-states scaled back: 0.27)
+clip q0.95    256 commands, spacing   8: mean 0.721  final 0.281  all correct 0.00  (head-states scaled back: 0.65)
+clip q0.95    256 commands, spacing  16: mean 0.736  final 0.297  all correct 0.03  (head-states scaled back: 0.54)
+clip q0.95    512 commands, spacing   8: mean 0.468  final 0.141  all correct 0.00  (head-states scaled back: 0.77)
+clip q0.95    512 commands, spacing  16: mean 0.483  final 0.203  all correct 0.00  (head-states scaled back: 0.69)

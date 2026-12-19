@@ -1,0 +1,13 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+continuing stage18sw_s9: stages [(128, 16), (256, 32)], 416 optimizer steps per stage, at most 3328, 83 warm-up steps
+stage (128, 16): 1282 tokens per trace, 3 traces x 12 accumulation steps
+step 100  (128 commands, spacing 16, 100 steps in this stage)  loss 0.3109  answers 0.963 (last 0.875)  227s
+step 200  (128 commands, spacing 16, 200 steps in this stage)  loss 0.3098  answers 0.992 (last 0.984)  419s
+step 300  (128 commands, spacing 16, 300 steps in this stage)  loss 0.3099  answers 1.000 (last 1.000)  613s
+step 400  (128 commands, spacing 16, 400 steps in this stage)  loss 0.3101  answers 1.000 (last 1.000)  801s
+step 500  (128 commands, spacing 16, 500 steps in this stage)  loss 0.3107  answers 1.000 (last 1.000)  1003s
+stage (128, 16) ended after 500 steps (18000 traces)
+stage (256, 32): 2434 tokens per trace, 2 traces x 18 accumulation steps
+step 600  (256 commands, spacing 32, 100 steps in this stage)  loss 0.3267  answers 0.990 (last 0.953)  1332s
+step 700  (256 commands, spacing 32, 200 steps in this stage)  loss 0.3206  answers 0.998 (last 0.984)  1673s
+step 800  (256 commands, spacing 32, 300 steps in this stage)  loss 0.3207  answers 0.955 (last 0.844)  2025s

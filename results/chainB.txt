@@ -1,0 +1,60 @@
+0 already done, 13 to run
+started c32:2, free RAM 16.7 GB
+finished c32:2 (exit 0), free RAM 16.5 GB
+started none:2, free RAM 16.5 GB
+finished none:2 (exit 0), free RAM 16.7 GB
+started f32:2, free RAM 16.7 GB
+finished f32:2 (exit 0), free RAM 18.0 GB
+started c32:3, free RAM 18.0 GB
+finished c32:3 (exit 0), free RAM 18.0 GB
+started none:3, free RAM 18.0 GB
+finished none:3 (exit 0), free RAM 17.8 GB
+started c32:4, free RAM 17.8 GB
+finished c32:4 (exit 0), free RAM 18.0 GB
+started none:4, free RAM 18.0 GB
+finished none:4 (exit 0), free RAM 18.0 GB
+started c8:0, free RAM 18.0 GB
+finished c8:0 (exit 0), free RAM 18.0 GB
+started c8:1, free RAM 18.0 GB
+finished c8:1 (exit 0), free RAM 18.2 GB
+started c8:2, free RAM 18.2 GB
+finished c8:2 (exit 0), free RAM 18.0 GB
+started c64:0, free RAM 18.0 GB
+finished c64:0 (exit 0), free RAM 19.2 GB
+started c64:1, free RAM 19.2 GB
+finished c64:1 (exit 0), free RAM 18.0 GB
+started c64:2, free RAM 18.0 GB
+finished c64:2 (exit 0), free RAM 18.0 GB
+all done
+0 already done, 7 to run
+started s3_k32:3, free RAM 18.0 GB
+finished s3_k32:3 (exit 0), free RAM 18.0 GB
+started s3_none:3, free RAM 18.0 GB
+finished s3_none:3 (exit 0), free RAM 18.0 GB
+started s3_k8:2, free RAM 18.0 GB
+finished s3_k8:2 (exit 0), free RAM 18.0 GB
+started s3_k32:4, free RAM 18.0 GB
+finished s3_k32:4 (exit 0), free RAM 18.0 GB
+started s3_none:4, free RAM 18.0 GB
+finished s3_none:4 (exit 0), free RAM 18.0 GB
+started s3_k8:3, free RAM 18.0 GB
+finished s3_k8:3 (exit 0), free RAM 18.0 GB
+started s3_k8:4, free RAM 18.0 GB
+finished s3_k8:4 (exit 0), free RAM 16.0 GB
+all done
+{"group": "s3", "variant": "k32", "seed": 0, "K": 32, "erasure_spectrum": [0.0084, 0.0104, 0.0193, 0.0319, 0.0366, 0.0603, 0.0707, 0.0966, 0.1998, 0.2666, 0.4267, 1.1204, 5.4813, 5.7161, 5.7637, 5.9415], "junk_dims": {"t0.5": 11, "gap": 12}, "8192": {"base": {"state_perfect": 0.0, "state_acc": {"1-1
+{"group": "s3", "variant": "k32", "seed": 1, "K": 32, "erasure_spectrum": [0.0019, 0.0042, 0.0083, 0.0147, 0.0239, 0.0269, 0.0631, 0.1092, 0.1546, 0.2278, 0.3678, 0.7324, 5.5902, 5.6673, 5.7255, 6.0016], "junk_dims": {"t0.5": 11, "gap": 12}, "8192": {"base": {"state_perfect": 0.0, "state_acc": {"1-1
+{"group": "s3", "variant": "k32", "seed": 2, "K": 32, "erasure_spectrum": [0.0062, 0.0072, 0.0144, 0.0217, 0.027, 0.0437, 0.0796, 0.1165, 0.1526, 0.2574, 0.6967, 1.8125, 5.167, 5.7023, 5.7963, 6.1017], "junk_dims": {"t0.5": 10, "gap": 12}, "8192": {"base": {"state_perfect": 0.0, "state_acc": {"1-128
+{"group": "s3", "variant": "k32", "seed": 3, "K": 32, "erasure_spectrum": [0.0107, 0.0132, 0.018, 0.0287, 0.0365, 0.0441, 0.0646, 0.1115, 0.1412, 0.4169, 0.7805, 1.6039, 5.721, 5.8061, 5.821, 5.8498], "junk_dims": {"t0.5": 10, "gap": 12}, "8192": {"base": {"state_perfect": 0.0, "state_acc": {"1-128"
+{"group": "s3", "variant": "k32", "seed": 4, "K": 32, "erasure_spectrum": [0.0011, 0.0021, 0.0073, 0.0094, 0.0176, 0.0256, 0.0305, 0.0551, 0.0753, 0.1622, 0.1695, 0.2692, 5.424, 5.7851, 5.8717, 6.1081], "junk_dims": {"t0.5": 12, "gap": 12}, "8192": {"base": {"state_perfect": 0.0, "state_acc": {"1-12
+{"group": "s3", "variant": "k8", "seed": 1, "K": 8, "erasure_spectrum": [0.0031, 0.006, 0.0101, 0.0122, 0.0186, 0.0454, 0.0573, 0.0749, 0.1087, 0.151, 0.2508, 0.5186, 5.4689, 5.678, 5.8309, 6.0849], "junk_dims": {"t0.5": 11, "gap": 12}, "8192": {"base": {"state_perfect": 0.0, "state_acc": {"1-128": 
+{"group": "s3", "variant": "k8", "seed": 2, "K": 8, "erasure_spectrum": [0.0111, 0.0118, 0.0146, 0.0407, 0.058, 0.0842, 0.1528, 0.1987, 0.2926, 0.4244, 0.8265, 2.964, 5.1726, 5.619, 5.7061, 5.9057], "junk_dims": {"t0.5": 10, "gap": 11}, "8192": {"base": {"state_perfect": 0.0, "state_acc": {"1-128": 
+{"group": "s3", "variant": "k8", "seed": 3, "K": 8, "erasure_spectrum": [0.0065, 0.0125, 0.0167, 0.0215, 0.0299, 0.0377, 0.0591, 0.0897, 0.1093, 0.1574, 0.671, 1.1963, 5.6436, 5.7924, 5.8544, 5.8716], "junk_dims": {"t0.5": 10, "gap": 12}, "8192": {"base": {"state_perfect": 0.0, "state_acc": {"1-128"
+{"group": "s3", "variant": "k8", "seed": 4, "K": 8, "erasure_spectrum": [0.0051, 0.0057, 0.0118, 0.0174, 0.0244, 0.0519, 0.0707, 0.3988, 0.5028, 1.0248, 1.2617, 1.6135, 5.2095, 5.5352, 5.6584, 6.1624], "junk_dims": {"t0.5": 8, "gap": 7}, "8192": {"base": {"state_perfect": 0.0, "state_acc": {"1-128":
+{"group": "s3", "variant": "none", "seed": 0, "K": 0, "erasure_spectrum": [0.0069, 0.0158, 0.0188, 0.0285, 0.0333, 0.0354, 0.063, 0.0713, 0.1054, 0.2213, 0.3718, 1.2272, 5.4947, 5.7193, 5.8613, 5.8917], "junk_dims": {"t0.5": 11, "gap": 12}, "8192": {"base": {"state_perfect": 0.0, "state_acc": {"1-12
+{"group": "s3", "variant": "none", "seed": 1, "K": 0, "erasure_spectrum": [0.004, 0.0066, 0.015, 0.0183, 0.026, 0.0362, 0.0497, 0.0788, 0.1622, 0.2709, 0.4033, 0.6867, 5.2961, 5.5037, 5.8896, 6.3287], "junk_dims": {"t0.5": 11, "gap": 12}, "8192": {"base": {"state_perfect": 0.0, "state_acc": {"1-128"
+{"group": "s3", "variant": "none", "seed": 2, "K": 0, "erasure_spectrum": [0.0044, 0.0077, 0.0125, 0.0351, 0.0456, 0.0968, 0.1735, 0.1998, 0.4501, 0.5547, 0.9293, 2.2101, 5.3138, 5.3935, 5.5841, 5.821], "junk_dims": {"t0.5": 9, "gap": 3}, "8192": {"base": {"state_perfect": 0.0, "state_acc": {"1-128"
+{"group": "s3", "variant": "none", "seed": 3, "K": 0, "erasure_spectrum": [0.006, 0.0174, 0.0215, 0.0297, 0.0499, 0.0664, 0.0821, 0.1106, 0.21, 0.29, 0.8343, 1.461, 5.5792, 5.6954, 5.7734, 5.8657], "junk_dims": {"t0.5": 10, "gap": 12}, "8192": {"base": {"state_perfect": 0.0, "state_acc": {"1-128": 1
+{"group": "s3", "variant": "none", "seed": 4, "K": 0, "erasure_spectrum": [0.0025, 0.0047, 0.0084, 0.0125, 0.0204, 0.0314, 0.0404, 0.0654, 0.1115, 0.1779, 0.405, 0.662, 5.1929, 5.5765, 5.7654, 6.008], "junk_dims": {"t0.5": 11, "gap": 12}, "8192": {"base": {"state_perfect": 0.0, "state_acc": {"1-128"
+{"group": "a5g", "variant": "k8", "seed": 4, "M": 128, "n_h": 2, "d_k": 16, "steps": [3000, 3000], "lr": 0.003, "tokens": "gen2", "curric": false, "K": 8, "train_seconds": 159.9, "quant_err": 9.293081283569336, "nn_dist2": 1788.6932373046875, "beta0": 0.00559067356628944, "sec_per_step": [0.00688897
+chain B done

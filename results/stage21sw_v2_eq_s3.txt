@@ -1,0 +1,31 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+greedy selection over 144 heads; answers equal to those after a transplant of all heads: without any transplant 0.203
+  round 1: 3 heads improve; best L13H7 0.234  L16H4 0.227  L17H0 0.219
+  round 2: 3 heads improve; best L17H0 0.922  L16H4 0.891  L16H7 0.367
+  round 3: 3 heads improve; best L16H4 1.000  L16H7 0.992  L17H2 0.938
+selected: L13H7 + L16H4 + L17H0; answers equal to a transplant of all heads 1.000
+3 heads
+L13H7: 1024 codewords, distortion / variance 0.383, purity by state 0.980
+L16H4: 1024 codewords, distortion / variance 0.337, purity by state 0.994
+L17H0: 1024 codewords, distortion / variance 0.355, purity by state 0.994
+largest agreements between two heads: 0.312 0.303 0.272
+group 0: L13H7+L16H4+L17H0  agreement inside 0.272-0.312, with other heads at most nan; joint clustering: 1024 codewords, purity by state 0.996
+none    : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 0.586 final 0.125
+group 0 : snap in range (64 commands) mean 0.993 final 0.980   snap on 512 commands mean 0.943 final 0.875
+none    : transplant in range: follows P 1.000   (follows Q 0.203)
+group 0 : transplant in range: follows P 0.203   (follows Q 1.000)
+chosen by C (lowest follows P): group 0 = L13H7+L16H4+L17H0
+chosen by B (highest mean on 512 commands): group 0 = L13H7+L16H4+L17H0
+evaluation table, selected: L13H7+L16H4+L17H0
+selected    64 commands, spacing   1: mean 0.993  final 1.000  all correct 0.98
+selected    64 commands, spacing   8: mean 0.992  final 0.984  all correct 0.95
+selected    64 commands, spacing  64: mean 0.984  final 0.984  all correct 0.98
+selected   256 commands, spacing   1: mean 0.996  final 0.969  all correct 0.95
+selected   256 commands, spacing   8: mean 0.958  final 0.891  all correct 0.83
+selected   256 commands, spacing  64: mean 0.984  final 0.969  all correct 0.94
+selected   512 commands, spacing   1: mean 0.991  final 0.969  all correct 0.95
+selected   512 commands, spacing   8: mean 0.942  final 0.891  all correct 0.78
+selected   512 commands, spacing  64: mean 0.932  final 0.922  all correct 0.83
+selected  1024 commands, spacing   1: mean 0.981  final 0.938  all correct 0.91
+selected  1024 commands, spacing   8: mean 0.904  final 0.844  all correct 0.52
+selected  1024 commands, spacing  64: mean 0.930  final 0.828  all correct 0.72

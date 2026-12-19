@@ -1,0 +1,18 @@
+\begin{table}[pos=htbp]
+  \centering
+  \caption{Component ablation across all eight held-out 80.6M DeltaNet models ($L=64$ in-distribution and $L=1024, S=8$ extrapolation).}
+  \label{tab:ablation}
+  \begin{tabular}{lcccc}
+    \toprule
+    Configuration & $64_8$ Final & $1024_8$ Mean & $1024_8$ Final & $1024_8$ All-correct \\
+    \midrule
+    Unsnapped baseline & $0.996$ & $0.370$ & $0.156$ & $0.000$ \\
+    Norm clipping ($q=0.95$) & $0.998$ & $0.379$ & $0.154$ & $0.000$ \\
+    Random non-state heads ($K=1024$) & $0.998$ & $0.368$ & $0.160$ & $0.000$ \\
+    Wrong boundary timing & $0.906$ & $0.816$ & $0.766$ & $0.566$ \\
+    Per-head independent codebooks & $0.998$ & $0.972$ & $0.953$ & $0.582$ \\
+    Primary state group only ($G_1$) & $1.000$ & $0.993$ & $0.998$ & $0.881$ \\
+    Full discovery (Criterion C, Ours) & $1.000$ & $1.000$ & $1.000$ & $1.000$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}

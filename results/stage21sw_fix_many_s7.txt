@@ -1,0 +1,25 @@
+heads from stage19dsw_thr0.25_eq_K1024_v2_criteria_s7.json: L15H6 + L17H1
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+6 heads
+L13H7: 1024 codewords, distortion / variance 0.202, purity by state 0.100
+L14H0: 1024 codewords, distortion / variance 0.172, purity by state 0.089
+L15H6: 1024 codewords, distortion / variance 0.302, purity by state 0.996
+L16H2: 1024 codewords, distortion / variance 0.216, purity by state 0.089
+L17H1: 1024 codewords, distortion / variance 0.298, purity by state 0.997
+L17H7: 1024 codewords, distortion / variance 0.257, purity by state 0.094
+largest agreements between two heads: 0.386 0.130 0.118 0.099 0.088 0.084 0.065 0.024 0.022 0.022 0.022 0.021
+group 0: L15H6+L17H1  agreement inside 0.386-0.386, with other heads at most 0.024; joint clustering: 1024 codewords, purity by state 0.997
+group 1: L13H7+L14H0+L16H2+L17H7  agreement inside 0.065-0.130, with other heads at most 0.024; joint clustering: 1024 codewords, purity by state 0.087
+evaluation table, union: L15H6+L17H1 | L13H7+L14H0+L16H2+L17H7
+union    64 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+union    64 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+union    64 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+union   256 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+union   256 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+union   256 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+union   512 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+union   512 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+union   512 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+union  1024 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+union  1024 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+union  1024 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00

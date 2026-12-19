@@ -1,0 +1,26 @@
+VRAM 15489 MiB: stopped my GPU processes
+all  seed 0  before: in range var 1.0000 reg 1.0000 | 8192 dense: var 0.3825 reg 0.9994 | 8192: spacing 64 0.4120, 512 0.3196 | 32768, spacing 512: 0.2844 (all correct 0.03)
+              snap, untrained: in range var 1.0000 reg 1.0000 | 8192 dense: var 0.8983 reg 0.9988 | 8192: spacing 64 0.9988, 512 1.0000 | 32768, spacing 512: 0.9908 (all correct 0.97)
+              after:  in range var 1.0000 reg 1.0000 | 8192 dense: var 1.0000 reg 0.9781 | 8192: spacing 64 1.0000, 512 1.0000 | 32768, spacing 512: 1.0000 (all correct 1.00)
+              after, snap off: in range var 1.0000 reg 1.0000 | 8192 dense: var 0.9535 reg 0.9772 | 8192: spacing 64 1.0000, 512 1.0000 | 32768, spacing 512: 0.9060 (all correct 0.53)
+              heads: L0H1 1d ends 0.08/32cw inside 0.06/114cw; L0H2 1d ends 0.07/25cw inside 0.05/75cw; L1H0 4d ends 0.05/10cw inside 0.06/90cw; L1H1 1d ends 0.06/14cw inside 0.05/76cw; L1H2 3d ends 0.03/2cw inside 0.14/252cw; L1H3 2d ends 0.04/6cw inside 0.03/25cw
+all  seed 1  before: in range var 1.0000 reg 1.0000 | 8192 dense: var 0.3897 reg 0.9996 | 8192: spacing 64 0.3735, 512 0.4845 | 32768, spacing 512: 0.2385 (all correct 0.00)
+              snap, untrained: in range var 0.9966 reg 1.0000 | 8192 dense: var 0.6617 reg 0.9990 | 8192: spacing 64 0.8554, 512 0.8351 | 32768, spacing 512: 0.4725 (all correct 0.03)
+              after:  in range var 0.9997 reg 1.0000 | 8192 dense: var 0.9584 reg 0.9975 | 8192: spacing 64 0.9807, 512 0.9794 | 32768, spacing 512: 0.7982 (all correct 0.38)
+              after, snap off: in range var 1.0000 reg 1.0000 | 8192 dense: var 0.8471 reg 0.9998 | 8192: spacing 64 0.9892, 512 0.9588 | 32768, spacing 512: 0.3028 (all correct 0.00)
+              heads: L0H2 1d ends 0.02/1cw inside 0.03/31cw; L1H0 1d ends 0.06/16cw inside 0.05/59cw; L1H1 3d ends 0.08/22cw inside 0.13/311cw; L1H2 4d ends 0.05/9cw inside 0.22/527cw; L1H3 2d ends 0.07/16cw inside 0.09/169cw
+all  seed 2  before: in range var 1.0000 reg 1.0000 | 8192 dense: var 0.3823 reg 0.9994 | 8192: spacing 64 0.4253, 512 0.3608 | 32768, spacing 512: 0.2133 (all correct 0.02)
+              snap, untrained: in range var 1.0000 reg 1.0000 | 8192 dense: var 0.4963 reg 0.9981 | 8192: spacing 64 0.7747, 512 0.7216 | 32768, spacing 512: 0.3922 (all correct 0.02)
+              after:  in range var 1.0000 reg 1.0000 | 8192 dense: var 1.0000 reg 0.9952 | 8192: spacing 64 1.0000, 512 1.0000 | 32768, spacing 512: 1.0000 (all correct 1.00)
+              after, snap off: in range var 1.0000 reg 1.0000 | 8192 dense: var 0.9623 reg 0.9958 | 8192: spacing 64 1.0000, 512 1.0000 | 32768, spacing 512: 0.9748 (all correct 0.84)
+              heads: L0H0 1d ends 0.12/58cw inside 0.09/186cw; L0H1 1d ends 0.03/5cw inside 0.02/15cw; L0H2 1d ends 0.03/6cw inside 0.02/20cw; L1H0 2d ends 0.03/5cw inside 0.05/54cw; L1H1 6d ends 0.02/1cw inside 0.05/62cw; L1H2 3d ends 0.05/8cw inside 0.07/101cw; L1H3 1d ends 0.03/5cw inside 0.05/66cw
+all  seed 1  before: in range var 0.9998 reg 1.0000 | 8192 dense: var 0.9973 reg 0.9990 | 8192: spacing 64 0.6710, 512 0.4100 | 32768, spacing 512: 0.3855 (all correct 0.02)
+              snap, untrained: in range var 0.9995 reg 1.0000 | 8192 dense: var 0.9961 reg 0.9990 | 8192: spacing 64 0.7342, 512 0.4800 | 32768, spacing 512: 0.4739 (all correct 0.00)
+              after:  in range var 0.9950 reg 1.0000 | 8192 dense: var 0.9905 reg 0.9998 | 8192: spacing 64 0.6865, 512 0.4700 | 32768, spacing 512: 0.3696 (all correct 0.03)
+              after, snap off: in range var 0.9983 reg 1.0000 | 8192 dense: var 0.9918 reg 0.9994 | 8192: spacing 64 0.6198, 512 0.4100 | 32768, spacing 512: 0.3492 (all correct 0.02)
+              heads: L0H0 7d ends 0.99/19cw inside 0.63/89cw; L0H1 1d ends 0.24/20cw inside 0.23/74cw; L1H0 2d ends 0.24/11cw inside 0.23/54cw; L1H1 1d ends 0.21/5cw inside 0.19/9cw; L1H2 4d ends 0.20/2cw inside 0.19/11cw; L1H3 1d ends 0.18/1cw inside 0.21/23cw
+all  seed 8  before: in range var 1.0000 reg 1.0000 | 8192 dense: var 1.0000 reg 0.9992 | 8192: spacing 64 0.7890, 512 0.5000 | 32768, spacing 512: 0.4717 (all correct 0.03)
+              snap, untrained: in range var 0.9993 reg 1.0000 | 8192 dense: var 0.9996 reg 0.9989 | 8192: spacing 64 0.9774, 512 0.9700 | 32768, spacing 512: 0.8934 (all correct 0.52)
+              after:  in range var 1.0000 reg 1.0000 | 8192 dense: var 1.0000 reg 0.9981 | 8192: spacing 64 1.0000, 512 1.0000 | 32768, spacing 512: 1.0000 (all correct 1.00)
+              after, snap off: in range var 1.0000 reg 1.0000 | 8192 dense: var 1.0000 reg 0.9981 | 8192: spacing 64 0.9523, 512 0.7800 | 32768, spacing 512: 0.5533 (all correct 0.03)
+              heads: L0H0 1d ends 0.22/17cw inside 0.21/62cw; L0H2 1d ends 0.27/36cw inside 0.24/97cw; L0H3 1d ends 0.18/1cw inside 0.18/4cw; L1H0 5d ends 1.00/12cw inside 0.72/152cw; L1H1 2d ends 0.19/3cw inside 0.25/73cw; L1H2 1d ends 0.23/10cw inside 0.22/33cw; L1H3 5d ends 0.63/65cw inside 0.58/455cw

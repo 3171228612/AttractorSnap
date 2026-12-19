@@ -1,0 +1,21 @@
+heads from stage19dsw_thr0.25_eq_K1024_v2_criteria_s6.json: L17H5
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+2 heads
+L16H6: 1024 codewords, distortion / variance 0.120, purity by state 0.087
+L17H5: 1024 codewords, distortion / variance 0.132, purity by state 1.000
+largest agreements between two heads: 0.022
+group 0: L17H5  agreement inside nan-nan, with other heads at most 0.022; joint clustering: 1024 codewords, purity by state 1.000
+group 1: L16H6  agreement inside nan-nan, with other heads at most 0.022; joint clustering: 1024 codewords, purity by state 0.087
+evaluation table, union: L17H5 | L16H6
+union    64 commands, spacing   1: mean 1.000  final 1.000  all correct 0.98
+union    64 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+union    64 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+union   256 commands, spacing   1: mean 1.000  final 1.000  all correct 0.98
+union   256 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+union   256 commands, spacing  64: mean 0.996  final 0.984  all correct 0.98
+union   512 commands, spacing   1: mean 1.000  final 1.000  all correct 0.97
+union   512 commands, spacing   8: mean 1.000  final 1.000  all correct 0.97
+union   512 commands, spacing  64: mean 0.990  final 0.953  all correct 0.92
+union  1024 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+union  1024 commands, spacing   8: mean 0.999  final 1.000  all correct 0.95
+union  1024 commands, spacing  64: mean 0.982  final 0.953  all correct 0.73

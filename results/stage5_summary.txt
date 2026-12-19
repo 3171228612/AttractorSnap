@@ -1,0 +1,58 @@
+== s3_none  (n=3)
+  seed 0: STATE acc 1-128:1.000, 129-512:0.993, 513-2048:0.330  perfect@2048 0.00  perfect@8192 0.00
+          poles: 3-cycle angle err 0.06/0.07 deg, |pole| 0.9945/0.9969; swap eigenvalue -0.9944/-0.9946/-0.9970; identity deviation 1.8065
+          perturb -> state acc 65-128 / 129-512: clean:1.00/0.99, 0.35:0.89/0.67, 0.45:0.76/0.52, 0.55:0.02/0.22
+  seed 1: STATE acc 1-128:1.000, 129-512:0.932, 513-2048:0.347  perfect@2048 0.00  perfect@8192 0.00
+          poles: 3-cycle angle err 0.02/0.03 deg, |pole| 0.9926/0.9924; swap eigenvalue -0.9958/-0.9970/-0.9992; identity deviation 1.8626
+          perturb -> state acc 65-128 / 129-512: clean:1.00/0.93, 0.35:0.94/0.71, 0.45:0.73/0.52, 0.55:0.06/0.23
+  seed 2: STATE acc 1-128:1.000, 129-512:1.000, 513-2048:0.420  perfect@2048 0.00  perfect@8192 0.00
+          poles: 3-cycle angle err 0.39/0.02 deg, |pole| 0.9967/0.9973; swap eigenvalue -0.9983/-0.9986/-0.9966; identity deviation 1.7650
+          perturb -> state acc 65-128 / 129-512: clean:1.00/1.00, 0.35:0.82/0.67, 0.45:0.69/0.47, 0.55:0.13/0.27
+== s3_snap  (n=3)
+  seed 0: STATE acc 1-128:1.000, 129-512:1.000, 513-2048:1.000  perfect@2048 1.00  perfect@8192 1.00
+          poles: 3-cycle angle err 0.44/0.89 deg, |pole| 0.9867/0.9919; swap eigenvalue -0.9848/-0.9859/-0.9916; identity deviation 1.8509
+          codes used 16  purity vs state 1.000
+          perturb -> state acc 65-128 / 129-512: clean:1.00/1.00, 0.35:1.00/1.00, 0.45:0.96/0.97, 0.55:0.03/0.03
+  seed 1: STATE acc 1-128:1.000, 129-512:1.000, 513-2048:1.000  perfect@2048 1.00  perfect@8192 1.00
+          poles: 3-cycle angle err 0.13/0.06 deg, |pole| 0.9870/0.9859; swap eigenvalue -0.9927/-0.9932/-0.9967; identity deviation 1.8221
+          codes used 16  purity vs state 1.000
+          perturb -> state acc 65-128 / 129-512: clean:1.00/1.00, 0.35:1.00/1.00, 0.45:0.84/0.87, 0.55:0.15/0.16
+  seed 2: STATE acc 1-128:1.000, 129-512:1.000, 513-2048:1.000  perfect@2048 1.00  perfect@8192 1.00
+          poles: 3-cycle angle err 0.46/0.25 deg, |pole| 0.9891/0.9905; swap eigenvalue -0.9954/-0.9959/-0.9916; identity deviation 1.7447
+          codes used 16  purity vs state 1.000
+          perturb -> state acc 65-128 / 129-512: clean:1.00/1.00, 0.35:1.00/1.00, 0.45:0.91/0.99, 0.55:0.02/0.01
+== s3kv_none  (n=3)
+  seed 0: STATE acc 1-128:1.000, 129-512:0.999, 513-2048:0.380  perfect@2048 0.00  perfect@8192 0.00
+          QUERY @2048 all:0.999, d1-32:1.000, d33-128:1.000, d129-512:0.998, d513-inf:0.979
+          QUERY @8192 all:0.998, d1-32:1.000, d33-128:1.000, d129-512:0.998, d513-inf:0.968
+          poles: 3-cycle angle err 0.02/0.03 deg, |pole| 0.9979/0.9993; swap eigenvalue -0.9947/-0.9950/-0.9987; identity deviation 1.7737
+          perturb -> state acc 65-128 / 129-512: clean:1.00/1.00, 0.35:0.97/0.82, 0.45:0.86/0.60, 0.55:0.07/0.20
+  seed 1: STATE acc 1-128:1.000, 129-512:0.997, 513-2048:0.506  perfect@2048 0.00  perfect@8192 0.00
+          QUERY @2048 all:0.999, d1-32:1.000, d33-128:1.000, d129-512:0.999, d513-inf:0.970
+          QUERY @8192 all:0.999, d1-32:1.000, d33-128:1.000, d129-512:0.999, d513-inf:0.945
+          poles: 3-cycle angle err 0.00/0.03 deg, |pole| 0.9970/0.9973; swap eigenvalue -0.9984/-0.9989/-0.9966; identity deviation 0.9686
+          perturb -> state acc 65-128 / 129-512: clean:1.00/1.00, 0.35:0.96/0.80, 0.45:0.69/0.57, 0.55:0.14/0.25
+  seed 2: STATE acc 1-128:1.000, 129-512:0.999, 513-2048:0.449  perfect@2048 0.00  perfect@8192 0.00
+          QUERY @2048 all:0.999, d1-32:1.000, d33-128:1.000, d129-512:0.999, d513-inf:0.960
+          QUERY @8192 all:0.998, d1-32:1.000, d33-128:1.000, d129-512:0.998, d513-inf:0.947
+          poles: 3-cycle angle err 0.01/0.02 deg, |pole| 0.9976/0.9977; swap eigenvalue -0.9962/-0.9982/-0.9975; identity deviation 1.5139
+          perturb -> state acc 65-128 / 129-512: clean:1.00/1.00, 0.35:0.77/0.74, 0.45:0.56/0.55, 0.55:0.06/0.16
+== s3kv_snap  (n=3)
+  seed 0: STATE acc 1-128:1.000, 129-512:1.000, 513-2048:1.000  perfect@2048 1.00  perfect@8192 1.00
+          QUERY @2048 all:1.000, d1-32:1.000, d33-128:1.000, d129-512:1.000, d513-inf:1.000
+          QUERY @8192 all:0.999, d1-32:1.000, d33-128:1.000, d129-512:0.998, d513-inf:1.000
+          poles: 3-cycle angle err 0.23/0.00 deg, |pole| 0.9945/0.9979; swap eigenvalue -0.9878/-0.9885/-0.9964; identity deviation 1.6910
+          codes used 13  purity vs state 1.000
+          perturb -> state acc 65-128 / 129-512: clean:1.00/1.00, 0.35:1.00/1.00, 0.45:0.76/0.82, 0.55:0.18/0.20
+  seed 1: STATE acc 1-128:1.000, 129-512:1.000, 513-2048:1.000  perfect@2048 1.00  perfect@8192 1.00
+          QUERY @2048 all:0.999, d1-32:1.000, d33-128:1.000, d129-512:0.999, d513-inf:0.964
+          QUERY @8192 all:0.998, d1-32:1.000, d33-128:1.000, d129-512:0.999, d513-inf:0.925
+          poles: 3-cycle angle err 0.01/0.19 deg, |pole| 0.9866/0.9880; swap eigenvalue -0.9947/-0.9965/-0.9909; identity deviation 0.8281
+          codes used 15  purity vs state 1.000
+          perturb -> state acc 65-128 / 129-512: clean:1.00/1.00, 0.35:1.00/1.00, 0.45:0.84/0.84, 0.55:0.13/0.14
+  seed 2: STATE acc 1-128:1.000, 129-512:1.000, 513-2048:1.000  perfect@2048 1.00  perfect@8192 1.00
+          QUERY @2048 all:1.000, d1-32:1.000, d33-128:1.000, d129-512:1.000, d513-inf:1.000
+          QUERY @8192 all:0.994, d1-32:0.996, d33-128:0.993, d129-512:0.993, d513-inf:0.992
+          poles: 3-cycle angle err 0.01/0.00 deg, |pole| 0.9936/0.9933; swap eigenvalue -0.9908/-0.9945/-0.9942; identity deviation 1.5636
+          codes used 12  purity vs state 1.000
+          perturb -> state acc 65-128 / 129-512: clean:1.00/1.00, 0.35:1.00/1.00, 0.45:0.90/0.97, 0.55:0.02/0.02

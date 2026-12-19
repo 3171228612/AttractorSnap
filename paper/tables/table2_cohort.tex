@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+  \centering
+  \caption{Multi-cohort controller development across $24$ independent checkpoints (seeds $1$--$12$ across \texttt{sw} and \texttt{ad}; plus seeds $0$ pilot runs), reporting exact model pass rate ($\ge 0.95$ across all $12$ grid cells up to $L=1024$) and two-sided $95\%$ Clopper--Pearson confidence intervals. Pipeline \texttt{v3} was frozen strictly on seeds $1$--$8$ before held-out evaluation on seeds $9$--$12$.}
+  \label{tab:cohort}
+  \footnotesize
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{llcccc}
+    \toprule
+    Cohort & Seeds & Controller configuration & Horizon & Pass rate & $95\%$ Clopper--Pearson CI \\
+    \midrule
+    Dev \texttt{v1} (Stage 20) & $1$--$4$ ($n=8$) & ARI head clustering, $K=256$, heuristic timing & $L \le 1024$ & $3/8$ ($37.5\%$) & $[0.085, 0.755]$ \\
+    Dev \texttt{v2} (Stage 21) & $5$--$8$ ($n=8$) & Greedy forward patching, $K=1024$, Criterion~A ($G_1$ only) & $L \le 1024$ & $6/8$ ($75.0\%$) & $[0.349, 0.968]$ \\
+    Held-out \texttt{v3} (Frozen) & $9$--$12$ ($n=8$) & Frozen \texttt{v3} (+ unlabelled AR format audit $G_2$) & $L \le 1024$ & $8/8$ ($100.0\%$) & $[0.631, 1.000]$ \\
+    Held-out \texttt{v3} ($\Delta=1$) & $9$--$12$ ($n=8$) & Same frozen \texttt{v3} codebooks ($S \in \{1,8,32,64\}$) & $L \le 4096$ & $7/8$ ($87.5\%$) & $[0.473, 0.997]$ \\
+    Held-out \texttt{v3} ($\Delta=8, S=64$) & $9$--$12$ ($n=8$) & Same frozen \texttt{v3} codebooks under sparse resets & $L = 4096$ & $8/8$ ($100.0\%$) & $[0.631, 1.000]$ \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}

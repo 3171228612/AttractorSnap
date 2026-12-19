@@ -1,0 +1,12 @@
+delta=3.47 sigma=0.0 done
+delta=3.47 sigma=1.0 done
+delta=3.47 sigma=3.0 done
+delta=1.82 sigma=0.0 done
+delta=1.82 sigma=1.0 done
+delta=1.82 sigma=3.0 done
+delta=0.85 sigma=0.0 done
+delta=0.85 sigma=1.0 done
+delta=0.85 sigma=3.0 done
+delta=0.28 sigma=0.0 done
+delta=0.28 sigma=1.0 done
+delta=0.28 sigma=3.0 done

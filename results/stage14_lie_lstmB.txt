@@ -1,0 +1,6 @@
+lstmB  seed 0  prefix   480 | true answer fed: same 1.000  holder 0.996  third 0.994 | false answer fed: same var -> truth 0.184 / lie 0.674;  holder -> truth 0.328 / swapped 0.477;  third -> truth 0.719
+lstmB  seed 0  prefix  2016 | true answer fed: same 1.000  holder 0.984  third 0.984 | false answer fed: same var -> truth 0.191 / lie 0.691;  holder -> truth 0.270 / swapped 0.537;  third -> truth 0.746
+lstmB  seed 1  prefix   480 | true answer fed: same 0.898  holder 0.848  third 0.861 | false answer fed: same var -> truth 0.221 / lie 0.623;  holder -> truth 0.176 / swapped 0.531;  third -> truth 0.768
+lstmB  seed 1  prefix  2016 | true answer fed: same 0.936  holder 0.834  third 0.812 | false answer fed: same var -> truth 0.271 / lie 0.578;  holder -> truth 0.191 / swapped 0.490;  third -> truth 0.695
+lstmB  seed 2  prefix   480 | true answer fed: same 0.893  holder 0.752  third 0.738 | false answer fed: same var -> truth 0.137 / lie 0.785;  holder -> truth 0.115 / swapped 0.520;  third -> truth 0.674
+lstmB  seed 2  prefix  2016 | true answer fed: same 0.881  holder 0.779  third 0.738 | false answer fed: same var -> truth 0.135 / lie 0.775;  holder -> truth 0.146 / swapped 0.488;  third -> truth 0.672

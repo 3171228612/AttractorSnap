@@ -1,0 +1,48 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+34 heads: L0H0 L0H1 L0H2 L0H3 L0H4 L8H2 L10H6 L10H7 L11H5 L12H1 L12H6 L12H7 L13H2 L13H3 L13H6 L14H4 L14H5 L14H6 L15H0 L15H3 L15H6 L15H7 L16H1 L16H2 L16H3 L16H5 L16H6 L16H7 L17H2 L17H3 L17H4 L17H5 L17H6 L17H7
+L0H0: 256 codewords, distortion / variance 0.309, purity by state 0.059
+L0H1: 256 codewords, distortion / variance 0.356, purity by state 0.062
+L0H2: 256 codewords, distortion / variance 0.416, purity by state 0.063
+L0H3: 256 codewords, distortion / variance 0.337, purity by state 0.062
+L0H4: 256 codewords, distortion / variance 0.326, purity by state 0.064
+L8H2: 256 codewords, distortion / variance 0.370, purity by state 0.062
+L10H6: 256 codewords, distortion / variance 0.518, purity by state 0.817
+L10H7: 256 codewords, distortion / variance 0.427, purity by state 0.064
+L11H5: 256 codewords, distortion / variance 0.412, purity by state 0.061
+L12H1: 256 codewords, distortion / variance 0.403, purity by state 0.059
+L12H6: 256 codewords, distortion / variance 0.545, purity by state 0.886
+L12H7: 256 codewords, distortion / variance 0.332, purity by state 1.000
+L13H2: 256 codewords, distortion / variance 0.407, purity by state 0.060
+L13H3: 256 codewords, distortion / variance 0.375, purity by state 0.059
+L13H6: 256 codewords, distortion / variance 0.183, purity by state 0.070
+L14H4: 256 codewords, distortion / variance 0.541, purity by state 0.057
+L14H5: 256 codewords, distortion / variance 0.486, purity by state 0.064
+L14H6: 256 codewords, distortion / variance 0.347, purity by state 0.914
+L15H0: 256 codewords, distortion / variance 0.456, purity by state 0.059
+L15H3: 256 codewords, distortion / variance 0.552, purity by state 0.061
+L15H6: 256 codewords, distortion / variance 0.153, purity by state 0.060
+L15H7: 256 codewords, distortion / variance 0.221, purity by state 0.065
+L16H1: 256 codewords, distortion / variance 0.297, purity by state 0.060
+L16H2: 256 codewords, distortion / variance 0.485, purity by state 0.062
+L16H3: 256 codewords, distortion / variance 0.386, purity by state 0.059
+L16H5: 256 codewords, distortion / variance 0.413, purity by state 0.060
+L16H6: 256 codewords, distortion / variance 0.518, purity by state 0.056
+L16H7: 256 codewords, distortion / variance 0.556, purity by state 0.065
+L17H2: 256 codewords, distortion / variance 0.441, purity by state 0.061
+L17H3: 256 codewords, distortion / variance 0.222, purity by state 0.065
+L17H4: 256 codewords, distortion / variance 0.495, purity by state 0.058
+L17H5: 256 codewords, distortion / variance 0.434, purity by state 0.058
+L17H6: 256 codewords, distortion / variance 0.429, purity by state 0.057
+L17H7: 256 codewords, distortion / variance 0.465, purity by state 0.058
+spectrum K256 every 1     64 commands, spacing   1: mean 0.857  final 0.797  all correct 0.19
+spectrum K256 every 1     64 commands, spacing   8: mean 0.857  final 0.812  all correct 0.50
+spectrum K256 every 1     64 commands, spacing  64: mean 0.688  final 0.688  all correct 0.69
+spectrum K256 every 1    256 commands, spacing   1: mean 0.787  final 0.625  all correct 0.14
+spectrum K256 every 1    256 commands, spacing   8: mean 0.748  final 0.609  all correct 0.16
+spectrum K256 every 1    256 commands, spacing  64: mean 0.641  final 0.562  all correct 0.28
+spectrum K256 every 1    512 commands, spacing   1: mean 0.732  final 0.688  all correct 0.08
+spectrum K256 every 1    512 commands, spacing   8: mean 0.728  final 0.719  all correct 0.12
+spectrum K256 every 1    512 commands, spacing  64: mean 0.688  final 0.625  all correct 0.20
+spectrum K256 every 1   1024 commands, spacing   1: mean 0.708  final 0.688  all correct 0.05
+spectrum K256 every 1   1024 commands, spacing   8: mean 0.696  final 0.688  all correct 0.06
+spectrum K256 every 1   1024 commands, spacing  64: mean 0.655  final 0.609  all correct 0.09

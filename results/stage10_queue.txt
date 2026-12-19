@@ -1,0 +1,112 @@
+0 already done, 55 to run
+started z7c_none:0, free RAM 18.2 GB
+started z7c_none:1, free RAM 16.8 GB
+finished z7c_none:0 (exit 0), free RAM 16.8 GB
+started z7c_none:2, free RAM 16.8 GB
+finished z7c_none:1 (exit 0), free RAM 17.3 GB
+started z7c_none:3, free RAM 17.3 GB
+finished z7c_none:2 (exit 0), free RAM 17.3 GB
+started z7c_none:4, free RAM 17.3 GB
+finished z7c_none:3 (exit 0), free RAM 17.3 GB
+started z7c_c32:0, free RAM 17.3 GB
+finished z7c_none:4 (exit 0), free RAM 17.1 GB
+started z7c_c32:1, free RAM 17.1 GB
+finished z7c_c32:0 (exit 0), free RAM 17.1 GB
+started z7c_c32:2, free RAM 17.1 GB
+finished z7c_c32:1 (exit 0), free RAM 17.1 GB
+started z7c_c32:3, free RAM 17.1 GB
+finished z7c_c32:2 (exit 0), free RAM 17.1 GB
+started z7c_c32:4, free RAM 17.1 GB
+finished z7c_c32:3 (exit 0), free RAM 17.1 GB
+started z7c_r32:0, free RAM 17.1 GB
+finished z7c_c32:4 (exit 0), free RAM 17.1 GB
+started z7c_r32:1, free RAM 17.1 GB
+finished z7c_r32:0 (exit 0), free RAM 17.1 GB
+started z7c_r32:2, free RAM 17.1 GB
+finished z7c_r32:1 (exit 0), free RAM 17.1 GB
+started z7c_r32:3, free RAM 17.1 GB
+finished z7c_r32:2 (exit 0), free RAM 17.1 GB
+started z7c_r32:4, free RAM 17.1 GB
+finished z7c_r32:3 (exit 0), free RAM 17.1 GB
+started s3a_none:0, free RAM 17.1 GB
+finished z7c_r32:4 (exit 0), free RAM 17.5 GB
+started s3a_none:1, free RAM 17.5 GB
+finished s3a_none:0 (exit 0), free RAM 17.5 GB
+started s3a_none:2, free RAM 17.5 GB
+finished s3a_none:1 (exit 0), free RAM 17.5 GB
+started s3a_none:3, free RAM 17.5 GB
+finished s3a_none:2 (exit 0), free RAM 17.5 GB
+started s3a_none:4, free RAM 17.5 GB
+finished s3a_none:3 (exit 0), free RAM 17.5 GB
+started s3a_c32:0, free RAM 17.5 GB
+finished s3a_none:4 (exit 0), free RAM 17.3 GB
+started s3a_c32:1, free RAM 17.3 GB
+finished s3a_c32:0 (exit 0), free RAM 17.3 GB
+started s3a_c32:2, free RAM 17.3 GB
+finished s3a_c32:1 (exit 0), free RAM 17.3 GB
+started s3a_c32:3, free RAM 17.3 GB
+finished s3a_c32:2 (exit 0), free RAM 17.3 GB
+started s3a_c32:4, free RAM 17.3 GB
+finished s3a_c32:3 (exit 0), free RAM 17.3 GB
+started s3a_r32:0, free RAM 17.3 GB
+finished s3a_c32:4 (exit 0), free RAM 17.2 GB
+started s3a_r32:1, free RAM 17.2 GB
+finished s3a_r32:0 (exit 0), free RAM 17.2 GB
+started s3a_r32:2, free RAM 17.2 GB
+finished s3a_r32:1 (exit 0), free RAM 17.2 GB
+started s3a_r32:3, free RAM 17.2 GB
+finished s3a_r32:2 (exit 0), free RAM 17.2 GB
+started s3a_r32:4, free RAM 17.2 GB
+finished s3a_r32:3 (exit 0), free RAM 17.2 GB
+started s3m_none:0, free RAM 17.2 GB
+finished s3a_r32:4 (exit 0), free RAM 17.4 GB
+started s3m_none:1, free RAM 17.4 GB
+finished s3m_none:0 (exit 0), free RAM 17.4 GB
+started s3m_none:2, free RAM 17.4 GB
+finished s3m_none:1 (exit 0), free RAM 17.4 GB
+started s3m_none:3, free RAM 17.4 GB
+finished s3m_none:2 (exit 0), free RAM 17.4 GB
+started s3m_none:4, free RAM 17.4 GB
+finished s3m_none:3 (exit 0), free RAM 17.4 GB
+started s3m_c32:0, free RAM 17.4 GB
+finished s3m_none:4 (exit 0), free RAM 17.4 GB
+started s3m_c32:1, free RAM 17.4 GB
+finished s3m_c32:0 (exit 0), free RAM 17.2 GB
+started s3m_c32:2, free RAM 17.2 GB
+finished s3m_c32:1 (exit 0), free RAM 17.2 GB
+started s3m_c32:3, free RAM 17.2 GB
+finished s3m_c32:2 (exit 0), free RAM 17.2 GB
+started s3m_c32:4, free RAM 17.2 GB
+finished s3m_c32:3 (exit 0), free RAM 17.2 GB
+started s3m_r32:0, free RAM 17.2 GB
+finished s3m_c32:4 (exit 0), free RAM 17.2 GB
+started s3m_r32:1, free RAM 17.2 GB
+finished s3m_r32:0 (exit 0), free RAM 17.3 GB
+started s3m_r32:2, free RAM 17.3 GB
+finished s3m_r32:1 (exit 0), free RAM 17.2 GB
+started s3m_r32:3, free RAM 17.2 GB
+finished s3m_r32:2 (exit 0), free RAM 17.2 GB
+started s3m_r32:4, free RAM 17.2 GB
+finished s3m_r32:3 (exit 0), free RAM 17.2 GB
+started s3_r32:0, free RAM 17.2 GB
+finished s3m_r32:4 (exit 0), free RAM 17.2 GB
+started s3_r32:1, free RAM 17.2 GB
+finished s3_r32:0 (exit 0), free RAM 17.2 GB
+started s3_r32:2, free RAM 17.2 GB
+finished s3_r32:1 (exit 0), free RAM 17.2 GB
+started s3_r32:3, free RAM 17.2 GB
+finished s3_r32:2 (exit 0), free RAM 17.2 GB
+started s3_r32:4, free RAM 17.2 GB
+finished s3_r32:3 (exit 0), free RAM 17.2 GB
+started a5_r32:0, free RAM 17.2 GB
+finished s3_r32:4 (exit 0), free RAM 17.4 GB
+started a5_r32:1, free RAM 17.4 GB
+finished a5_r32:0 (exit 0), free RAM 17.2 GB
+started a5_r32:2, free RAM 17.2 GB
+finished a5_r32:1 (exit 0), free RAM 17.4 GB
+started a5_r32:3, free RAM 17.4 GB
+finished a5_r32:2 (exit 0), free RAM 17.2 GB
+started a5_r32:4, free RAM 17.2 GB
+finished a5_r32:3 (exit 0), free RAM 17.4 GB
+finished a5_r32:4 (exit 0), free RAM 18.8 GB
+all done

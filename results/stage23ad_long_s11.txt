@@ -1,0 +1,47 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+continuing stage18ad_s11: stages [(128, 16), (256, 32)], 416 optimizer steps per stage, at most 3328, 83 warm-up steps
+stage (128, 16): 2818 tokens per trace, 2 traces x 18 accumulation steps
+step 100  (128 commands, spacing 16, 100 steps in this stage)  loss 0.2229  answers 0.818 (last 0.516)  235s
+step 200  (128 commands, spacing 16, 200 steps in this stage)  loss 0.2227  answers 1.000 (last 1.000)  436s
+step 300  (128 commands, spacing 16, 300 steps in this stage)  loss 0.2240  answers 0.672 (last 0.438)  614s
+step 400  (128 commands, spacing 16, 400 steps in this stage)  loss 0.2226  answers 0.998 (last 0.984)  803s
+step 500  (128 commands, spacing 16, 500 steps in this stage)  loss 0.2224  answers 0.971 (last 0.891)  994s
+step 600  (128 commands, spacing 16, 600 steps in this stage)  loss 0.2224  answers 0.990 (last 0.938)  1191s
+stage (128, 16) ended after 600 steps (21600 traces)
+stage (256, 32): 5506 tokens per trace, 1 traces x 36 accumulation steps
+step 700  (256 commands, spacing 32, 100 steps in this stage)  loss 0.2332  answers 0.205 (last 0.172)  1578s
+step 800  (256 commands, spacing 32, 200 steps in this stage)  loss 0.2307  answers 0.193 (last 0.125)  1961s
+step 900  (256 commands, spacing 32, 300 steps in this stage)  loss 0.2327  answers 0.205 (last 0.234)  2347s
+step 1000  (256 commands, spacing 32, 400 steps in this stage)  loss 0.2310  answers 0.197 (last 0.188)  2748s
+step 1100  (256 commands, spacing 32, 500 steps in this stage)  loss 0.2291  answers 0.207 (last 0.203)  3144s
+step 1200  (256 commands, spacing 32, 600 steps in this stage)  loss 0.2281  answers 0.197 (last 0.219)  3528s
+step 1300  (256 commands, spacing 32, 700 steps in this stage)  loss 0.2280  answers 0.209 (last 0.188)  3905s
+step 1400  (256 commands, spacing 32, 800 steps in this stage)  loss 0.2274  answers 0.213 (last 0.250)  4305s
+step 1500  (256 commands, spacing 32, 900 steps in this stage)  loss 0.2309  answers 0.215 (last 0.172)  4709s
+step 1600  (256 commands, spacing 32, 1000 steps in this stage)  loss 0.2316  answers 0.197 (last 0.172)  5188s
+step 1700  (256 commands, spacing 32, 1100 steps in this stage)  loss 0.2283  answers 0.193 (last 0.219)  5648s
+step 1800  (256 commands, spacing 32, 1200 steps in this stage)  loss 0.2301  answers 0.211 (last 0.297)  6042s
+step 1900  (256 commands, spacing 32, 1300 steps in this stage)  loss 0.2298  answers 0.199 (last 0.250)  6421s
+step 2000  (256 commands, spacing 32, 1400 steps in this stage)  loss 0.2290  answers 0.219 (last 0.328)  6799s
+step 2100  (256 commands, spacing 32, 1500 steps in this stage)  loss 0.2283  answers 0.215 (last 0.172)  7221s
+step 2200  (256 commands, spacing 32, 1600 steps in this stage)  loss 0.2276  answers 0.176 (last 0.172)  7601s
+step 2300  (256 commands, spacing 32, 1700 steps in this stage)  loss 0.2274  answers 0.199 (last 0.172)  7983s
+step 2400  (256 commands, spacing 32, 1800 steps in this stage)  loss 0.2274  answers 0.168 (last 0.172)  8371s
+step 2500  (256 commands, spacing 32, 1900 steps in this stage)  loss 0.2275  answers 0.225 (last 0.234)  8756s
+step 2600  (256 commands, spacing 32, 2000 steps in this stage)  loss 0.2272  answers 0.205 (last 0.188)  9133s
+step 2700  (256 commands, spacing 32, 2100 steps in this stage)  loss 0.4124  answers 0.027 (last 0.031)  9515s
+step 2800  (256 commands, spacing 32, 2200 steps in this stage)  loss 0.2298  answers 0.199 (last 0.203)  9928s
+step 2900  (256 commands, spacing 32, 2300 steps in this stage)  loss 0.2293  answers 0.191 (last 0.125)  10319s
+step 3000  (256 commands, spacing 32, 2400 steps in this stage)  loss 0.2299  answers 0.221 (last 0.250)  10742s
+step 3100  (256 commands, spacing 32, 2500 steps in this stage)  loss 0.2300  answers 0.211 (last 0.156)  11169s
+step 3200  (256 commands, spacing 32, 2600 steps in this stage)  loss 0.2316  answers 0.184 (last 0.188)  11590s
+step 3300  (256 commands, spacing 32, 2700 steps in this stage)  loss 0.2332  answers 0.191 (last 0.125)  11998s
+step 3400  (256 commands, spacing 32, 2800 steps in this stage)  loss 0.2307  answers 0.186 (last 0.188)  12397s
+step 3500  (256 commands, spacing 32, 2900 steps in this stage)  loss 0.2296  answers 0.223 (last 0.203)  12831s
+step 3600  (256 commands, spacing 32, 3000 steps in this stage)  loss 0.2275  answers 0.195 (last 0.141)  13295s
+step 3700  (256 commands, spacing 32, 3100 steps in this stage)  loss 0.2275  answers 0.215 (last 0.281)  13716s
+step 3800  (256 commands, spacing 32, 3200 steps in this stage)  loss 0.2278  answers 0.199 (last 0.219)  14157s
+step 3900  (256 commands, spacing 32, 3300 steps in this stage)  loss 0.2274  answers 0.182 (last 0.141)  14576s
+step 3928  (256 commands, spacing 32, 3328 steps in this stage)  loss 0.2274  answers 0.199 (last 0.250)  14696s
+stage (256, 32) ended after 3328 steps (119808 traces) WITHOUT reaching the target
+peak GPU memory 4796 MiB

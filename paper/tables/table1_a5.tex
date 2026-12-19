@@ -1,0 +1,21 @@
+\begin{table}[htbp]
+  \centering
+  \caption{Synthetic non-abelian $A_5$ ($5$-seed) observability, metric, and regime comparison. Top: zero-training interventions evaluated over $2049$--$8192$ tokens; bottom: snap-trained observable projection \texttt{z32} evaluated at $57{,}345$--$65{,}536$ tokens.}
+  \label{tab:a5_mech}
+  \small
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{llllc}
+    \toprule
+    Regime & Variant & Target space / metric & Late-horizon acc. & Errors/seq (perfect seeds) \\
+    \midrule
+    Zero-train & \texttt{base} & Unsnapped fast weight & $0.118$ & $6009$ ($0/5$ at $8192$) \\
+    Zero-train & \texttt{key} & Key subspace, Euclidean & $0.126$ & $5918$ ($0/5$ at $8192$) \\
+    Zero-train & \texttt{both} & Key+Value, Euclidean & $0.091$ & $6253$ ($0/5$ at $8192$) \\
+    Zero-train & \texttt{both+norm} & Key+Value + radial cap & $0.018$ & $7891$ ($0/5$ at $8192$) \\
+    Zero-train & \texttt{both+maha} & Key+Value, Mahalanobis & $0.907$ & $575$ ($0/5$ at $8192$) \\
+    \midrule
+    Snap-trained & \texttt{z32} (Ours) & Observable subspace $z_{32}$ & $1.000$ & $0$ ($5/5$ at $65{,}536$) \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}

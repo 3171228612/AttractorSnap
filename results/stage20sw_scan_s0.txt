@@ -1,0 +1,50 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+34 heads from the movement spectrum
+L0H0: 256 codewords, distortion / variance 0.309, purity by state 0.059
+L0H1: 256 codewords, distortion / variance 0.356, purity by state 0.062
+L0H2: 256 codewords, distortion / variance 0.416, purity by state 0.063
+L0H3: 256 codewords, distortion / variance 0.337, purity by state 0.062
+L0H4: 256 codewords, distortion / variance 0.326, purity by state 0.064
+L8H2: 256 codewords, distortion / variance 0.370, purity by state 0.062
+L10H6: 256 codewords, distortion / variance 0.518, purity by state 0.816
+L10H7: 256 codewords, distortion / variance 0.427, purity by state 0.064
+L11H5: 256 codewords, distortion / variance 0.411, purity by state 0.061
+L12H1: 256 codewords, distortion / variance 0.403, purity by state 0.059
+L12H6: 256 codewords, distortion / variance 0.545, purity by state 0.884
+L12H7: 256 codewords, distortion / variance 0.333, purity by state 1.000
+L13H2: 256 codewords, distortion / variance 0.407, purity by state 0.061
+L13H3: 256 codewords, distortion / variance 0.375, purity by state 0.058
+L13H6: 256 codewords, distortion / variance 0.183, purity by state 0.070
+L14H4: 256 codewords, distortion / variance 0.541, purity by state 0.058
+L14H5: 256 codewords, distortion / variance 0.487, purity by state 0.063
+L14H6: 256 codewords, distortion / variance 0.347, purity by state 0.914
+L15H0: 256 codewords, distortion / variance 0.455, purity by state 0.059
+L15H3: 256 codewords, distortion / variance 0.550, purity by state 0.061
+L15H6: 256 codewords, distortion / variance 0.153, purity by state 0.060
+L15H7: 256 codewords, distortion / variance 0.221, purity by state 0.064
+L16H1: 256 codewords, distortion / variance 0.297, purity by state 0.059
+L16H2: 256 codewords, distortion / variance 0.485, purity by state 0.063
+L16H3: 256 codewords, distortion / variance 0.385, purity by state 0.060
+L16H5: 256 codewords, distortion / variance 0.414, purity by state 0.060
+L16H6: 256 codewords, distortion / variance 0.518, purity by state 0.057
+L16H7: 256 codewords, distortion / variance 0.556, purity by state 0.065
+L17H2: 256 codewords, distortion / variance 0.441, purity by state 0.061
+L17H3: 256 codewords, distortion / variance 0.222, purity by state 0.066
+L17H4: 256 codewords, distortion / variance 0.494, purity by state 0.058
+L17H5: 256 codewords, distortion / variance 0.434, purity by state 0.058
+L17H6: 256 codewords, distortion / variance 0.428, purity by state 0.057
+L17H7: 256 codewords, distortion / variance 0.464, purity by state 0.058
+largest agreements between two heads: 0.597 0.592 0.579 0.484 0.469 0.465 0.398 0.378 0.344 0.206 0.203 0.199
+group 0: L10H6+L12H6+L12H7+L14H6  agreement inside 0.465-0.597, with other heads at most 0.025; joint clustering: 256 codewords, purity by state 0.997
+group 1: L15H6+L15H7+L17H3  agreement inside 0.344-0.398, with other heads at most 0.183; joint clustering: 256 codewords, purity by state 0.065
+none    : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 0.635 final 0.203
+group 0 : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 1.000 final 1.000
+group 1 : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 0.635 final 0.203
+union   : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 1.000 final 1.000
+none    : transplant in range: follows P 1.000   (follows Q 0.203)
+group 0 : transplant in range: follows P 0.203   (follows Q 1.000)
+group 1 : transplant in range: follows P 1.000   (follows Q 0.203)
+union   : transplant in range: follows P 0.203   (follows Q 1.000)
+transplant of one head alone, follows P (follows Q), lowest first: L14H6 0.961 (0.242)  L12H7 0.969 (0.227)  L10H6 0.992 (0.211)  L0H0 1.000 (0.203)  L0H1 1.000 (0.203)  L0H2 1.000 (0.203)  L0H3 1.000 (0.203)  L0H4 1.000 (0.203)  L8H2 1.000 (0.203)  L10H7 1.000 (0.203)
+chosen by C (lowest follows P): group 0 = L10H6+L12H6+L12H7+L14H6
+chosen by B (highest mean on 512 commands): group 0 = L10H6+L12H6+L12H7+L14H6

@@ -1,0 +1,13 @@
+{"config": "s3_d96", "seed": 0, "phase1_acc": 0.9993896484375, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 640, "errors_per_seq": 5845.265625, "train_seconds": 164.5}
+{"config": "s3_d96", "seed": 1, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 640, "errors_per_seq": 5729.453125, "train_seconds": 162.9}
+{"config": "s3_d96", "seed": 2, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 640, "errors_per_seq": 5960.1875, "train_seconds": 162.5}
+{"config": "s3_d96", "seed": 3, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 512, "errors_per_seq": 6141.359375, "train_seconds": 162.0}
+{"config": "s3_d96", "seed": 4, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 384, "errors_per_seq": 6216.921875, "train_seconds": 168.4}
+{"config": "s3_L2048", "seed": 0, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.984375, "horizon": 8192, "errors_per_seq": 0.015625, "train_seconds": 239.3}
+{"config": "s3_L2048", "seed": 1, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 1.0, "horizon": 8192, "errors_per_seq": 0.0, "train_seconds": 199.2}
+{"config": "s3_L2048", "seed": 2, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 1.0, "horizon": 8192, "errors_per_seq": 0.0, "train_seconds": 198.8}
+{"config": "s3_L2048", "seed": 3, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 1.0, "horizon": 8192, "errors_per_seq": 0.0, "train_seconds": 263.6}
+{"config": "s3_L2048", "seed": 4, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 1.0, "horizon": 8192, "errors_per_seq": 0.0, "train_seconds": 268.1}
+{"config": "a5_L512", "seed": 0, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 1472, "errors_per_seq": 5011.921875, "train_seconds": 285.7}
+{"config": "a5_L512", "seed": 1, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 1216, "errors_per_seq": 5511.234375, "train_seconds": 256.5}
+{"config": "a5_L512", "seed": 2, "phase1_acc": 0.997314453125, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 1600, "errors_per_seq": 4797.5625, "train_seconds": 259.6}

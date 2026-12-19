@@ -1,0 +1,7 @@
+L512 0 spacing 1: 1.0000 (second half 1.0000, n=65569) | spacing 8: 1.0000 (second half 1.0000, n=18163) | spacing 64: 0.7093 (second half 0.6397, n=2759) | spacing 512: 0.4425 (second half 0.3447, n=351)
+L512 1 spacing 1: 1.0000 (second half 1.0000, n=65569) | spacing 8: 1.0000 (second half 1.0000, n=18163) | spacing 64: 0.9737 (second half 0.9743, n=2759) | spacing 512: 0.6398 (second half 0.5556, n=351)
+L512 2 spacing 1: 1.0000 (second half 1.0000, n=65569) | spacing 8: 1.0000 (second half 1.0000, n=18163) | spacing 64: 0.9651 (second half 0.9601, n=2759) | spacing 512: 0.5934 (second half 0.4530, n=351)
+L2048 0 spacing 1: 1.0000 (second half 1.0000, n=65569) | spacing 8: 1.0000 (second half 1.0000, n=18163) | spacing 64: 0.9658 (second half 0.9496, n=2759) | spacing 512: 0.5889 (second half 0.4074, n=351)
+none 4 spacing 1: 0.9998 (second half 0.9997, n=65569) | spacing 8: 0.9718 (second half 0.9700, n=18163) | spacing 64: 0.6268 (second half 0.6129, n=2759) | spacing 512: 0.4081 (second half 0.3903, n=351)
+none 0 spacing 1: 0.6487 (second half 0.6337, n=65569) | spacing 8: 0.5691 (second half 0.5527, n=18163) | spacing 64: 0.4151 (second half 0.3860, n=2759) | spacing 512: 0.3722 (second half 0.3390, n=351)
+lstm 0 spacing 1: 1.0000 (second half 1.0000, n=65569) | spacing 8: 1.0000 (second half 1.0000, n=18163) | spacing 64: 1.0000 (second half 1.0000, n=2759) | spacing 512: 0.9985 (second half 1.0000, n=351)

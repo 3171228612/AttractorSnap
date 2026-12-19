@@ -1,0 +1,21 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+34 heads from the movement spectrum
+largest agreements between two heads: 0.597 0.592 0.579 0.484 0.469 0.465 0.398 0.378 0.344 0.206 0.203 0.199
+group 0: L0H0+L0H1+L0H2+L0H3+L0H4  agreement inside 0.172-0.206, with other heads at most 0.129; joint clustering: 256 codewords, purity by state 0.061
+group 1: L10H6+L12H6+L12H7+L14H6  agreement inside 0.465-0.597, with other heads at most 0.025; joint clustering: 256 codewords, purity by state 0.997
+group 2: L13H6+L15H6+L15H7+L16H6+L17H3+L17H4  agreement inside 0.084-0.398, with other heads at most 0.141; joint clustering: 256 codewords, purity by state 0.065
+group 3: L14H4+L15H0+L15H3+L17H7  agreement inside 0.142-0.174, with other heads at most 0.141; joint clustering: 256 codewords, purity by state 0.057
+none    : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 0.635 final 0.203
+group 0 : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 0.638 final 0.234
+group 1 : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 1.000 final 1.000
+group 2 : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 0.635 final 0.203
+group 3 : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 0.635 final 0.188
+union   : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 1.000 final 1.000
+none    : transplant in range: follows P 1.000   (follows Q 0.203)
+group 0 : transplant in range: follows P 1.000   (follows Q 0.203)
+group 1 : transplant in range: follows P 0.203   (follows Q 1.000)
+group 2 : transplant in range: follows P 1.000   (follows Q 0.203)
+group 3 : transplant in range: follows P 1.000   (follows Q 0.203)
+union   : transplant in range: follows P 0.203   (follows Q 1.000)
+chosen by C (lowest follows P): group 1 = L10H6+L12H6+L12H7+L14H6
+chosen by B (highest mean on 512 commands): group 1 = L10H6+L12H6+L12H7+L14H6

@@ -1,0 +1,29 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+N   56  none                         (  0 heads from Q): follows P 1.000   follows Q 0.203
+N   56  all                          (144 heads from Q): follows P 0.203   follows Q 1.000
+N   56  state heads                  (  4 heads from Q): follows P 0.203   follows Q 1.000
+N   56  other heads                  (140 heads from Q): follows P 1.000   follows Q 0.203
+N   56  other heads, layers 0-7      ( 64 heads from Q): follows P 1.000   follows Q 0.203
+N   56  other heads, layers 8-11     ( 31 heads from Q): follows P 1.000   follows Q 0.203
+N   56  other heads, layers 12-17    ( 45 heads from Q): follows P 1.000   follows Q 0.203
+N  120  none                         (  0 heads from Q): follows P 0.984   follows Q 0.219
+N  120  all                          (144 heads from Q): follows P 0.219   follows Q 1.000
+N  120  state heads                  (  4 heads from Q): follows P 0.219   follows Q 1.000
+N  120  other heads                  (140 heads from Q): follows P 0.984   follows Q 0.219
+N  120  other heads, layers 0-7      ( 64 heads from Q): follows P 0.984   follows Q 0.219
+N  120  other heads, layers 8-11     ( 31 heads from Q): follows P 0.984   follows Q 0.219
+N  120  other heads, layers 12-17    ( 45 heads from Q): follows P 0.984   follows Q 0.219
+N  248  none                         (  0 heads from Q): follows P 0.617   follows Q 0.188
+N  248  all                          (144 heads from Q): follows P 0.227   follows Q 1.000
+N  248  state heads                  (  4 heads from Q): follows P 0.227   follows Q 1.000
+N  248  other heads                  (140 heads from Q): follows P 0.641   follows Q 0.203
+N  248  other heads, layers 0-7      ( 64 heads from Q): follows P 0.617   follows Q 0.203
+N  248  other heads, layers 8-11     ( 31 heads from Q): follows P 0.617   follows Q 0.188
+N  248  other heads, layers 12-17    ( 45 heads from Q): follows P 0.617   follows Q 0.195
+N  504  none                         (  0 heads from Q): follows P 0.164   follows Q 0.219
+N  504  all                          (144 heads from Q): follows P 0.211   follows Q 1.000
+N  504  state heads                  (  4 heads from Q): follows P 0.211   follows Q 1.000
+N  504  other heads                  (140 heads from Q): follows P 0.164   follows Q 0.242
+N  504  other heads, layers 0-7      ( 64 heads from Q): follows P 0.188   follows Q 0.234
+N  504  other heads, layers 8-11     ( 31 heads from Q): follows P 0.156   follows Q 0.227
+N  504  other heads, layers 12-17    ( 45 heads from Q): follows P 0.156   follows Q 0.234

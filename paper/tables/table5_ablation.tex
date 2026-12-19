@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+  \centering
+  \caption{Component ablation across all eight held-out $80.6\text{M}$ DeltaNet models ($L=64$ in-distribution and $L=1024, S=8$ extrapolation), with sub-group breakdowns for multi-head coordination ($n=6$ models with $|G_1|>1$) and boundary timing asymmetry.}
+  \label{tab:ablation}
+  \small
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{lcccc}
+    \toprule
+    Configuration & $64_8$ Final & $1024_8$ Mean & $1024_8$ Final & $1024_8$ All-correct \\
+    \midrule
+    Unsnapped baseline & $0.996$ & $0.370$ & $0.156$ & $0.000$ \\
+    Norm clipping ($q=0.95$) & $0.998$ & $0.379$ & $0.154$ & $0.000$ \\
+    Random non-state heads ($K=1024$) & $0.998$ & $0.368$ & $0.160$ & $0.000$ \\
+    Wrong boundary timing (all $n=8$) & $0.906$ & $0.816$ & $0.766$ & $0.566$ \\
+    Per-head independent codebooks (all $n=8$) & $0.998$ & $0.972$ & $0.953$ & $0.582$ \\
+    Primary state group only ($G_1$) & $1.000$ & $0.993$ & $0.998$ & $0.881$ \\
+    Full discovery (Frozen \texttt{v3}, Ours) & $1.000$ & $1.000$ & $1.000$ & $1.000$ \\
+    \midrule
+    \quad Wrong boundary on Swap ($n=4$) & $1.000$ & $0.986$ & $0.996$ & $0.766$ \\
+    \quad Wrong boundary on Perm ($n=4$) & $0.812$ & $0.646$ & $0.535$ & $0.367$ \\
+    \quad Per-head indep. on $|G_1|>1$ ($n=6$) & $0.997$ & $0.963$ & $0.938$ & $0.443$ \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}

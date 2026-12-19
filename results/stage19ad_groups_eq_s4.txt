@@ -1,0 +1,76 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+45 heads from the movement spectrum
+L0H5: 256 codewords, distortion / variance 0.210, purity by state 0.066
+L1H3: 256 codewords, distortion / variance 0.235, purity by state 0.063
+L4H4: 256 codewords, distortion / variance 0.251, purity by state 0.064
+L5H7: 256 codewords, distortion / variance 0.187, purity by state 0.064
+L6H7: 256 codewords, distortion / variance 0.257, purity by state 0.064
+L7H2: 256 codewords, distortion / variance 0.271, purity by state 0.063
+L8H2: 256 codewords, distortion / variance 0.274, purity by state 0.064
+L8H4: 256 codewords, distortion / variance 0.320, purity by state 0.062
+L9H3: 256 codewords, distortion / variance 0.309, purity by state 0.063
+L9H6: 256 codewords, distortion / variance 0.222, purity by state 0.062
+L10H3: 256 codewords, distortion / variance 0.314, purity by state 0.062
+L10H5: 256 codewords, distortion / variance 0.295, purity by state 0.063
+L11H2: 256 codewords, distortion / variance 0.280, purity by state 0.062
+L11H6: 256 codewords, distortion / variance 0.415, purity by state 0.064
+L12H1: 256 codewords, distortion / variance 0.400, purity by state 0.064
+L12H5: 256 codewords, distortion / variance 0.179, purity by state 0.065
+L12H6: 256 codewords, distortion / variance 0.219, purity by state 0.064
+L12H7: 256 codewords, distortion / variance 0.393, purity by state 0.062
+L13H0: 256 codewords, distortion / variance 0.172, purity by state 0.063
+L13H1: 256 codewords, distortion / variance 0.173, purity by state 0.064
+L13H2: 256 codewords, distortion / variance 0.271, purity by state 0.063
+L13H4: 256 codewords, distortion / variance 0.393, purity by state 0.063
+L13H5: 256 codewords, distortion / variance 0.344, purity by state 0.942
+L13H6: 256 codewords, distortion / variance 0.187, purity by state 0.064
+L14H0: 256 codewords, distortion / variance 0.320, purity by state 0.065
+L14H2: 256 codewords, distortion / variance 0.246, purity by state 0.064
+L14H4: 256 codewords, distortion / variance 0.327, purity by state 0.063
+L14H5: 256 codewords, distortion / variance 0.443, purity by state 0.954
+L14H6: 256 codewords, distortion / variance 0.320, purity by state 0.062
+L15H2: 256 codewords, distortion / variance 0.145, purity by state 0.063
+L15H4: 256 codewords, distortion / variance 0.368, purity by state 0.063
+L15H5: 256 codewords, distortion / variance 0.386, purity by state 0.063
+L15H6: 256 codewords, distortion / variance 0.204, purity by state 0.064
+L16H2: 256 codewords, distortion / variance 0.459, purity by state 0.063
+L16H4: 256 codewords, distortion / variance 0.221, purity by state 0.063
+L16H6: 256 codewords, distortion / variance 0.105, purity by state 0.063
+L16H7: 256 codewords, distortion / variance 0.133, purity by state 0.062
+L17H0: 256 codewords, distortion / variance 0.402, purity by state 0.063
+L17H1: 256 codewords, distortion / variance 0.247, purity by state 0.063
+L17H2: 256 codewords, distortion / variance 0.321, purity by state 0.934
+L17H3: 256 codewords, distortion / variance 0.158, purity by state 0.064
+L17H4: 256 codewords, distortion / variance 0.271, purity by state 0.061
+L17H5: 256 codewords, distortion / variance 0.100, purity by state 0.062
+L17H6: 256 codewords, distortion / variance 0.407, purity by state 0.063
+L17H7: 256 codewords, distortion / variance 0.297, purity by state 0.063
+largest agreements between two heads: 0.655 0.630 0.604 0.368 0.357 0.355 0.322 0.320 0.316 0.316 0.314 0.314
+group 0: L1H3+L5H7+L9H6+L10H3+L11H2+L12H5+L12H6+L13H0+L13H1+L13H2+L13H6+L14H0+L14H6+L15H2+L15H4+L15H5+L15H6+L16H2+L16H6+L16H7+L17H0+L17H1+L17H3+L17H4+L17H5+L17H6+L17H7  agreement inside 0.097-0.368, with other heads at most 0.249; joint clustering: 256 codewords, purity by state 0.064
+group 1: L13H5+L14H5+L17H2  agreement inside 0.604-0.655, with other heads at most 0.059; joint clustering: 256 codewords, purity by state 0.999
+none    : snap in range (64 commands) mean 1.000 final 1.000   snap on 256 commands mean 0.759 final 0.359
+group 0 : snap in range (64 commands) mean 1.000 final 1.000   snap on 256 commands mean 0.755 final 0.359
+group 1 : snap in range (64 commands) mean 1.000 final 1.000   snap on 256 commands mean 1.000 final 1.000
+union   : snap in range (64 commands) mean 1.000 final 1.000   snap on 256 commands mean 1.000 final 1.000
+none    : transplant in range: follows P 1.000   (follows Q 0.266)
+group 0 : transplant in range: follows P 1.000   (follows Q 0.266)
+group 1 : transplant in range: follows P 0.266   (follows Q 1.000)
+union   : transplant in range: follows P 0.266   (follows Q 1.000)
+chosen by C (lowest follows P): group 1 = L13H5+L14H5+L17H2
+chosen by B (highest mean on 256 commands): group 1 = L13H5+L14H5+L17H2
+evaluation table, selected: L13H5+L14H5+L17H2
+selected    64 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+selected    64 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+selected    64 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+selected   128 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+selected   128 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+selected   128 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+selected   256 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+selected   256 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+selected   256 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+selected   512 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+selected   512 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+selected   512 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+selected  1024 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+selected  1024 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+selected  1024 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00

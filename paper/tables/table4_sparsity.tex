@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+  \centering
+  \caption{Temporal sparsity accuracy and end-to-end pure-PyTorch runtime ratio versus unsnapped inference across all $8$ held-out models at $L=1024$ ($S=8$, batch $32$, top) and $L=4096$ ($S \in \{8, 64\}$, batch $8$, bottom; Stage~26 Exp-B).}
+  \label{tab:sparsity}
+  \small
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{lccccc}
+    \toprule
+    Horizon / Setting ($\Delta$) & Cuts & Mean acc. ($n=8$) & Final acc. ($n=8$) & Swap time ratio & Perm time ratio \\
+    \midrule
+    $L=1024, S=8, \Delta=1$ (dense) & $1024$ & $1.000$ & $1.000$ & $6.30\times$ & $2.89\times$ \\
+    $L=1024, S=8, \Delta=2$ & $512$ & $1.000$ & $1.000$ & $3.13\times$ & $1.38\times$ \\
+    $L=1024, S=8, \Delta=4$ & $256$ & $1.000$ & $1.000$ & $1.49\times$ & $0.88\times$ \\
+    $L=1024, S=8, \Delta=8$ & $128$ & $1.000$ & $1.000$ & $0.94\times$ & $0.81\times$ \\
+    $L=1024, S=8, \Delta=16$ & $64$ & $0.999$ & $1.000$ & $0.84\times$ & $0.89\times$ \\
+    $L=1024, S=8, \Delta=32$ & $32$ & $0.958$ & $0.910$ & $0.92\times$ & $1.01\times$ \\
+    $L=1024, S=8, \Delta=64$ & $16$ & $0.793$ & $0.711$ & $1.01\times$ & $1.02\times$ \\
+    $L=1024, S=8$, None ($\infty$) & $0$ & $0.368$ & $0.160$ & $1.00\times$ & $1.00\times$ \\
+    \midrule
+    $L=4096, S=8, \Delta=8$ & $512$ & $0.997$ & $0.965$ & $3.64\times$ & $1.89\times$ \\
+    $L=4096, S=8, \Delta=16$ & $256$ & $0.994$ & $0.941$ & $2.15\times$ & $1.12\times$ \\
+    $L=4096, S=8$, None ($\infty$) & $0$ & $0.242$ & $0.184$ & $1.00\times$ & $1.00\times$ \\
+    $L=4096, S=64, \Delta=8$ & $512$ & $1.000$ & $1.000$ & $4.05\times$ & $2.10\times$ \\
+    $L=4096, S=64, \Delta=16$ & $256$ & $0.998$ & $0.996$ & $2.25\times$ & $1.17\times$ \\
+    $L=4096, S=64$, None ($\infty$) & $0$ & $0.251$ & $0.234$ & $1.00\times$ & $1.00\times$ \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}

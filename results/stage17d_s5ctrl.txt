@@ -1,0 +1,6 @@
+ctrl_sparse B5 seed 0  before: in range 1.0000 | 8192 tokens: spacing 8 0.4165, 64 0.4120, 512 0.3196 | 32768, spacing 512: 0.2844
+                          after:  in range 1.0000 | 8192 tokens: spacing 8 0.3901, 64 0.3843, 512 0.3196 | 32768, spacing 512: 0.2271
+ctrl_sparse B5 seed 1  before: in range 1.0000 | 8192 tokens: spacing 8 0.4084, 64 0.3735, 512 0.4845 | 32768, spacing 512: 0.2385
+                          after:  in range 1.0000 | 8192 tokens: spacing 8 0.3972, 64 0.3940, 512 0.3711 | 32768, spacing 512: 0.2179
+ctrl_sparse B5 seed 2  before: in range 1.0000 | 8192 tokens: spacing 8 0.4121, 64 0.4253, 512 0.3608 | 32768, spacing 512: 0.2133
+                          after:  in range 1.0000 | 8192 tokens: spacing 8 0.3988, 64 0.3928, 512 0.3505 | 32768, spacing 512: 0.2156

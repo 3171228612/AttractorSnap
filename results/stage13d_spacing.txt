@@ -1,0 +1,51 @@
+== S512 seed 0  [L0H0 5d purity 0.72]
+   length  8192: spacing 8: 1.0000 -> 0.4444 (all correct 1.00 -> 0.00)   spacing 64: 0.9946 -> 0.3642 (all correct 0.70 -> 0.00)   spacing 512: 0.7088 -> 0.3443 (all correct 0.00 -> 0.00)
+   length 32768: spacing 8: 1.0000 -> 0.4185 (all correct 1.00 -> 0.00)   spacing 64: 0.9894 -> 0.3419 (all correct 0.08 -> 0.00)   spacing 512: 0.5670 -> 0.3344 (all correct 0.00 -> 0.00)
+== S512 seed 1  [L0H3 4d purity 1.00]
+   length  8192: spacing 8: 1.0000 -> 1.0000 (all correct 1.00 -> 1.00)   spacing 64: 0.9702 -> 1.0000 (all correct 0.08 -> 1.00)   spacing 512: 0.6643 -> 1.0000 (all correct 0.03 -> 1.00)
+   length 32768: spacing 8: 1.0000 -> 1.0000 (all correct 1.00 -> 1.00)   spacing 64: 0.9574 -> 1.0000 (all correct 0.00 -> 1.00)   spacing 512: 0.5441 -> 1.0000 (all correct 0.00 -> 1.00)
+== S512 seed 2  [L0H0 2d purity 0.54; L0H2 5d purity 0.66]
+   length  8192: spacing 8: 1.0000 -> 1.0000 (all correct 1.00 -> 1.00)   spacing 64: 1.0000 -> 1.0000 (all correct 1.00 -> 1.00)   spacing 512: 0.8637 -> 1.0000 (all correct 0.17 -> 1.00)
+   length 32768: spacing 8: 1.0000 -> 1.0000 (all correct 1.00 -> 1.00)   spacing 64: 0.9999 -> 1.0000 (all correct 0.95 -> 1.00)   spacing 512: 0.8059 -> 1.0000 (all correct 0.00 -> 1.00)
+== S2048 seed 0  [L0H0 4d purity 1.00]
+   length  8192: spacing 8: 1.0000 -> 1.0000 (all correct 1.00 -> 1.00)   spacing 64: 1.0000 -> 1.0000 (all correct 1.00 -> 1.00)   spacing 512: 1.0000 -> 1.0000 (all correct 1.00 -> 1.00)
+   length 32768: spacing 8: 1.0000 -> 1.0000 (all correct 1.00 -> 1.00)   spacing 64: 1.0000 -> 1.0000 (all correct 1.00 -> 1.00)   spacing 512: 0.9574 -> 1.0000 (all correct 0.28 -> 1.00)
+== S2048 seed 1  [L0H1 5d purity 0.52; L0H2 5d purity 0.80]
+   length  8192: spacing 8: 1.0000 -> 1.0000 (all correct 1.00 -> 1.00)   spacing 64: 1.0000 -> 1.0000 (all correct 1.00 -> 1.00)   spacing 512: 1.0000 -> 1.0000 (all correct 1.00 -> 1.00)
+   length 32768: spacing 8: 1.0000 -> 1.0000 (all correct 1.00 -> 1.00)   spacing 64: 1.0000 -> 1.0000 (all correct 1.00 -> 1.00)   spacing 512: 0.9985 -> 1.0000 (all correct 0.94 -> 1.00)
+== S2048 seed 2  [L0H1 5d purity 0.51; L0H2 4d purity 1.00]
+   length  8192: spacing 8: 1.0000 -> 1.0000 (all correct 1.00 -> 1.00)   spacing 64: 1.0000 -> 1.0000 (all correct 1.00 -> 1.00)   spacing 512: 0.9971 -> 1.0000 (all correct 0.97 -> 1.00)
+   length 32768: spacing 8: 1.0000 -> 1.0000 (all correct 1.00 -> 0.98)   spacing 64: 1.0000 -> 1.0000 (all correct 1.00 -> 1.00)   spacing 512: 0.9867 -> 1.0000 (all correct 0.59 -> 1.00)
+== none seed 0  [L0H0 3d purity 1.00; L0H2 1d purity 0.19]
+   length  8192: spacing 8: 0.5745 -> 0.9999 (all correct 0.00 -> 0.92)   spacing 64: 0.4312 -> 0.9993 (all correct 0.00 -> 0.94)   spacing 512: 0.3587 -> 1.0000 (all correct 0.00 -> 1.00)
+   length 32768: spacing 8: 0.5565 -> 1.0000 (all correct 0.00 -> 0.89)   spacing 64: 0.4111 -> 0.9997 (all correct 0.00 -> 0.89)   spacing 512: 0.3504 -> 1.0000 (all correct 0.00 -> 1.00)
+== none seed 1  [L0H2 2d purity 1.00]
+   length  8192: spacing 8: 0.3734 -> 1.0000 (all correct 0.00 -> 1.00)   spacing 64: 0.3775 -> 1.0000 (all correct 0.00 -> 1.00)   spacing 512: 0.3659 -> 1.0000 (all correct 0.00 -> 1.00)
+   length 32768: spacing 8: 0.3392 -> 1.0000 (all correct 0.00 -> 1.00)   spacing 64: 0.3423 -> 1.0000 (all correct 0.00 -> 1.00)   spacing 512: 0.3467 -> 1.0000 (all correct 0.00 -> 1.00)
+== none seed 2  [L0H2 3d purity 1.00]
+   length  8192: spacing 8: 0.1909 -> 0.7278 (all correct 0.00 -> 0.00)   spacing 64: 0.2951 -> 0.9830 (all correct 0.00 -> 0.31)   spacing 512: 0.3529 -> 1.0000 (all correct 0.00 -> 1.00)
+   length 32768: spacing 8: 0.1545 -> 0.7098 (all correct 0.00 -> 0.00)   spacing 64: 0.2572 -> 0.9669 (all correct 0.00 -> 0.00)   spacing 512: 0.3459 -> 0.9996 (all correct 0.00 -> 0.98)
+== none seed 3  [L0H1 2d purity 1.00]
+   length  8192: spacing 8: 0.7089 -> 1.0000 (all correct 0.00 -> 1.00)   spacing 64: 0.4672 -> 1.0000 (all correct 0.00 -> 1.00)   spacing 512: 0.3357 -> 0.9986 (all correct 0.00 -> 0.98)
+   length 32768: spacing 8: 0.7025 -> 0.9938 (all correct 0.00 -> 0.97)   spacing 64: 0.4331 -> 0.9920 (all correct 0.00 -> 0.97)   spacing 512: 0.3163 -> 0.9733 (all correct 0.00 -> 0.91)
+== none seed 4  [L0H0 3d purity 1.00; L0H2 3d purity 0.74]
+   length  8192: spacing 8: 0.9729 -> 0.9999 (all correct 0.00 -> 0.97)   spacing 64: 0.6231 -> 1.0000 (all correct 0.00 -> 1.00)   spacing 512: 0.4103 -> 1.0000 (all correct 0.00 -> 1.00)
+   length 32768: spacing 8: 0.9720 -> 1.0000 (all correct 0.00 -> 0.98)   spacing 64: 0.6160 -> 0.9998 (all correct 0.00 -> 0.94)   spacing 512: 0.3830 -> 0.9996 (all correct 0.00 -> 0.98)
+== lstm seed 0  []
+   length  8192: spacing 8: 1.0000 (all correct 1.00)   spacing 64: 1.0000 (all correct 1.00)   spacing 512: 0.9986 (all correct 0.98)
+   length 32768: spacing 8: 1.0000 (all correct 1.00)   spacing 64: 0.9998 (all correct 0.94)   spacing 512: 1.0000 (all correct 1.00)
+== lstm seed 1  []
+   length  8192: spacing 8: 0.9999 (all correct 0.97)   spacing 64: 0.9998 (all correct 0.98)   spacing 512: 0.9986 (all correct 0.98)
+   length 32768: spacing 8: 1.0000 (all correct 1.00)   spacing 64: 0.9999 (all correct 0.95)   spacing 512: 0.9993 (all correct 0.97)
+== lstm seed 2  []
+   length  8192: spacing 8: 1.0000 (all correct 1.00)   spacing 64: 1.0000 (all correct 1.00)   spacing 512: 1.0000 (all correct 1.00)
+   length 32768: spacing 8: 1.0000 (all correct 1.00)   spacing 64: 1.0000 (all correct 0.98)   spacing 512: 0.9993 (all correct 0.98)
+== L512 seed 0  [L0H0 4d purity 1.00]
+   length  8192: spacing 8: 1.0000 -> 1.0000 (all correct 1.00 -> 1.00)   spacing 64: 0.7044 -> 1.0000 (all correct 0.00 -> 1.00)   spacing 512: 0.4433 -> 1.0000 (all correct 0.00 -> 1.00)
+   length 32768: spacing 8: 1.0000 -> 1.0000 (all correct 1.00 -> 1.00)   spacing 64: 0.6364 -> 1.0000 (all correct 0.00 -> 1.00)   spacing 512: 0.3567 -> 1.0000 (all correct 0.00 -> 1.00)
+== L512 seed 1  [L0H3 8d purity 0.99]
+   length  8192: spacing 8: 1.0000 -> 0.9935 (all correct 1.00 -> 0.97)   spacing 64: 0.9736 -> 0.8496 (all correct 0.16 -> 0.56)   spacing 512: 0.6686 -> 0.7776 (all correct 0.00 -> 0.58)
+   length 32768: spacing 8: 1.0000 -> 0.9588 (all correct 1.00 -> 0.72)   spacing 64: 0.9697 -> 0.6679 (all correct 0.00 -> 0.19)   spacing 512: 0.5611 -> 0.6159 (all correct 0.00 -> 0.14)
+== L512 seed 2  [L0H2 5d purity 0.88]
+   length  8192: spacing 8: 1.0000 -> 0.5466 (all correct 1.00 -> 0.00)   spacing 64: 0.9612 -> 0.4046 (all correct 0.08 -> 0.00)   spacing 512: 0.5882 -> 0.4132 (all correct 0.00 -> 0.00)
+   length 32768: spacing 8: 1.0000 -> 0.3946 (all correct 1.00 -> 0.00)   spacing 64: 0.9494 -> 0.3636 (all correct 0.00 -> 0.00)   spacing 512: 0.4774 -> 0.3626 (all correct 0.00 -> 0.00)

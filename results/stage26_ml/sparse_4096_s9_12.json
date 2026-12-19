@@ -1,0 +1,580 @@
+{
+  "models": {
+    "sw_s9": {
+      "task": "swap",
+      "seed": 9,
+      "position": "cmd",
+      "eval_batch": 8,
+      "n_seq": 32,
+      "spacings": {
+        "8": {
+          "none": {
+            "mean": 0.2528076171875,
+            "final": 0.15625,
+            "all_correct": 0.0,
+            "seconds": 22.6960980000149,
+            "ms_per_trace": 709.2530625004656,
+            "tokens_per_sec": 61396.98550821755,
+            "cuts": 0
+          },
+          "8": {
+            "mean": 0.97845458984375,
+            "final": 0.71875,
+            "all_correct": 0.375,
+            "seconds": 88.76121289998991,
+            "ms_per_trace": 2773.787903124685,
+            "tokens_per_sec": 15699.109492454427,
+            "cuts": 512,
+            "slowdown_vs_none": 3.910857844371823
+          },
+          "16": {
+            "mean": 0.974365234375,
+            "final": 0.625,
+            "all_correct": 0.3125,
+            "seconds": 43.74919480003882,
+            "ms_per_trace": 1367.1623375012132,
+            "tokens_per_sec": 31851.374782302588,
+            "cuts": 256,
+            "slowdown_vs_none": 1.927608648852772
+          }
+        },
+        "64": {
+          "none": {
+            "mean": 0.28466796875,
+            "final": 0.28125,
+            "all_correct": 0.0,
+            "seconds": 19.707993899995927,
+            "ms_per_trace": 615.8748093748727,
+            "tokens_per_sec": 61249.46080890808,
+            "cuts": 0
+          },
+          "8": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 78.9305386999913,
+            "ms_per_trace": 2466.579334374728,
+            "tokens_per_sec": 15293.244159755532,
+            "cuts": 512,
+            "slowdown_vs_none": 4.005001173661192
+          },
+          "16": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 46.399217600002885,
+            "ms_per_trace": 1449.9755500000902,
+            "tokens_per_sec": 26015.61109081988,
+            "cuts": 256,
+            "slowdown_vs_none": 2.354334887429231
+          }
+        }
+      },
+      "fit_seconds": 43.82804630001192
+    },
+    "sw_s10": {
+      "task": "swap",
+      "seed": 10,
+      "position": "cmd",
+      "eval_batch": 8,
+      "n_seq": 32,
+      "spacings": {
+        "8": {
+          "none": {
+            "mean": 0.26641845703125,
+            "final": 0.1875,
+            "all_correct": 0.0,
+            "seconds": 23.35595500000636,
+            "ms_per_trace": 729.8735937501988,
+            "tokens_per_sec": 59662.385888293604,
+            "cuts": 0
+          },
+          "8": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 78.49060259998078,
+            "ms_per_trace": 2452.831331249399,
+            "tokens_per_sec": 17753.360960950773,
+            "cuts": 512,
+            "slowdown_vs_none": 3.360624842784609
+          },
+          "16": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 42.45648549994803,
+            "ms_per_trace": 1326.765171873376,
+            "tokens_per_sec": 32821.18111264075,
+            "cuts": 256,
+            "slowdown_vs_none": 1.817801305916905
+          }
+        },
+        "64": {
+          "none": {
+            "mean": 0.2607421875,
+            "final": 0.25,
+            "all_correct": 0.0,
+            "seconds": 19.036414500005776,
+            "ms_per_trace": 594.8879531251805,
+            "tokens_per_sec": 63410.260372279336,
+            "cuts": 0
+          },
+          "8": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 78.95633860002272,
+            "ms_per_trace": 2467.38558125071,
+            "tokens_per_sec": 15288.24691472779,
+            "cuts": 512,
+            "slowdown_vs_none": 4.147647583529911
+          },
+          "16": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 42.76022699999157,
+            "ms_per_trace": 1336.2570937497367,
+            "tokens_per_sec": 28229.59756505123,
+            "cuts": 256,
+            "slowdown_vs_none": 2.246233238931554
+          }
+        }
+      },
+      "fit_seconds": 37.93324479999137
+    },
+    "sw_s11": {
+      "task": "swap",
+      "seed": 11,
+      "position": "cmd",
+      "eval_batch": 8,
+      "n_seq": 32,
+      "spacings": {
+        "8": {
+          "none": {
+            "mean": 0.25640869140625,
+            "final": 0.09375,
+            "all_correct": 0.0,
+            "seconds": 21.939083199977176,
+            "ms_per_trace": 685.5963499992868,
+            "tokens_per_sec": 63515.50733904185,
+            "cuts": 0
+          },
+          "8": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 78.26552829999127,
+            "ms_per_trace": 2445.7977593747273,
+            "tokens_per_sec": 17804.415689354715,
+            "cuts": 512,
+            "slowdown_vs_none": 3.567401955067689
+          },
+          "16": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 62.06171949993586,
+            "ms_per_trace": 1939.4287343729957,
+            "tokens_per_sec": 22453.003417049058,
+            "cuts": 256,
+            "slowdown_vs_none": 2.8288200985536363
+          }
+        },
+        "64": {
+          "none": {
+            "mean": 0.2548828125,
+            "final": 0.09375,
+            "all_correct": 0.0,
+            "seconds": 18.520382499991683,
+            "ms_per_trace": 578.7619531247401,
+            "tokens_per_sec": 65177.0556034975,
+            "cuts": 0
+          },
+          "8": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 78.00951400000486,
+            "ms_per_trace": 2437.7973125001517,
+            "tokens_per_sec": 15473.80490025774,
+            "cuts": 512,
+            "slowdown_vs_none": 4.2120897881045325
+          },
+          "16": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 42.170029899978545,
+            "ms_per_trace": 1317.8134343743295,
+            "tokens_per_sec": 28624.6892132418,
+            "cuts": 256,
+            "slowdown_vs_none": 2.2769524279532285
+          }
+        }
+      },
+      "fit_seconds": 39.063329800002975
+    },
+    "sw_s12": {
+      "task": "swap",
+      "seed": 12,
+      "position": "cmd",
+      "eval_batch": 8,
+      "n_seq": 32,
+      "spacings": {
+        "8": {
+          "none": {
+            "mean": 0.2349853515625,
+            "final": 0.1875,
+            "all_correct": 0.0,
+            "seconds": 21.459597999986727,
+            "ms_per_trace": 670.6124374995852,
+            "tokens_per_sec": 64934.67398601138,
+            "cuts": 0
+          },
+          "8": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 79.75005870001041,
+            "ms_per_trace": 2492.1893343753254,
+            "tokens_per_sec": 17472.990273796728,
+            "cuts": 512,
+            "slowdown_vs_none": 3.7162885670113552
+          },
+          "16": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 43.115265999978874,
+            "ms_per_trace": 1347.3520624993398,
+            "tokens_per_sec": 32319.6892720245,
+            "cuts": 256,
+            "slowdown_vs_none": 2.0091367042386135
+          }
+        },
+        "64": {
+          "none": {
+            "mean": 0.26171875,
+            "final": 0.3125,
+            "all_correct": 0.0,
+            "seconds": 20.544089100003475,
+            "ms_per_trace": 642.0027843751086,
+            "tokens_per_sec": 58756.75451581817,
+            "cuts": 0
+          },
+          "8": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 78.7015327999834,
+            "ms_per_trace": 2459.422899999481,
+            "tokens_per_sec": 15337.744476563164,
+            "cuts": 512,
+            "slowdown_vs_none": 3.8308601767099075
+          },
+          "16": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 43.42394509998849,
+            "ms_per_trace": 1356.9982843746402,
+            "tokens_per_sec": 27798.119153395855,
+            "cuts": 256,
+            "slowdown_vs_none": 2.113695325629265
+          }
+        }
+      },
+      "fit_seconds": 40.185034299996914
+    },
+    "ad_s9": {
+      "task": "perm",
+      "seed": 9,
+      "position": "eq",
+      "eval_batch": 8,
+      "n_seq": 32,
+      "spacings": {
+        "8": {
+          "none": {
+            "mean": 0.2296142578125,
+            "final": 0.21875,
+            "all_correct": 0.0,
+            "seconds": 54.48976309996215,
+            "ms_per_trace": 1702.805096873817,
+            "tokens_per_sec": 54438.40881741805,
+            "cuts": 0
+          },
+          "8": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 93.60890910000307,
+            "ms_per_trace": 2925.278409375096,
+            "tokens_per_sec": 31688.60772462418,
+            "cuts": 512,
+            "slowdown_vs_none": 1.7179173440023288
+          },
+          "16": {
+            "mean": 0.99993896484375,
+            "final": 1.0,
+            "all_correct": 0.96875,
+            "seconds": 52.9939427000063,
+            "ms_per_trace": 1656.060709375197,
+            "tokens_per_sec": 55975.00108252273,
+            "cuts": 256,
+            "slowdown_vs_none": 0.9725485978492557
+          }
+        },
+        "64": {
+          "none": {
+            "mean": 0.23779296875,
+            "final": 0.1875,
+            "all_correct": 0.0,
+            "seconds": 43.771874400030356,
+            "ms_per_trace": 1367.8710750009486,
+            "tokens_per_sec": 63510.371399541255,
+            "cuts": 0
+          },
+          "8": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 85.42433540002094,
+            "ms_per_trace": 2669.5104812506543,
+            "tokens_per_sec": 32543.045105145982,
+            "cuts": 512,
+            "slowdown_vs_none": 1.951580474240822
+          },
+          "16": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 51.1846685000055,
+            "ms_per_trace": 1599.520890625172,
+            "tokens_per_sec": 54312.513521499146,
+            "cuts": 256,
+            "slowdown_vs_none": 1.16935062072576
+          }
+        }
+      },
+      "fit_seconds": 35.91056349998689
+    },
+    "ad_s10": {
+      "task": "perm",
+      "seed": 10,
+      "position": "eq",
+      "eval_batch": 8,
+      "n_seq": 32,
+      "spacings": {
+        "8": {
+          "none": {
+            "mean": 0.22918701171875,
+            "final": 0.25,
+            "all_correct": 0.0,
+            "seconds": 46.274522000021534,
+            "ms_per_trace": 1446.078812500673,
+            "tokens_per_sec": 64103.00683383871,
+            "cuts": 0
+          },
+          "8": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 94.29716599997482,
+            "ms_per_trace": 2946.786437499213,
+            "tokens_per_sec": 31457.318664282997,
+            "cuts": 512,
+            "slowdown_vs_none": 2.037777202753838
+          },
+          "16": {
+            "mean": 0.9803466796875,
+            "final": 0.90625,
+            "all_correct": 0.53125,
+            "seconds": 55.23450859999866,
+            "ms_per_trace": 1726.0783937499582,
+            "tokens_per_sec": 53704.39739913015,
+            "cuts": 256,
+            "slowdown_vs_none": 1.19362677803507
+          }
+        },
+        "64": {
+          "none": {
+            "mean": 0.22216796875,
+            "final": 0.1875,
+            "all_correct": 0.0,
+            "seconds": 47.51820869999938,
+            "ms_per_trace": 1484.9440218749805,
+            "tokens_per_sec": 58503.21542108207,
+            "cuts": 0
+          },
+          "8": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 112.02396980000776,
+            "ms_per_trace": 3500.7490562502426,
+            "tokens_per_sec": 24815.831870295024,
+            "cuts": 512,
+            "slowdown_vs_none": 2.357495639350758
+          },
+          "16": {
+            "mean": 0.9833984375,
+            "final": 0.96875,
+            "all_correct": 0.9375,
+            "seconds": 51.91052340000169,
+            "ms_per_trace": 1622.203856250053,
+            "tokens_per_sec": 53553.072053977965,
+            "cuts": 256,
+            "slowdown_vs_none": 1.0924343492771935
+          }
+        }
+      },
+      "fit_seconds": 38.658736200013664
+    },
+    "ad_s11": {
+      "task": "perm",
+      "seed": 11,
+      "position": "eq",
+      "eval_batch": 8,
+      "n_seq": 32,
+      "spacings": {
+        "8": {
+          "none": {
+            "mean": 0.23193359375,
+            "final": 0.1875,
+            "all_correct": 0.0,
+            "seconds": 45.05173610005295,
+            "ms_per_trace": 1407.8667531266547,
+            "tokens_per_sec": 65842.87880520799,
+            "cuts": 0
+          },
+          "8": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 86.46683200000552,
+            "ms_per_trace": 2702.0885000001726,
+            "tokens_per_sec": 34306.05622280472,
+            "cuts": 512,
+            "slowdown_vs_none": 1.9192785780325101
+          },
+          "16": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 53.40977659999044,
+            "ms_per_trace": 1669.0555187497012,
+            "tokens_per_sec": 55539.195046933244,
+            "cuts": 256,
+            "slowdown_vs_none": 1.185520941554296
+          }
+        },
+        "64": {
+          "none": {
+            "mean": 0.23779296875,
+            "final": 0.28125,
+            "all_correct": 0.0,
+            "seconds": 42.08524909999687,
+            "ms_per_trace": 1315.1640343749023,
+            "tokens_per_sec": 66055.63848261045,
+            "cuts": 0
+          },
+          "8": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 87.33867369999643,
+            "ms_per_trace": 2729.3335531248886,
+            "tokens_per_sec": 31829.74829167933,
+            "cuts": 512,
+            "slowdown_vs_none": 2.0752799512360003
+          },
+          "16": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 50.65156470000511,
+            "ms_per_trace": 1582.8613968751597,
+            "tokens_per_sec": 54884.14852463027,
+            "cuts": 256,
+            "slowdown_vs_none": 1.2035467481647595
+          }
+        }
+      },
+      "fit_seconds": 35.64328519999981
+    },
+    "ad_s12": {
+      "task": "perm",
+      "seed": 12,
+      "position": "eq",
+      "eval_batch": 8,
+      "n_seq": 32,
+      "spacings": {
+        "8": {
+          "none": {
+            "mean": 0.23699951171875,
+            "final": 0.1875,
+            "all_correct": 0.0,
+            "seconds": 45.08062029996654,
+            "ms_per_trace": 1408.7693843739544,
+            "tokens_per_sec": 65800.69174430153,
+            "cuts": 0
+          },
+          "8": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 85.06369549999363,
+            "ms_per_trace": 2658.240484374801,
+            "tokens_per_sec": 34871.93899305988,
+            "cuts": 512,
+            "slowdown_vs_none": 1.8869238030439603
+          },
+          "16": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 51.27735010001925,
+            "ms_per_trace": 1602.4171906256015,
+            "tokens_per_sec": 57848.85518097173,
+            "cuts": 256,
+            "slowdown_vs_none": 1.1374588406020072
+          }
+        },
+        "64": {
+          "none": {
+            "mean": 0.24462890625,
+            "final": 0.28125,
+            "all_correct": 0.0,
+            "seconds": 42.18970340001397,
+            "ms_per_trace": 1318.4282312504365,
+            "tokens_per_sec": 65892.09631654058,
+            "cuts": 0
+          },
+          "8": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 84.41331649999483,
+            "ms_per_trace": 2637.9161406248386,
+            "tokens_per_sec": 32932.81339088448,
+            "cuts": 512,
+            "slowdown_vs_none": 2.0008037435021855
+          },
+          "16": {
+            "mean": 1.0,
+            "final": 1.0,
+            "all_correct": 1.0,
+            "seconds": 51.17439140001079,
+            "ms_per_trace": 1599.1997312503372,
+            "tokens_per_sec": 54323.420835043165,
+            "cuts": 256,
+            "slowdown_vs_none": 1.212959259628117
+          }
+        }
+      },
+      "fit_seconds": 39.72314539999934
+    }
+  }
+}

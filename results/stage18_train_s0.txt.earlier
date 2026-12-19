@@ -1,0 +1,37 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+parameters 80.6M, 1664 optimizer steps
+step 25/1664  (8 commands, spacing 1)  loss 0.3234  answers 0.000  99s
+step 50/1664  (8 commands, spacing 1)  loss 0.2350  answers 0.000  131s
+step 75/1664  (8 commands, spacing 1)  loss 0.6107  answers 0.000  163s
+step 100/1664  (8 commands, spacing 1)  loss 0.2553  answers 0.000  195s
+step 125/1664  (8 commands, spacing 1)  loss 0.2218  answers 0.000  228s
+step 150/1664  (8 commands, spacing 1)  loss 0.2233  answers 0.000  260s
+step 175/1664  (8 commands, spacing 1)  loss 0.2210  answers 0.000  292s
+step 200/1664  (8 commands, spacing 1)  loss 0.2193  answers 0.000  325s
+step 225/1664  (8 commands, spacing 1)  loss 0.2172  answers 0.000  363s
+step 250/1664  (8 commands, spacing 1)  loss 0.2146  answers 0.000  409s
+step 275/1664  (8 commands, spacing 1)  loss 0.2171  answers 0.000  445s
+step 300/1664  (8 commands, spacing 1)  loss 0.2149  answers 0.000  480s
+step 325/1664  (8 commands, spacing 1)  loss 0.2169  answers 0.000  513s
+step 350/1664  (8 commands, spacing 1)  loss 0.2183  answers 0.000  546s
+step 375/1664  (8 commands, spacing 1)  loss 0.2148  answers 0.000  579s
+step 400/1664  (8 commands, spacing 1)  loss 0.2174  answers 0.000  612s
+step 425/1664  (16 commands, spacing 2)  loss 0.4129  answers 0.000  651s
+step 450/1664  (16 commands, spacing 2)  loss 0.2453  answers 0.000  689s
+step 475/1664  (16 commands, spacing 2)  loss 0.2225  answers 0.000  734s
+step 500/1664  (16 commands, spacing 2)  loss 0.2251  answers 0.000  781s
+step 525/1664  (16 commands, spacing 2)  loss 0.2227  answers 0.000  821s
+step 550/1664  (16 commands, spacing 2)  loss 0.2208  answers 0.000  857s
+step 575/1664  (16 commands, spacing 2)  loss 0.2223  answers 0.000  894s
+step 600/1664  (16 commands, spacing 2)  loss 0.2226  answers 0.000  933s
+step 625/1664  (16 commands, spacing 2)  loss 0.2200  answers 0.000  971s
+step 650/1664  (16 commands, spacing 2)  loss 0.2192  answers 0.000  1009s
+step 675/1664  (16 commands, spacing 2)  loss 0.2209  answers 0.000  1048s
+step 700/1664  (16 commands, spacing 2)  loss 0.2207  answers 0.000  1091s
+step 725/1664  (16 commands, spacing 2)  loss 0.2210  answers 0.000  1138s
+step 750/1664  (16 commands, spacing 2)  loss 0.2193  answers 0.000  1199s
+step 775/1664  (16 commands, spacing 2)  loss 0.2220  answers 0.000  1320s
+step 800/1664  (16 commands, spacing 2)  loss 0.2200  answers 0.000  1434s
+step 825/1664  (16 commands, spacing 2)  loss 0.2211  answers 0.000  1534s
+step 850/1664  (32 commands, spacing 4)  loss 0.2639  answers 0.000  1650s
+VRAM 15755 MiB: stopped my WSL process

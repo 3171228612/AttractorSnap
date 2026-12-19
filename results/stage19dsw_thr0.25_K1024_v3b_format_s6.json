@@ -1,0 +1,1 @@
+{"groups": ["L17H5", "L16H3+L16H6+L17H7"], "at": "cmd", "check": {"1": {"digit": 1.0, "digit_last_quarter": 1.0, "right": 1.0}, "8": {"digit": 0.9998779296875, "digit_last_quarter": 1.0, "right": 0.9998779296875}, "64": {"digit": 1.0, "digit_last_quarter": 1.0, "right": 1.0}}, "scan": {}, "heads2": [], "below_thr": []}

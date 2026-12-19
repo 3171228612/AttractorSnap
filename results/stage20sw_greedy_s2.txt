@@ -1,0 +1,16 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+greedy selection over 144 heads; answers equal to those after a transplant of all heads: without any transplant 0.203
+  round 1: 2 heads improve; best L13H7 0.320  L17H1 0.227
+  round 2: 53 heads improve; best L17H1 1.000  L16H7 0.984  L0H0 0.328  L0H1 0.328  L0H3 0.328  L0H4 0.328
+selected: L13H7 + L17H1; answers equal to a transplant of all heads 1.000
+2 heads
+L13H7: 256 codewords, distortion / variance 0.232, purity by state 0.999
+L17H1: 256 codewords, distortion / variance 0.427, purity by state 0.993
+largest agreements between two heads: 0.644
+group 0: L13H7+L17H1  agreement inside 0.644-0.644, with other heads at most nan; joint clustering: 256 codewords, purity by state 0.999
+none    : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 0.771 final 0.328
+group 0 : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 1.000 final 1.000
+none    : transplant in range: follows P 1.000   (follows Q 0.203)
+group 0 : transplant in range: follows P 0.203   (follows Q 1.000)
+chosen by C (lowest follows P): group 0 = L13H7+L17H1
+chosen by B (highest mean on 512 commands): group 0 = L13H7+L17H1

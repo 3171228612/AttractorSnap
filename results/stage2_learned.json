@@ -1,0 +1,262 @@
+[
+ {
+  "part": "learned",
+  "train_len": 32,
+  "K": null,
+  "angle_err": 0.5013311636463698,
+  "pole_mag": 0.9783950331036597,
+  "acc": 0.37555885314941406,
+  "perfect": 0.0,
+  "pred_K_from_delta_tokens": 239.36273804962562
+ },
+ {
+  "part": "learned",
+  "train_len": 32,
+  "K": 512,
+  "angle_err": 0.5013311636463698,
+  "pole_mag": 0.9783950331036597,
+  "acc": 0.37670135498046875,
+  "perfect": 0.0,
+  "pred_K_from_delta_tokens": 239.36273804962562
+ },
+ {
+  "part": "learned",
+  "train_len": 32,
+  "K": 256,
+  "angle_err": 0.5013311636463698,
+  "pole_mag": 0.9783950331036597,
+  "acc": 0.367950439453125,
+  "perfect": 0.0,
+  "pred_K_from_delta_tokens": 239.36273804962562
+ },
+ {
+  "part": "learned",
+  "train_len": 32,
+  "K": 192,
+  "angle_err": 0.5013311636463698,
+  "pole_mag": 0.9783950331036597,
+  "acc": 0.6593399047851562,
+  "perfect": 0.0,
+  "pred_K_from_delta_tokens": 239.36273804962562
+ },
+ {
+  "part": "learned",
+  "train_len": 32,
+  "K": 128,
+  "angle_err": 0.5013311636463698,
+  "pole_mag": 0.9783950331036597,
+  "acc": 0.9355697631835938,
+  "perfect": 0.0,
+  "pred_K_from_delta_tokens": 239.36273804962562
+ },
+ {
+  "part": "learned",
+  "train_len": 32,
+  "K": 96,
+  "angle_err": 0.5013311636463698,
+  "pole_mag": 0.9783950331036597,
+  "acc": 0.9946098327636719,
+  "perfect": 0.0,
+  "pred_K_from_delta_tokens": 239.36273804962562
+ },
+ {
+  "part": "learned",
+  "train_len": 32,
+  "K": 64,
+  "angle_err": 0.5013311636463698,
+  "pole_mag": 0.9783950331036597,
+  "acc": 1.0,
+  "perfect": 1.0,
+  "pred_K_from_delta_tokens": 239.36273804962562
+ },
+ {
+  "part": "learned",
+  "train_len": 32,
+  "K": 48,
+  "angle_err": 0.5013311636463698,
+  "pole_mag": 0.9783950331036597,
+  "acc": 1.0,
+  "perfect": 1.0,
+  "pred_K_from_delta_tokens": 239.36273804962562
+ },
+ {
+  "part": "learned",
+  "train_len": 32,
+  "K": 32,
+  "angle_err": 0.5013311636463698,
+  "pole_mag": 0.9783950331036597,
+  "acc": 1.0,
+  "perfect": 1.0,
+  "pred_K_from_delta_tokens": 239.36273804962562
+ },
+ {
+  "part": "learned",
+  "train_len": 32,
+  "K": 24,
+  "angle_err": 0.5013311636463698,
+  "pole_mag": 0.9783950331036597,
+  "acc": 1.0,
+  "perfect": 1.0,
+  "pred_K_from_delta_tokens": 239.36273804962562
+ },
+ {
+  "part": "learned",
+  "train_len": 32,
+  "K": 16,
+  "angle_err": 0.5013311636463698,
+  "pole_mag": 0.9783950331036597,
+  "acc": 1.0,
+  "perfect": 1.0,
+  "pred_K_from_delta_tokens": 239.36273804962562
+ },
+ {
+  "part": "learned",
+  "train_len": 32,
+  "K": 8,
+  "angle_err": 0.5013311636463698,
+  "pole_mag": 0.9783950331036597,
+  "acc": 1.0,
+  "perfect": 1.0,
+  "pred_K_from_delta_tokens": 239.36273804962562
+ },
+ {
+  "part": "learned",
+  "train_len": 32,
+  "K": 1,
+  "angle_err": 0.5013311636463698,
+  "pole_mag": 0.9783950331036597,
+  "acc": 1.0,
+  "perfect": 1.0,
+  "pred_K_from_delta_tokens": 239.36273804962562
+ },
+ {
+  "part": "learned",
+  "train_len": 128,
+  "K": null,
+  "angle_err": 0.8843120144937302,
+  "pole_mag": 0.9934284550017315,
+  "acc": 0.3438282012939453,
+  "perfect": 0.0,
+  "pred_K_from_delta_tokens": 135.69871044746594
+ },
+ {
+  "part": "learned",
+  "train_len": 128,
+  "K": 512,
+  "angle_err": 0.8843120144937302,
+  "pole_mag": 0.9934284550017315,
+  "acc": 0.36414146423339844,
+  "perfect": 0.0,
+  "pred_K_from_delta_tokens": 135.69871044746594
+ },
+ {
+  "part": "learned",
+  "train_len": 128,
+  "K": 256,
+  "angle_err": 0.8843120144937302,
+  "pole_mag": 0.9934284550017315,
+  "acc": 0.35808372497558594,
+  "perfect": 0.0,
+  "pred_K_from_delta_tokens": 135.69871044746594
+ },
+ {
+  "part": "learned",
+  "train_len": 128,
+  "K": 192,
+  "angle_err": 0.8843120144937302,
+  "pole_mag": 0.9934284550017315,
+  "acc": 0.3747692108154297,
+  "perfect": 0.0,
+  "pred_K_from_delta_tokens": 135.69871044746594
+ },
+ {
+  "part": "learned",
+  "train_len": 128,
+  "K": 128,
+  "angle_err": 0.8843120144937302,
+  "pole_mag": 0.9934284550017315,
+  "acc": 0.4208984375,
+  "perfect": 0.00390625,
+  "pred_K_from_delta_tokens": 135.69871044746594
+ },
+ {
+  "part": "learned",
+  "train_len": 128,
+  "K": 96,
+  "angle_err": 0.8843120144937302,
+  "pole_mag": 0.9934284550017315,
+  "acc": 1.0,
+  "perfect": 1.0,
+  "pred_K_from_delta_tokens": 135.69871044746594
+ },
+ {
+  "part": "learned",
+  "train_len": 128,
+  "K": 64,
+  "angle_err": 0.8843120144937302,
+  "pole_mag": 0.9934284550017315,
+  "acc": 1.0,
+  "perfect": 1.0,
+  "pred_K_from_delta_tokens": 135.69871044746594
+ },
+ {
+  "part": "learned",
+  "train_len": 128,
+  "K": 48,
+  "angle_err": 0.8843120144937302,
+  "pole_mag": 0.9934284550017315,
+  "acc": 1.0,
+  "perfect": 1.0,
+  "pred_K_from_delta_tokens": 135.69871044746594
+ },
+ {
+  "part": "learned",
+  "train_len": 128,
+  "K": 32,
+  "angle_err": 0.8843120144937302,
+  "pole_mag": 0.9934284550017315,
+  "acc": 1.0,
+  "perfect": 1.0,
+  "pred_K_from_delta_tokens": 135.69871044746594
+ },
+ {
+  "part": "learned",
+  "train_len": 128,
+  "K": 24,
+  "angle_err": 0.8843120144937302,
+  "pole_mag": 0.9934284550017315,
+  "acc": 1.0,
+  "perfect": 1.0,
+  "pred_K_from_delta_tokens": 135.69871044746594
+ },
+ {
+  "part": "learned",
+  "train_len": 128,
+  "K": 16,
+  "angle_err": 0.8843120144937302,
+  "pole_mag": 0.9934284550017315,
+  "acc": 1.0,
+  "perfect": 1.0,
+  "pred_K_from_delta_tokens": 135.69871044746594
+ },
+ {
+  "part": "learned",
+  "train_len": 128,
+  "K": 8,
+  "angle_err": 0.8843120144937302,
+  "pole_mag": 0.9934284550017315,
+  "acc": 1.0,
+  "perfect": 1.0,
+  "pred_K_from_delta_tokens": 135.69871044746594
+ },
+ {
+  "part": "learned",
+  "train_len": 128,
+  "K": 1,
+  "angle_err": 0.8843120144937302,
+  "pole_mag": 0.9934284550017315,
+  "acc": 1.0,
+  "perfect": 1.0,
+  "pred_K_from_delta_tokens": 135.69871044746594
+ }
+]

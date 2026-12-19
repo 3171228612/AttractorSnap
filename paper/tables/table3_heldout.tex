@@ -1,0 +1,25 @@
+\begin{table}[htbp]
+  \centering
+  \caption{Discovered head groups, boundary timing, and held-out final accuracy across all eight $80.6\text{M}$ DeltaNet checkpoints (seeds $9$--$12$). Slash entries report $S=8 / S=64$ (or $1024_8 / 4096_{64}$ for Curriculum), separating Stage~26 unsnapped \texttt{Base} and sparse $\Delta=8$ evaluations at $L=4096$ from Stage~22/24 $\Delta=1$.}
+  \label{tab:heldout}
+  \small
+  \setlength{\tabcolsep}{3.5pt}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{llllcccccc}
+    \toprule
+    Model & Pos. & State heads ($G_1$) & Format ($G_2$) & Base $1024_8$ & Base $4096_{8/64}$ & Curric. $1024_8/4096_{64}$ & Ours $\Delta=1$ ($1024_8$) & Ours $\Delta=1$ ($4096_{8/64}$) & Ours $\Delta=8$ ($4096_{8/64}$) \\
+    \midrule
+    \texttt{sw\_s9} & \texttt{cmd} & \texttt{L12H3,L12H4,L14H0,L16H7} & \texttt{none} & $0.172$ & $0.156/0.281$ & $0.375/0.156$ & $1.000$ & $0.500/1.000$ & $0.719/1.000$ \\
+    \texttt{sw\_s10} & \texttt{cmd} & \texttt{L15H6,L15H7} & \texttt{none} & $0.156$ & $0.188/0.250$ & $0.359/0.156$ & $1.000$ & $1.000/1.000$ & $1.000/1.000$ \\
+    \texttt{sw\_s11} & \texttt{cmd} & \texttt{L15H4,L15H6,L16H3} & \texttt{none} & $0.156$ & $0.094/0.094$ & $0.250/0.203$ & $1.000$ & $1.000/1.000$ & $1.000/1.000$ \\
+    \texttt{sw\_s12} & \texttt{cmd} & \texttt{L12H1,L17H6} & \texttt{L15H1,L17H5} & $0.047$ & $0.188/0.312$ & $0.234/0.125$ & $1.000$ & $1.000/1.000$ & $1.000/1.000$ \\
+    \texttt{ad\_s9} & \texttt{eq} & \texttt{L13H7} & \texttt{none} & $0.219$ & $0.219/0.188$ & $0.266/0.250$ & $1.000$ & $1.000/1.000$ & $1.000/1.000$ \\
+    \texttt{ad\_s10} & \texttt{eq} & \texttt{L11H2,L15H3,L16H4} & \texttt{none} & $0.141$ & $0.250/0.188$ & $0.250/0.188$ & $1.000$ & $1.000/1.000$ & $1.000/1.000$ \\
+    \texttt{ad\_s11} & \texttt{eq} & \texttt{L15H6} & \texttt{none} & $0.156$ & $0.188/0.281$ & $0.156/0.156$ & $1.000$ & $1.000/1.000$ & $1.000/1.000$ \\
+    \texttt{ad\_s12} & \texttt{eq} & \texttt{L13H5,L14H0} & \texttt{none} & $0.203$ & $0.188/0.281$ & $0.203/0.219$ & $1.000$ & $1.000/1.000$ & $1.000/1.000$ \\
+    \midrule
+    Mean ($n=8$) &  &  &  & $0.156$ & $0.184/0.234$ & $0.262/0.182$ & $1.000$ & $0.938/1.000$ & $0.965/1.000$ \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}

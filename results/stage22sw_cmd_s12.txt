@@ -1,0 +1,26 @@
+heads from stage19dsw_thr0.25_eq_K1024_v2_criteria_s12.json: L12H1 + L17H6
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+2 heads
+L12H1: 1024 codewords, distortion / variance 0.240, purity by state 0.998
+L17H6: 1024 codewords, distortion / variance 0.247, purity by state 0.998
+largest agreements between two heads: 0.377
+group 0: L12H1+L17H6  agreement inside 0.377-0.377, with other heads at most nan; joint clustering: 1024 codewords, purity by state 0.998
+none    : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 0.582 final 0.109
+group 0 : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 0.964 final 0.906
+none    : transplant in range: follows P 1.000   (follows Q 0.203)
+group 0 : transplant in range: follows P 0.203   (follows Q 1.000)
+chosen by C (lowest follows P): group 0 = L12H1+L17H6
+chosen by B (highest mean on 512 commands): group 0 = L12H1+L17H6
+evaluation table, selected: L12H1+L17H6
+selected    64 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+selected    64 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+selected    64 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+selected   256 commands, spacing   1: mean 0.999  final 1.000  all correct 0.88
+selected   256 commands, spacing   8: mean 0.999  final 0.984  all correct 0.95
+selected   256 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+selected   512 commands, spacing   1: mean 1.000  final 1.000  all correct 0.83
+selected   512 commands, spacing   8: mean 0.962  final 0.906  all correct 0.14
+selected   512 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+selected  1024 commands, spacing   1: mean 1.000  final 1.000  all correct 0.89
+selected  1024 commands, spacing   8: mean 0.943  final 0.984  all correct 0.05
+selected  1024 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00

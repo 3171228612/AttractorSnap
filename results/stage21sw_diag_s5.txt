@@ -1,0 +1,32 @@
+heads from stage19dsw_thr0.25_eq_K1024_v2_criteria_s5.json: L12H4 + L16H6
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+2 heads
+L12H4: 1024 codewords, distortion / variance 0.559, purity by state 0.365
+L16H6: 1024 codewords, distortion / variance 0.197, purity by state 1.000
+largest agreements between two heads: 0.199
+group 0: L12H4+L16H6  agreement inside 0.199-0.199, with other heads at most nan; joint clustering: 1024 codewords, purity by state 0.978
+diagnostic: 1024 codewords used in the fit; fit memories whose codeword stands for their state 0.9783
+diag  1024 commands, spacing   1, snap: answers 1.000 (final 1.000); state right at 1.0000 of the snaps; traces whose state is ever wrong 0.000, after the first wrong snap wrong at None
+     wrong answers 0 of 65536: state right 0, state wrong and answer follows it 0, state wrong and answer differs 0; right answers with a wrong state 0; wrong answers that are digits None
+     state right by eighth of the trace: 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+     answers right by eighth:            1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+diag  1024 commands, spacing   1, none: answers 0.352 (final 0.234); state right at 0.1236 of the snaps; traces whose state is ever wrong 1.000, after the first wrong snap wrong at 0.952
+     wrong answers 42449 of 65536: state right 803, state wrong and answer follows it 8265, state wrong and answer differs 33381; right answers with a wrong state 15787; wrong answers that are digits 0.9983980776932319
+     state right by eighth of the trace: 0.848 0.076 0.013 0.012 0.010 0.009 0.009 0.011
+     answers right by eighth:            0.954 0.457 0.256 0.217 0.238 0.241 0.215 0.240
+diag   512 commands, spacing  64, snap: answers 1.000 (final 1.000); state right at 1.0000 of the snaps; traces whose state is ever wrong 0.000, after the first wrong snap wrong at None
+     wrong answers 0 of 512: state right 0, state wrong and answer follows it 0, state wrong and answer differs 0; right answers with a wrong state 0; wrong answers that are digits None
+     state right by eighth of the trace: 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+     answers right by eighth:            1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+diag   512 commands, spacing  64, none: answers 0.734 (final 0.312); state right at 0.5553 of the snaps; traces whose state is ever wrong 1.000, after the first wrong snap wrong at 0.726
+     wrong answers 136 of 512: state right 15, state wrong and answer follows it 27, state wrong and answer differs 94; right answers with a wrong state 119; wrong answers that are digits 1.0
+     state right by eighth of the trace: 1.000 1.000 0.981 0.781 0.409 0.167 0.073 0.031
+     answers right by eighth:            1.000 1.000 1.000 0.891 0.594 0.578 0.500 0.312
+diag  1024 commands, spacing   8, snap: answers 1.000 (final 1.000); state right at 1.0000 of the snaps; traces whose state is ever wrong 0.000, after the first wrong snap wrong at None
+     wrong answers 0 of 8192: state right 0, state wrong and answer follows it 0, state wrong and answer differs 0; right answers with a wrong state 0; wrong answers that are digits None
+     state right by eighth of the trace: 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+     answers right by eighth:            1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+diag  1024 commands, spacing   8, none: answers 0.481 (final 0.234); state right at 0.2338 of the snaps; traces whose state is ever wrong 1.000, after the first wrong snap wrong at 0.903
+     wrong answers 4249 of 8192: state right 107, state wrong and answer follows it 951, state wrong and answer differs 3191; right answers with a wrong state 2078; wrong answers that are digits 1.0
+     state right by eighth of the trace: 0.999 0.690 0.114 0.022 0.015 0.012 0.011 0.008
+     answers right by eighth:            1.000 0.938 0.597 0.352 0.244 0.258 0.249 0.214

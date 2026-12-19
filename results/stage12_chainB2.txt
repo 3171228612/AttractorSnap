@@ -1,0 +1,2 @@
+{"config": "a5_L512", "seed": 3, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 1472, "errors_per_seq": 4865.390625, "train_seconds": 252.6}
+{"config": "a5_L512", "seed": 4, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 1216, "errors_per_seq": 5788.78125, "train_seconds": 171.2}

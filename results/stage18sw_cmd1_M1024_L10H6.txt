@@ -1,0 +1,11 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+cmd1_M1024_10.6: 1 heads snapped: L10H6 7d 1024cw q0.267
+   L10H6: purity 0.995, 983 codewords used, 120 states seen
+cmd1_M1024_10.6    64 commands, spacing   8: mean 0.990  final 0.953  all correct 0.94
+cmd1_M1024_10.6    64 commands, spacing  16: mean 0.984  final 0.938  all correct 0.94
+cmd1_M1024_10.6   128 commands, spacing   8: mean 0.880  final 0.641  all correct 0.36
+cmd1_M1024_10.6   128 commands, spacing  16: mean 0.896  final 0.656  all correct 0.55
+cmd1_M1024_10.6   256 commands, spacing   8: mean 0.675  final 0.250  all correct 0.03
+cmd1_M1024_10.6   256 commands, spacing  16: mean 0.654  final 0.422  all correct 0.05
+cmd1_M1024_10.6   512 commands, spacing   8: mean 0.441  final 0.281  all correct 0.00
+cmd1_M1024_10.6   512 commands, spacing  16: mean 0.431  final 0.188  all correct 0.00

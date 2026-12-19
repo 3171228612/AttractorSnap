@@ -1,0 +1,10 @@
+heads from stage19dsw_thr0.25_eq_K1024_v2_criteria_s5.json: L12H4 + L16H6
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+2 heads
+L12H4: 1024 codewords, distortion / variance 0.559, purity by state 0.365
+L16H6: 1024 codewords, distortion / variance 0.197, purity by state 1.000
+largest agreements between two heads: 0.199
+group 0: L12H4+L16H6  agreement inside 0.199-0.199, with other heads at most nan; joint clustering: 1024 codewords, purity by state 0.978
+format check, 1024 commands, a print after every  1: a digit is printed at 1.0000 of the answers (last quarter 1.0000); right answers, printout only: 1.0000
+format check, 1024 commands, a print after every  8: a digit is printed at 1.0000 of the answers (last quarter 1.0000); right answers, printout only: 1.0000
+format check, 1024 commands, a print after every 64: a digit is printed at 1.0000 of the answers (last quarter 1.0000); right answers, printout only: 1.0000

@@ -1,0 +1,26 @@
+heads from stage19dad_thr0.25_eq_K1024_v2_criteria_s8.json: L7H0 + L11H4
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+2 heads
+L7H0: 1024 codewords, distortion / variance 0.291, purity by state 0.575
+L11H4: 1024 codewords, distortion / variance 0.370, purity by state 0.933
+largest agreements between two heads: 0.260
+group 0: L7H0+L11H4  agreement inside 0.260-0.260, with other heads at most nan; joint clustering: 1024 codewords, purity by state 0.812
+none    : snap in range (64 commands) mean 1.000 final 1.000   snap on 256 commands mean 0.821 final 0.312
+group 0 : snap in range (64 commands) mean 0.994 final 0.996   snap on 256 commands mean 0.979 final 0.906
+none    : transplant in range: follows P 1.000   (follows Q 0.266)
+group 0 : transplant in range: follows P 0.266   (follows Q 1.000)
+chosen by C (lowest follows P): group 0 = L7H0+L11H4
+chosen by B (highest mean on 256 commands): group 0 = L7H0+L11H4
+evaluation table, selected: L7H0+L11H4
+selected    64 commands, spacing   1: mean 0.998  final 1.000  all correct 0.98
+selected    64 commands, spacing   8: mean 0.992  final 0.969  all correct 0.95
+selected    64 commands, spacing  64: mean 0.969  final 0.969  all correct 0.97
+selected   256 commands, spacing   1: mean 0.989  final 1.000  all correct 0.91
+selected   256 commands, spacing   8: mean 0.956  final 0.891  all correct 0.84
+selected   256 commands, spacing  64: mean 0.973  final 0.969  all correct 0.92
+selected   512 commands, spacing   1: mean 0.919  final 0.891  all correct 0.67
+selected   512 commands, spacing   8: mean 0.938  final 0.859  all correct 0.70
+selected   512 commands, spacing  64: mean 0.943  final 0.953  all correct 0.81
+selected  1024 commands, spacing   1: mean 0.949  final 0.906  all correct 0.58
+selected  1024 commands, spacing   8: mean 0.919  final 0.859  all correct 0.59
+selected  1024 commands, spacing  64: mean 0.880  final 0.734  all correct 0.52

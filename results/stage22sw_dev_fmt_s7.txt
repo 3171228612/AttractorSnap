@@ -1,0 +1,14 @@
+heads from stage19dsw_thr0.25_eq_K1024_v2_criteria_s7.json: L15H6 + L17H1
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+2 heads
+L15H6: 1024 codewords, distortion / variance 0.302, purity by state 0.995
+L17H1: 1024 codewords, distortion / variance 0.299, purity by state 0.996
+largest agreements between two heads: 0.380
+group 0: L15H6+L17H1  agreement inside 0.380-0.380, with other heads at most nan; joint clustering: 1024 codewords, purity by state 0.997
+format check, 1024 commands, a print after every  1: a digit is printed at 0.7832 of the answers (last quarter 0.6238); right answers, printout only: 0.7832
+format check, 1024 commands, a print after every  8: a digit is printed at 1.0000 of the answers (last quarter 1.0000); right answers, printout only: 1.0000
+format check, 1024 commands, a print after every 64: a digit is printed at 1.0000 of the answers (last quarter 1.0000); right answers, printout only: 1.0000
+scan, a print after every 1: 1152 answers at the stops; a digit with nothing replaced 0.6927 (354 not a digit), with all 142 other heads replaced 1.0000
+  one head replaced, best: L14H0 1.0000  L16H2 1.0000  L17H7 0.9809  L13H7 0.9792  L16H6 0.7578  L13H1 0.7474  L17H6 0.7387  L15H3 0.7292   | median 0.6936, lowest L17H0 0.4731
+  heads that remove at least 0.5 of the non-digit answers: L13H7 L14H0 L16H2 L17H7
+second group: L13H7 + L14H0 + L16H2 + L17H7

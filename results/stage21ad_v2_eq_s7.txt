@@ -1,0 +1,27 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+greedy selection over 144 heads; answers equal to those after a transplant of all heads: without any transplant 0.266
+  round 1: 1 heads improve; best L13H7 1.000
+selected: L13H7; answers equal to a transplant of all heads 1.000
+1 heads
+L13H7: 1024 codewords, distortion / variance 0.233, purity by state 0.996
+largest agreements between two heads: 
+group 0: L13H7  agreement inside nan-nan, with other heads at most nan; joint clustering: 1024 codewords, purity by state 0.996
+none    : snap in range (64 commands) mean 1.000 final 1.000   snap on 256 commands mean 0.669 final 0.297
+group 0 : snap in range (64 commands) mean 1.000 final 1.000   snap on 256 commands mean 1.000 final 1.000
+none    : transplant in range: follows P 1.000   (follows Q 0.266)
+group 0 : transplant in range: follows P 0.266   (follows Q 1.000)
+chosen by C (lowest follows P): group 0 = L13H7
+chosen by B (highest mean on 256 commands): group 0 = L13H7
+evaluation table, selected: L13H7
+selected    64 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+selected    64 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+selected    64 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+selected   256 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+selected   256 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+selected   256 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+selected   512 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+selected   512 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+selected   512 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+selected  1024 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+selected  1024 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+selected  1024 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00

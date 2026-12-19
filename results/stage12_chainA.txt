@@ -1,0 +1,27 @@
+{"config": "s3_h6", "seed": 0, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 512, "errors_per_seq": 5906.484375, "train_seconds": 191.1}
+{"config": "s3_h6", "seed": 1, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 640, "errors_per_seq": 5948.0625, "train_seconds": 192.7}
+{"config": "s3_h6", "seed": 2, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 576, "errors_per_seq": 5976.890625, "train_seconds": 199.9}
+{"config": "s3_h6", "seed": 3, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 576, "errors_per_seq": 5791.0625, "train_seconds": 199.6}
+{"config": "s3_h6", "seed": 4, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 576, "errors_per_seq": 5938.0, "train_seconds": 159.4}
+{"config": "s3_L512", "seed": 0, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 2624, "errors_per_seq": 1807.328125, "train_seconds": 96.4}
+{"config": "s3_L512", "seed": 1, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 5504, "errors_per_seq": 306.765625, "train_seconds": 94.8}
+{"config": "s3_L512", "seed": 2, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 3520, "errors_per_seq": 759.765625, "train_seconds": 96.0}
+{"config": "s3_L512", "seed": 3, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 4416, "errors_per_seq": 650.125, "train_seconds": 94.8}
+{"config": "s3_L512", "seed": 4, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 5376, "errors_per_seq": 285.109375, "train_seconds": 95.9}
+{"config": "s3_L2048x4", "seed": 0, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.984375, "horizon": 8192, "errors_per_seq": 0.03125, "train_seconds": 262.9}
+{"config": "s3_L2048x4", "seed": 1, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 1.0, "horizon": 8192, "errors_per_seq": 0.0, "train_seconds": 300.7}
+{"config": "s3_L2048x4", "seed": 2, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 1.0, "horizon": 8192, "errors_per_seq": 0.0, "train_seconds": 286.3}
+{"config": "a5_h6", "seed": 0, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 256, "errors_per_seq": 7459.484375, "train_seconds": 265.5}
+{"config": "a5_h6", "seed": 1, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 192, "errors_per_seq": 7625.53125, "train_seconds": 268.0}
+Traceback (most recent call last):
+  File "D:\Pycharm Project\fastweight_control\stage12_baseline.py", line 162, in <module>
+    out.append(run(a.config, s, dev))
+  File "D:\Pycharm Project\fastweight_control\stage12_baseline.py", line 85, in run
+    (ls + lv).backward()
+  File "E:\miniconda\lib\site-packages\torch\_tensor.py", line 631, in backward
+    torch.autograd.backward(
+  File "E:\miniconda\lib\site-packages\torch\autograd\__init__.py", line 381, in backward
+    _engine_run_backward(
+  File "E:\miniconda\lib\site-packages\torch\autograd\graph.py", line 869, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+RuntimeError: CUDA error: CUBLAS_STATUS_EXECUTION_FAILED when calling `cublasSgemm( handle, opa, opb, m, n, k, &alpha, a, lda, b, ldb, &beta, c, ldc)`

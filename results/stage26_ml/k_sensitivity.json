@@ -1,0 +1,424 @@
+{
+  "k_sweep": {
+    "sw_s9": {
+      "128": {
+        "K": 128,
+        "fit_seqs": 512,
+        "fit_seconds": 46.32704469998134,
+        "used_codewords": 128,
+        "fit_purity": 0.90350341796875,
+        "1024_8_every8": {
+          "mean": 0.47998046875,
+          "final": 0.21875,
+          "all_correct": 0.0,
+          "seconds": 22.664326600002823,
+          "ms_per_trace": 354.1301031250441,
+          "tokens_per_sec": 30796.59115042549,
+          "cuts": 128
+        }
+      },
+      "256": {
+        "K": 256,
+        "fit_seqs": 512,
+        "fit_seconds": 21.19551039999351,
+        "used_codewords": 256,
+        "fit_purity": 0.998382568359375,
+        "1024_8_every8": {
+          "mean": 1.0,
+          "final": 1.0,
+          "all_correct": 1.0,
+          "seconds": 10.311849899968365,
+          "ms_per_trace": 161.1226546870057,
+          "tokens_per_sec": 67687.56399393879,
+          "cuts": 128
+        }
+      },
+      "512": {
+        "K": 512,
+        "fit_seqs": 512,
+        "fit_seconds": 20.286955099989427,
+        "used_codewords": 512,
+        "fit_purity": 0.9969482421875,
+        "1024_8_every8": {
+          "mean": 1.0,
+          "final": 1.0,
+          "all_correct": 1.0,
+          "seconds": 10.212470300029963,
+          "ms_per_trace": 159.56984843796818,
+          "tokens_per_sec": 68346.24527602809,
+          "cuts": 128
+        }
+      },
+      "1024": {
+        "K": 1024,
+        "fit_seqs": 512,
+        "fit_seconds": 22.52484070000355,
+        "used_codewords": 1024,
+        "fit_purity": 0.991912841796875,
+        "1024_8_every8": {
+          "mean": 1.0,
+          "final": 1.0,
+          "all_correct": 1.0,
+          "seconds": 10.211271799984388,
+          "ms_per_trace": 159.55112187475606,
+          "tokens_per_sec": 68354.26709541383,
+          "cuts": 128
+        }
+      },
+      "2048": {
+        "K": 2048,
+        "fit_seqs": 512,
+        "fit_seconds": 26.862978100019973,
+        "used_codewords": 2048,
+        "fit_purity": 0.975982666015625,
+        "1024_8_every8": {
+          "mean": 1.0,
+          "final": 1.0,
+          "all_correct": 1.0,
+          "seconds": 10.935584600025322,
+          "ms_per_trace": 170.86850937539566,
+          "tokens_per_sec": 63826.85750502847,
+          "cuts": 128
+        }
+      }
+    },
+    "sw_s10": {
+      "128": {
+        "K": 128,
+        "fit_seqs": 512,
+        "fit_seconds": 36.061389900016366,
+        "used_codewords": 128,
+        "fit_purity": 0.929595947265625,
+        "1024_8_every8": {
+          "mean": 0.58203125,
+          "final": 0.421875,
+          "all_correct": 0.0,
+          "seconds": 9.816118700022344,
+          "ms_per_trace": 153.37685468784912,
+          "tokens_per_sec": 71105.90461771935,
+          "cuts": 128
+        }
+      },
+      "256": {
+        "K": 256,
+        "fit_seqs": 512,
+        "fit_seconds": 18.293892799993046,
+        "used_codewords": 256,
+        "fit_purity": 0.99114990234375,
+        "1024_8_every8": {
+          "mean": 0.8636474609375,
+          "final": 0.84375,
+          "all_correct": 0.296875,
+          "seconds": 9.812708400015254,
+          "ms_per_trace": 153.32356875023834,
+          "tokens_per_sec": 71130.61670098288,
+          "cuts": 128
+        }
+      },
+      "512": {
+        "K": 512,
+        "fit_seqs": 512,
+        "fit_seconds": 18.758964600012405,
+        "used_codewords": 512,
+        "fit_purity": 0.998504638671875,
+        "1024_8_every8": {
+          "mean": 1.0,
+          "final": 1.0,
+          "all_correct": 1.0,
+          "seconds": 10.064323499973398,
+          "ms_per_trace": 157.25505468708434,
+          "tokens_per_sec": 69352.3017222017,
+          "cuts": 128
+        }
+      },
+      "1024": {
+        "K": 1024,
+        "fit_seqs": 512,
+        "fit_seconds": 20.298609999998007,
+        "used_codewords": 1024,
+        "fit_purity": 0.996612548828125,
+        "1024_8_every8": {
+          "mean": 1.0,
+          "final": 1.0,
+          "all_correct": 1.0,
+          "seconds": 10.039070099999662,
+          "ms_per_trace": 156.86047031249473,
+          "tokens_per_sec": 69526.75826021211,
+          "cuts": 128
+        }
+      },
+      "2048": {
+        "K": 2048,
+        "fit_seqs": 512,
+        "fit_seconds": 22.15221540001221,
+        "used_codewords": 2048,
+        "fit_purity": 0.987457275390625,
+        "1024_8_every8": {
+          "mean": 1.0,
+          "final": 1.0,
+          "all_correct": 1.0,
+          "seconds": 10.04549020002014,
+          "ms_per_trace": 156.9607843753147,
+          "tokens_per_sec": 69482.32352051875,
+          "cuts": 128
+        }
+      }
+    },
+    "ad_s9": {
+      "128": {
+        "K": 128,
+        "fit_seqs": 512,
+        "fit_seconds": 34.76812290001544,
+        "used_codewords": 128,
+        "fit_purity": 0.8961181640625,
+        "1024_8_every8": {
+          "mean": 0.5496826171875,
+          "final": 0.390625,
+          "all_correct": 0.0,
+          "seconds": 18.010609499993734,
+          "ms_per_trace": 281.4157734374021,
+          "tokens_per_sec": 82418.97643722255,
+          "cuts": 128
+        }
+      },
+      "256": {
+        "K": 256,
+        "fit_seqs": 512,
+        "fit_seconds": 18.222573000006378,
+        "used_codewords": 256,
+        "fit_purity": 0.999908447265625,
+        "1024_8_every8": {
+          "mean": 1.0,
+          "final": 1.0,
+          "all_correct": 1.0,
+          "seconds": 18.067503800004488,
+          "ms_per_trace": 282.3047468750701,
+          "tokens_per_sec": 82159.44030960332,
+          "cuts": 128
+        }
+      },
+      "512": {
+        "K": 512,
+        "fit_seqs": 512,
+        "fit_seconds": 18.1441221999994,
+        "used_codewords": 512,
+        "fit_purity": 0.99957275390625,
+        "1024_8_every8": {
+          "mean": 1.0,
+          "final": 1.0,
+          "all_correct": 1.0,
+          "seconds": 18.39945969998371,
+          "ms_per_trace": 287.49155781224545,
+          "tokens_per_sec": 80677.15162317046,
+          "cuts": 128
+        }
+      },
+      "1024": {
+        "K": 1024,
+        "fit_seqs": 512,
+        "fit_seconds": 18.547006199980387,
+        "used_codewords": 1024,
+        "fit_purity": 0.999359130859375,
+        "1024_8_every8": {
+          "mean": 1.0,
+          "final": 1.0,
+          "all_correct": 1.0,
+          "seconds": 18.361518800025806,
+          "ms_per_trace": 286.8987312504032,
+          "tokens_per_sec": 80843.85699062726,
+          "cuts": 128
+        }
+      },
+      "2048": {
+        "K": 2048,
+        "fit_seqs": 512,
+        "fit_seconds": 19.675768899993272,
+        "used_codewords": 2048,
+        "fit_purity": 0.99822998046875,
+        "1024_8_every8": {
+          "mean": 1.0,
+          "final": 1.0,
+          "all_correct": 1.0,
+          "seconds": 18.120641000015894,
+          "ms_per_trace": 283.13501562524834,
+          "tokens_per_sec": 81918.51491339065,
+          "cuts": 128
+        }
+      }
+    },
+    "ad_s10": {
+      "128": {
+        "K": 128,
+        "fit_seqs": 512,
+        "fit_seconds": 36.646479699993506,
+        "used_codewords": 128,
+        "fit_purity": 0.867706298828125,
+        "1024_8_every8": {
+          "mean": 0.476318359375,
+          "final": 0.421875,
+          "all_correct": 0.0,
+          "seconds": 17.81825859998935,
+          "ms_per_trace": 278.4102906248336,
+          "tokens_per_sec": 83308.70223204007,
+          "cuts": 128
+        }
+      },
+      "256": {
+        "K": 256,
+        "fit_seqs": 512,
+        "fit_seconds": 18.22230480000144,
+        "used_codewords": 256,
+        "fit_purity": 0.9945068359375,
+        "1024_8_every8": {
+          "mean": 0.9942626953125,
+          "final": 1.0,
+          "all_correct": 0.984375,
+          "seconds": 17.81245850000414,
+          "ms_per_trace": 278.3196640625647,
+          "tokens_per_sec": 83335.82924556175,
+          "cuts": 128
+        }
+      },
+      "512": {
+        "K": 512,
+        "fit_seqs": 512,
+        "fit_seconds": 18.910015100002056,
+        "used_codewords": 512,
+        "fit_purity": 0.992828369140625,
+        "1024_8_every8": {
+          "mean": 1.0,
+          "final": 1.0,
+          "all_correct": 1.0,
+          "seconds": 17.803464199998416,
+          "ms_per_trace": 278.17912812497525,
+          "tokens_per_sec": 83377.93045918176,
+          "cuts": 128
+        }
+      },
+      "1024": {
+        "K": 1024,
+        "fit_seqs": 512,
+        "fit_seconds": 23.71955949999392,
+        "used_codewords": 1024,
+        "fit_purity": 0.982940673828125,
+        "1024_8_every8": {
+          "mean": 1.0,
+          "final": 1.0,
+          "all_correct": 1.0,
+          "seconds": 17.81057069997769,
+          "ms_per_trace": 278.2901671871514,
+          "tokens_per_sec": 83344.66227979206,
+          "cuts": 128
+        }
+      },
+      "2048": {
+        "K": 2048,
+        "fit_seqs": 512,
+        "fit_seconds": 23.41009910000139,
+        "used_codewords": 2048,
+        "fit_purity": 0.9644775390625,
+        "1024_8_every8": {
+          "mean": 1.0,
+          "final": 1.0,
+          "all_correct": 1.0,
+          "seconds": 17.91448250002577,
+          "ms_per_trace": 279.91378906290265,
+          "tokens_per_sec": 82861.2269429421,
+          "cuts": 128
+        }
+      }
+    }
+  },
+  "sw_s9_mitigation": {
+    "K2048_fit512": {
+      "K": 2048,
+      "fit_seqs": 512,
+      "fit_seconds": 44.554371300007915,
+      "used_codewords": 2048,
+      "fit_purity": 0.975982666015625,
+      "cells": {
+        "2048_1_ev1": {
+          "mean": 0.8887481689453125,
+          "final": 0.1875,
+          "all_correct": 0.0,
+          "seconds": 155.77052699998603,
+          "ms_per_trace": 4867.8289687495635,
+          "tokens_per_sec": 9261.21280953315,
+          "cuts": 2048
+        },
+        "2048_1_ev8": {
+          "mean": 0.899810791015625,
+          "final": 0.375,
+          "all_correct": 0.0,
+          "seconds": 21.317296000022907,
+          "ms_per_trace": 666.1655000007158,
+          "tokens_per_sec": 67673.87383458248,
+          "cuts": 256
+        },
+        "4096_8_ev1": {
+          "mean": 0.9815673828125,
+          "final": 0.5625,
+          "all_correct": 0.4375,
+          "seconds": 277.0855380000139,
+          "ms_per_trace": 17317.84612500087,
+          "tokens_per_sec": 2514.5159326213734,
+          "cuts": 4096
+        },
+        "4096_8_ev8": {
+          "mean": 0.9739990234375,
+          "final": 0.71875,
+          "all_correct": 0.375,
+          "seconds": 77.64156689998345,
+          "ms_per_trace": 2426.2989656244827,
+          "tokens_per_sec": 17947.499717452214,
+          "cuts": 512
+        }
+      }
+    },
+    "K2048_fit1024": {
+      "K": 2048,
+      "fit_seqs": 1024,
+      "fit_seconds": 85.47254000001703,
+      "used_codewords": 2048,
+      "fit_purity": 0.9930419921875,
+      "cells": {
+        "2048_1_ev1": {
+          "mean": 0.88751220703125,
+          "final": 0.21875,
+          "all_correct": 0.0,
+          "seconds": 135.71868600000744,
+          "ms_per_trace": 4241.208937500232,
+          "tokens_per_sec": 10629.516410142085,
+          "cuts": 2048
+        },
+        "2048_1_ev8": {
+          "mean": 0.9014434814453125,
+          "final": 0.3125,
+          "all_correct": 0.0,
+          "seconds": 20.389384899986908,
+          "ms_per_trace": 637.1682781245909,
+          "tokens_per_sec": 70753.67928342587,
+          "cuts": 256
+        },
+        "4096_8_ev1": {
+          "mean": 0.976806640625,
+          "final": 0.6875,
+          "all_correct": 0.4375,
+          "seconds": 292.60670119998395,
+          "ms_per_trace": 18287.918824998997,
+          "tokens_per_sec": 2381.1348036209574,
+          "cuts": 4096
+        },
+        "4096_8_ev8": {
+          "mean": 0.975830078125,
+          "final": 0.625,
+          "all_correct": 0.34375,
+          "seconds": 80.89310710001155,
+          "ms_per_trace": 2527.909596875361,
+          "tokens_per_sec": 17226.090701117366,
+          "cuts": 512
+        }
+      }
+    }
+  }
+}

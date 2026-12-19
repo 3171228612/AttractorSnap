@@ -1,0 +1,78 @@
+== s3_none, seeds [0, 1, 2, 3, 4]; junk dims t0.5 [11, 11, 9, 10, 11], gap [12, 12, 3, 12, 12]
+   8192  base            seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 0.9899 0.8390 0.7817 0.9821 0.9432
+   8192  t0.5 every 32   seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 1.0000 1.0000 0.9999 1.0000 0.9974
+   8192  t0.5 every 128  seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 1.0000 1.0000 0.9999 1.0000 0.9981
+   8192  gap every 32    seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 1.0000 1.0000 0.7815 1.0000 0.9927
+   8192  oracle operand  seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 0.9899 0.8390 0.7817 0.9821 0.9432
+  65536  base            seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 0.8789 0.6436 0.5440 0.8700 0.6515
+  65536  t0.5 every 32   seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 1.0000 1.0000 1.0000 1.0000 0.9981
+  65536  t0.5 every 128  seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 1.0000 1.0000 0.9999 1.0000 0.9986
+  65536  gap every 32    seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 1.0000 1.0000 0.6686 1.0000 0.9933
+  65536  oracle operand  seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 0.8789 0.6436 0.5440 0.8700 0.6515
+  content |S|^2 at 32 / 512 / 4096, base: 528.6/1001.1/7729.9  434.5/1018.4/6824.9  904.6/1845.2/8435.0  629.3/1046.7/7659.6  704.4/1340.7/8857.0
+  content |S|^2 at 32 / 512 / 4096, cleanup: 528.6/506.7/496.6  434.5/434.6/427.6  904.6/914.4/953.2  629.3/591.2/614.4  704.4/772.9/781.8
+== s3_k32, seeds [0, 1, 2, 3, 4]; junk dims t0.5 [11, 11, 10, 10, 12], gap [12, 12, 12, 12, 12]
+   8192  base            seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 0.9579 0.8904 0.6621 0.9441 0.9868
+   8192  t0.5 every 32   seeds fully correct 2/5   per seed: 1.00 0.88 0.00 1.00 0.00   retrieval acc, last range: 1.0000 1.0000 0.9536 1.0000 0.9999
+   8192  t0.5 every 128  seeds fully correct 2/5   per seed: 1.00 0.98 0.00 1.00 0.00   retrieval acc, last range: 1.0000 1.0000 0.9516 1.0000 0.9998
+   8192  gap every 32    seeds fully correct 0/5   per seed: 0.08 0.94 0.00 0.92 0.00   retrieval acc, last range: 0.9998 1.0000 0.9199 1.0000 0.9999
+   8192  oracle operand  seeds fully correct 2/5   per seed: 1.00 1.00 0.00 0.59 0.00   retrieval acc, last range: 0.9579 0.8904 0.6621 0.9441 0.9868
+  65536  base            seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 0.8224 0.7106 0.3947 0.8224 0.7230
+  65536  t0.5 every 32   seeds fully correct 1/5   per seed: 0.94 0.06 0.00 1.00 0.00   retrieval acc, last range: 1.0000 1.0000 0.9521 1.0000 0.9989
+  65536  t0.5 every 128  seeds fully correct 2/5   per seed: 1.00 0.69 0.00 1.00 0.00   retrieval acc, last range: 1.0000 1.0000 0.9506 1.0000 0.9984
+  65536  gap every 32    seeds fully correct 0/5   per seed: 0.00 0.25 0.00 0.75 0.00   retrieval acc, last range: 0.9997 1.0000 0.9190 1.0000 0.9989
+  65536  oracle operand  seeds fully correct 0/5   per seed: 0.19 0.12 0.00 0.31 0.00   retrieval acc, last range: 0.8224 0.7106 0.3947 0.8224 0.7230
+  content |S|^2 at 32 / 512 / 4096, base: 565.6/1151.4/6576.7  481.6/994.5/6263.6  961.6/2113.8/10663.0  651.6/991.8/7428.8  597.1/902.8/5621.5
+  content |S|^2 at 32 / 512 / 4096, cleanup: 565.6/543.9/522.6  481.6/450.1/437.4  961.6/970.5/940.5  651.6/616.1/645.5  597.1/527.2/583.0
+== s3_k8, seeds [0, 1, 2, 3, 4]; junk dims t0.5 [11, 11, 10, 10, 8], gap [12, 12, 11, 12, 7]
+   8192  base            seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 0.9650 0.8128 0.8820 0.9714 0.2628
+   8192  t0.5 every 32   seeds fully correct 1/5   per seed: 0.98 1.00 0.00 0.97 0.00   retrieval acc, last range: 1.0000 1.0000 0.9999 1.0000 0.4436
+   8192  t0.5 every 128  seeds fully correct 3/5   per seed: 1.00 1.00 0.00 1.00 0.00   retrieval acc, last range: 1.0000 1.0000 1.0000 1.0000 0.4247
+   8192  gap every 32    seeds fully correct 1/5   per seed: 0.36 1.00 0.00 0.95 0.00   retrieval acc, last range: 0.9999 1.0000 0.9999 1.0000 0.4126
+   8192  oracle operand  seeds fully correct 2/5   per seed: 1.00 1.00 0.00 0.94 0.00   retrieval acc, last range: 0.9650 0.8128 0.8820 0.9714 0.2628
+  65536  base            seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 0.8970 0.5761 0.6270 0.9129 0.2239
+  65536  t0.5 every 32   seeds fully correct 0/5   per seed: 0.94 0.94 0.00 0.75 0.00   retrieval acc, last range: 1.0000 1.0000 0.9998 1.0000 0.4486
+  65536  t0.5 every 128  seeds fully correct 2/5   per seed: 1.00 1.00 0.00 0.94 0.00   retrieval acc, last range: 1.0000 1.0000 1.0000 1.0000 0.4296
+  65536  gap every 32    seeds fully correct 0/5   per seed: 0.00 0.94 0.00 0.38 0.00   retrieval acc, last range: 0.9999 1.0000 0.9999 1.0000 0.4181
+  65536  oracle operand  seeds fully correct 1/5   per seed: 1.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 0.8970 0.5761 0.6270 0.9129 0.2239
+  content |S|^2 at 32 / 512 / 4096, base: 557.1/1026.0/7675.2  456.4/1077.1/9525.3  855.5/1793.6/7323.4  574.2/1015.5/7009.8  1285.0/2681.9/13171.6
+  content |S|^2 at 32 / 512 / 4096, cleanup: 557.1/536.4/521.3  456.4/453.0/445.6  855.5/860.1/846.4  574.2/530.5/564.6  1285.0/1857.4/1982.6
+== s3h_none, seeds [0, 1, 2, 3, 4]; junk dims t0.5 [11, 11, 10, 11, 10], gap [12, 12, 10, 11, 12]
+   8192  base            seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 0.9544 0.9679 0.8649 0.8936 0.9983
+   8192  t0.5 every 32   seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 1.0000 1.0000 0.9983 1.0000 1.0000
+   8192  t0.5 every 128  seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 1.0000 1.0000 0.9977 1.0000 1.0000
+   8192  gap every 32    seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 1.0000 1.0000 0.9983 1.0000 0.9998
+   8192  oracle operand  seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 0.9544 0.9679 0.8649 0.8936 0.9983
+  65536  base            seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 0.7732 0.8344 0.6975 0.6056 0.9249
+  65536  t0.5 every 32   seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 1.0000 1.0000 0.9978 1.0000 1.0000
+  65536  t0.5 every 128  seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 1.0000 1.0000 0.9973 1.0000 1.0000
+  65536  gap every 32    seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 0.9999 1.0000 0.9978 1.0000 0.9997
+  65536  oracle operand  seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 0.7732 0.8344 0.6975 0.6056 0.9249
+  content |S|^2 at 32 / 512 / 4096, base: 512.6/1066.9/7297.8  669.8/1421.0/6715.3  934.2/1558.9/8240.3  628.7/1148.9/8487.1  534.9/933.1/5223.2
+  content |S|^2 at 32 / 512 / 4096, cleanup: 512.6/479.8/511.1  669.8/602.7/588.3  934.2/880.7/882.7  628.7/581.4/602.2  534.9/513.7/534.6
+== s3h_k32, seeds [0, 1, 2, 3, 4]; junk dims t0.5 [10, 12, 11, 11, 11], gap [12, 12, 11, 12, 12]
+   8192  base            seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.89   retrieval acc, last range: 0.9787 0.9606 0.9478 0.9310 0.9997
+   8192  t0.5 every 32   seeds fully correct 4/5   per seed: 1.00 0.78 1.00 1.00 1.00   retrieval acc, last range: 1.0000 1.0000 1.0000 1.0000 1.0000
+   8192  t0.5 every 128  seeds fully correct 4/5   per seed: 1.00 0.98 1.00 1.00 1.00   retrieval acc, last range: 1.0000 1.0000 1.0000 1.0000 1.0000
+   8192  gap every 32    seeds fully correct 1/5   per seed: 0.41 0.78 1.00 0.30 0.72   retrieval acc, last range: 0.9987 1.0000 1.0000 0.9993 0.9997
+   8192  oracle operand  seeds fully correct 3/5   per seed: 0.00 1.00 0.89 1.00 1.00   retrieval acc, last range: 0.9787 0.9606 0.9478 0.9310 0.9997
+  65536  base            seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 0.6525 0.8091 0.7727 0.6593 0.8878
+  65536  t0.5 every 32   seeds fully correct 3/5   per seed: 1.00 0.12 1.00 0.94 1.00   retrieval acc, last range: 1.0000 1.0000 1.0000 1.0000 1.0000
+  65536  t0.5 every 128  seeds fully correct 4/5   per seed: 1.00 0.69 1.00 1.00 1.00   retrieval acc, last range: 1.0000 1.0000 1.0000 1.0000 1.0000
+  65536  gap every 32    seeds fully correct 1/5   per seed: 0.00 0.12 1.00 0.00 0.12   retrieval acc, last range: 0.9985 1.0000 1.0000 0.9991 0.9997
+  65536  oracle operand  seeds fully correct 0/5   per seed: 0.00 0.00 0.06 0.50 0.81   retrieval acc, last range: 0.6525 0.8091 0.7727 0.6593 0.8878
+  content |S|^2 at 32 / 512 / 4096, base: 625.9/1083.8/8437.6  465.3/945.6/6416.8  581.0/1105.8/8038.5  575.5/1294.5/7797.6  545.7/830.0/4865.4
+  content |S|^2 at 32 / 512 / 4096, cleanup: 625.9/591.1/618.3  465.3/455.2/457.5  581.0/551.5/547.5  575.5/536.2/562.9  545.7/507.3/534.5
+== s3h_k8, seeds [0, 1, 2, 3, 4]; junk dims t0.5 [10, 10, 11, 11, 11], gap [10, 12, 12, 11, 11]
+   8192  base            seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.09   retrieval acc, last range: 0.7388 0.9307 0.9054 0.8788 0.9856
+   8192  t0.5 every 32   seeds fully correct 4/5   per seed: 0.97 1.00 1.00 1.00 1.00   retrieval acc, last range: 0.9999 1.0000 1.0000 1.0000 1.0000
+   8192  t0.5 every 128  seeds fully correct 5/5   per seed: 1.00 1.00 1.00 1.00 1.00   retrieval acc, last range: 1.0000 1.0000 1.0000 1.0000 1.0000
+   8192  gap every 32    seeds fully correct 3/5   per seed: 0.97 1.00 0.27 1.00 1.00   retrieval acc, last range: 0.9999 1.0000 0.9987 1.0000 1.0000
+   8192  oracle operand  seeds fully correct 4/5   per seed: 0.05 1.00 1.00 1.00 1.00   retrieval acc, last range: 0.7388 0.9307 0.9054 0.8788 0.9856
+  65536  base            seeds fully correct 0/5   per seed: 0.00 0.00 0.00 0.00 0.00   retrieval acc, last range: 0.3750 0.6950 0.7035 0.5589 0.8410
+  65536  t0.5 every 32   seeds fully correct 3/5   per seed: 0.81 1.00 1.00 0.69 1.00   retrieval acc, last range: 0.9999 1.0000 1.0000 1.0000 1.0000
+  65536  t0.5 every 128  seeds fully correct 3/5   per seed: 0.94 1.00 1.00 0.94 1.00   retrieval acc, last range: 1.0000 1.0000 1.0000 1.0000 1.0000
+  65536  gap every 32    seeds fully correct 2/5   per seed: 0.81 1.00 0.00 0.69 1.00   retrieval acc, last range: 0.9999 1.0000 0.9987 1.0000 1.0000
+  65536  oracle operand  seeds fully correct 1/5   per seed: 0.00 1.00 0.00 0.00 0.00   retrieval acc, last range: 0.3750 0.6950 0.7035 0.5589 0.8410
+  content |S|^2 at 32 / 512 / 4096, base: 694.7/1503.0/10088.0  506.1/1121.3/7446.4  620.8/1119.6/7951.0  587.7/1322.4/9746.3  539.0/996.9/5296.9
+  content |S|^2 at 32 / 512 / 4096, cleanup: 694.7/696.0/726.6  506.1/493.5/483.2  620.8/574.1/581.6  587.7/544.4/555.9  539.0/525.4/546.6

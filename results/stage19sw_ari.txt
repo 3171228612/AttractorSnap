@@ -1,0 +1,71 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+34 heads: L0H0 L0H1 L0H2 L0H3 L0H4 L8H2 L10H6 L10H7 L11H5 L12H1 L12H6 L12H7 L13H2 L13H3 L13H6 L14H4 L14H5 L14H6 L15H0 L15H3 L15H6 L15H7 L16H1 L16H2 L16H3 L16H5 L16H6 L16H7 L17H2 L17H3 L17H4 L17H5 L17H6 L17H7
+L0H0: 256 codewords, distortion / variance 0.309, purity by state 0.059
+L0H1: 256 codewords, distortion / variance 0.356, purity by state 0.062
+L0H2: 256 codewords, distortion / variance 0.416, purity by state 0.063
+L0H3: 256 codewords, distortion / variance 0.337, purity by state 0.062
+L0H4: 256 codewords, distortion / variance 0.326, purity by state 0.064
+L8H2: 256 codewords, distortion / variance 0.370, purity by state 0.062
+L10H6: 256 codewords, distortion / variance 0.518, purity by state 0.816
+L10H7: 256 codewords, distortion / variance 0.427, purity by state 0.064
+L11H5: 256 codewords, distortion / variance 0.411, purity by state 0.061
+L12H1: 256 codewords, distortion / variance 0.403, purity by state 0.059
+L12H6: 256 codewords, distortion / variance 0.545, purity by state 0.884
+L12H7: 256 codewords, distortion / variance 0.333, purity by state 1.000
+L13H2: 256 codewords, distortion / variance 0.407, purity by state 0.061
+L13H3: 256 codewords, distortion / variance 0.375, purity by state 0.058
+L13H6: 256 codewords, distortion / variance 0.183, purity by state 0.070
+L14H4: 256 codewords, distortion / variance 0.541, purity by state 0.058
+L14H5: 256 codewords, distortion / variance 0.487, purity by state 0.063
+L14H6: 256 codewords, distortion / variance 0.347, purity by state 0.914
+L15H0: 256 codewords, distortion / variance 0.455, purity by state 0.059
+L15H3: 256 codewords, distortion / variance 0.550, purity by state 0.061
+L15H6: 256 codewords, distortion / variance 0.153, purity by state 0.060
+L15H7: 256 codewords, distortion / variance 0.221, purity by state 0.064
+L16H1: 256 codewords, distortion / variance 0.297, purity by state 0.059
+L16H2: 256 codewords, distortion / variance 0.485, purity by state 0.063
+L16H3: 256 codewords, distortion / variance 0.385, purity by state 0.060
+L16H5: 256 codewords, distortion / variance 0.414, purity by state 0.060
+L16H6: 256 codewords, distortion / variance 0.518, purity by state 0.057
+L16H7: 256 codewords, distortion / variance 0.556, purity by state 0.065
+L17H2: 256 codewords, distortion / variance 0.441, purity by state 0.061
+L17H3: 256 codewords, distortion / variance 0.222, purity by state 0.066
+L17H4: 256 codewords, distortion / variance 0.494, purity by state 0.058
+L17H5: 256 codewords, distortion / variance 0.434, purity by state 0.058
+L17H6: 256 codewords, distortion / variance 0.428, purity by state 0.057
+L17H7: 256 codewords, distortion / variance 0.464, purity by state 0.058
+agreement of the clusterings (adjusted Rand index); for every head its three closest partners:
+L0H0: L0H4 0.206  L0H3 0.191  L0H2 0.189
+L0H1: L0H4 0.192  L0H3 0.187  L0H0 0.179
+L0H2: L0H3 0.199  L0H0 0.189  L0H4 0.188
+L0H3: L0H4 0.203  L0H2 0.199  L0H0 0.191
+L0H4: L0H0 0.206  L0H3 0.203  L0H1 0.192
+L8H2: L11H5 0.132  L17H2 0.132  L16H3 0.126
+L10H6: L12H7 0.484  L12H6 0.469  L14H6 0.465
+L10H7: L11H5 0.144  L17H2 0.128  L8H2 0.125
+L11H5: L10H7 0.144  L17H2 0.139  L8H2 0.132
+L12H1: L16H3 0.131  L17H7 0.122  L15H0 0.122
+L12H6: L14H6 0.592  L12H7 0.579  L10H6 0.469
+L12H7: L14H6 0.597  L12H6 0.579  L10H6 0.484
+L13H2: L16H3 0.123  L11H5 0.120  L13H3 0.117
+L13H3: L16H3 0.139  L14H4 0.134  L17H6 0.131
+L13H6: L17H3 0.183  L15H7 0.148  L15H6 0.140
+L14H4: L15H0 0.157  L15H3 0.155  L17H7 0.142
+L14H5: L16H7 0.110  L11H5 0.108  L8H2 0.106
+L14H6: L12H7 0.597  L12H6 0.592  L10H6 0.465
+L15H0: L15H3 0.174  L14H4 0.157  L17H7 0.148
+L15H3: L15H0 0.174  L14H4 0.155  L17H7 0.154
+L15H6: L15H7 0.398  L17H3 0.378  L17H4 0.167
+L15H7: L15H6 0.398  L17H3 0.344  L17H4 0.169
+L16H1: L11H5 0.129  L16H3 0.120  L0H0 0.115
+L16H2: L14H4 0.131  L15H0 0.126  L15H3 0.117
+L16H3: L13H3 0.139  L17H7 0.138  L15H0 0.137
+L16H5: L14H4 0.139  L15H0 0.128  L17H7 0.121
+L16H6: L15H7 0.165  L15H6 0.155  L17H3 0.150
+L16H7: L0H0 0.129  L15H0 0.125  L0H4 0.122
+L17H2: L11H5 0.139  L8H2 0.132  L10H7 0.128
+L17H3: L15H6 0.378  L15H7 0.344  L13H6 0.183
+L17H4: L15H7 0.169  L17H3 0.169  L15H6 0.167
+L17H5: L14H4 0.138  L17H6 0.130  L15H3 0.128
+L17H6: L14H4 0.134  L13H3 0.131  L17H5 0.130
+L17H7: L15H3 0.154  L15H0 0.148  L14H4 0.142

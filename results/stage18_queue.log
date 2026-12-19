@@ -1,0 +1,420 @@
+12-13 05:51 start: stage18_debug.txt stage18_debug.py
+12-13 05:52 finished: stage18_debug.txt stage18_debug.py
+12-13 05:57 start: stage18_train_s0.txt stage18_official.py --train 0
+12-13 06:36 finished: stage18_train_s0.txt stage18_official.py --train 0
+12-13 06:43 start: stage18ad_train_s0.txt stage18_official.py --train 0 --name ad --max-mult 8
+12-13 07:31 finished: stage18ad_train_s0.txt stage18_official.py --train 0 --name ad --max-mult 8
+12-13 08:09 start: stage18sw_train_s0.txt stage18_official.py --train 0 --name sw --task swap --max-mult 8 --mem 0.3
+12-13 09:06 finished: stage18sw_train_s0.txt stage18_official.py --train 0 --name sw --task swap --max-mult 8 --mem 0.3
+12-13 20:53 start: stage18sw_train_s1.txt stage18_official.py --train 1 --name sw --task swap --max-mult 8 --mem 0.3
+12-13 20:53 start: stage18ad_train_s1.txt stage18_official.py --train 1 --name ad --max-mult 8 --mem 0.3
+12-13 21:38 finished: stage18sw_train_s1.txt stage18_official.py --train 1 --name sw --task swap --max-mult 8 --mem 0.3
+12-13 21:39 start: stage19sw_groups_s1.txt stage19d_groups.py 1 --name sw --task swap --grid selected
+12-13 21:51 finished: stage18ad_train_s1.txt stage18_official.py --train 1 --name ad --max-mult 8 --mem 0.3
+12-13 21:52 start: stage19ad_groups_eq_s1.txt stage19d_groups.py 1 --name ad --task perm --at eq --long 256 --lengths 64 128 256 512 1024 --grid selected
+12-13 22:18 start: stage19sw_groups_s1.txt stage19d_groups.py 1 --name sw --task swap --grid selected
+12-13 22:19 start: stage19ad_groups_eq_s1.txt stage19d_groups.py 1 --name ad --task perm --at eq --long 256 --lengths 64 128 256 512 1024 --grid selected
+12-13 22:35 finished: stage19ad_groups_eq_s1.txt stage19d_groups.py 1 --name ad --task perm --at eq --long 256 --lengths 64 128 256 512 1024 --grid selected
+12-13 22:36 start: stage18ad_train_s2.txt stage18_official.py --train 2 --name ad --max-mult 8 --mem 0.3
+12-13 22:37 finished: stage19sw_groups_s1.txt stage19d_groups.py 1 --name sw --task swap --grid selected
+12-13 22:38 start: stage18sw_train_s2.txt stage18_official.py --train 2 --name sw --task swap --max-mult 8 --mem 0.3
+12-13 23:25 finished: stage18sw_train_s2.txt stage18_official.py --train 2 --name sw --task swap --max-mult 8 --mem 0.3
+12-13 23:26 start: stage19sw_groups_s2.txt stage19d_groups.py 2 --name sw --task swap --grid selected
+12-13 23:30 finished: stage18ad_train_s2.txt stage18_official.py --train 2 --name ad --max-mult 8 --mem 0.3
+12-13 23:31 start: stage19ad_groups_eq_s2.txt stage19d_groups.py 2 --name ad --task perm --at eq --long 256 --lengths 64 128 256 512 1024 --grid selected
+12-13 23:45 finished: stage19sw_groups_s2.txt stage19d_groups.py 2 --name sw --task swap --grid selected
+12-13 23:46 start: stage18sw_train_s3.txt stage18_official.py --train 3 --name sw --task swap --max-mult 8 --mem 0.3
+12-13 23:50 finished: stage19ad_groups_eq_s2.txt stage19d_groups.py 2 --name ad --task perm --at eq --long 256 --lengths 64 128 256 512 1024 --grid selected
+12-13 23:51 start: stage18ad_train_s3.txt stage18_official.py --train 3 --name ad --max-mult 8 --mem 0.3
+12-14 00:35 finished: stage18sw_train_s3.txt stage18_official.py --train 3 --name sw --task swap --max-mult 8 --mem 0.3
+12-14 00:35 start: stage19sw_groups_s3.txt stage19d_groups.py 3 --name sw --task swap --grid selected
+12-14 00:45 finished: stage18ad_train_s3.txt stage18_official.py --train 3 --name ad --max-mult 8 --mem 0.3
+12-14 00:46 start: stage19ad_groups_eq_s3.txt stage19d_groups.py 3 --name ad --task perm --at eq --long 256 --lengths 64 128 256 512 1024 --grid selected
+12-14 00:54 finished: stage19sw_groups_s3.txt stage19d_groups.py 3 --name sw --task swap --grid selected
+12-14 00:55 start: stage18sw_train_s4.txt stage18_official.py --train 4 --name sw --task swap --max-mult 8 --mem 0.3
+12-14 01:03 finished: stage19ad_groups_eq_s3.txt stage19d_groups.py 3 --name ad --task perm --at eq --long 256 --lengths 64 128 256 512 1024 --grid selected
+12-14 01:04 start: stage18ad_train_s4.txt stage18_official.py --train 4 --name ad --max-mult 8 --mem 0.3
+12-14 01:41 finished: stage18sw_train_s4.txt stage18_official.py --train 4 --name sw --task swap --max-mult 8 --mem 0.3
+12-14 01:42 start: stage19sw_groups_s4.txt stage19d_groups.py 4 --name sw --task swap --grid selected
+12-14 01:56 finished: stage18ad_train_s4.txt stage18_official.py --train 4 --name ad --max-mult 8 --mem 0.3
+12-14 01:57 start: stage19ad_groups_eq_s4.txt stage19d_groups.py 4 --name ad --task perm --at eq --long 256 --lengths 64 128 256 512 1024 --grid selected
+12-14 02:01 finished: stage19sw_groups_s4.txt stage19d_groups.py 4 --name sw --task swap --grid selected
+12-14 02:15 finished: stage19ad_groups_eq_s4.txt stage19d_groups.py 4 --name ad --task perm --at eq --long 256 --lengths 64 128 256 512 1024 --grid selected
+12-14 02:21 start: stage20sw_oracle_s1.txt stage19d_groups.py 1 --name sw --task swap --heads L15H0 L17H7 --scan --grid selected --out-tag _oracle
+12-14 02:22 start: stage20ad_oracle_s1.txt stage19d_groups.py 1 --name ad --task perm --at eq --long 256 --lengths 64 128 256 512 1024 --heads L16H3 --scan --grid selected --out-tag _oracle
+12-14 02:37 finished: stage20sw_oracle_s1.txt stage19d_groups.py 1 --name sw --task swap --heads L15H0 L17H7 --scan --grid selected --out-tag _oracle
+12-14 02:38 finished: stage20ad_oracle_s1.txt stage19d_groups.py 1 --name ad --task perm --at eq --long 256 --lengths 64 128 256 512 1024 --heads L16H3 --scan --grid selected --out-tag _oracle
+12-14 02:38 start: stage20sw_oracle_s4.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --scan --grid selected --out-tag _oracle
+12-14 02:39 start: stage20ad_oracle_s2.txt stage19d_groups.py 2 --name ad --task perm --at eq --long 256 --lengths 64 128 256 512 1024 --heads L12H1 --scan --grid selected --out-tag _oracle
+12-14 02:54 finished: stage20sw_oracle_s4.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --scan --grid selected --out-tag _oracle
+12-14 02:55 finished: stage20ad_oracle_s2.txt stage19d_groups.py 2 --name ad --task perm --at eq --long 256 --lengths 64 128 256 512 1024 --heads L12H1 --scan --grid selected --out-tag _oracle
+12-14 02:55 start: stage20sw_scan_s0.txt stage19d_groups.py 0 --name sw --task swap --scan --out-tag _scan
+12-14 02:56 start: stage20ad_oracle_s3.txt stage19d_groups.py 3 --name ad --task perm --at eq --long 256 --lengths 64 128 256 512 1024 --heads L16H1 --scan --grid selected --out-tag _oracle
+12-14 03:03 finished: stage20sw_scan_s0.txt stage19d_groups.py 0 --name sw --task swap --scan --out-tag _scan
+12-14 03:03 start: stage20sw_scan_s2.txt stage19d_groups.py 2 --name sw --task swap --scan --out-tag _scan
+12-14 03:11 finished: stage20sw_scan_s2.txt stage19d_groups.py 2 --name sw --task swap --scan --out-tag _scan
+12-14 03:11 start: stage20sw_scan_s3.txt stage19d_groups.py 3 --name sw --task swap --scan --out-tag _scan
+12-14 03:12 finished: stage20ad_oracle_s3.txt stage19d_groups.py 3 --name ad --task perm --at eq --long 256 --lengths 64 128 256 512 1024 --heads L16H1 --scan --grid selected --out-tag _oracle
+12-14 03:13 start: stage20ad_scan_s0.txt stage19d_groups.py 0 --name ad --task perm --at eq --long 256 --lengths 64 128 256 512 1024 --scan --out-tag _scan
+12-14 03:19 finished: stage20sw_scan_s3.txt stage19d_groups.py 3 --name sw --task swap --scan --out-tag _scan
+12-14 03:20 finished: stage20ad_scan_s0.txt stage19d_groups.py 0 --name ad --task perm --at eq --long 256 --lengths 64 128 256 512 1024 --scan --out-tag _scan
+12-14 03:20 start: stage20ad_scan_s4.txt stage19d_groups.py 4 --name ad --task perm --at eq --long 256 --lengths 64 128 256 512 1024 --scan --out-tag _scan
+12-14 03:26 finished: stage20ad_scan_s4.txt stage19d_groups.py 4 --name ad --task perm --at eq --long 256 --lengths 64 128 256 512 1024 --scan --out-tag _scan
+12-14 03:30 start: stage18sw_train_s5.txt stage18_official.py --train 5 --name sw --task swap --max-mult 8 --mem 0.3
+12-14 03:31 start: stage18ad_train_s5.txt stage18_official.py --train 5 --name ad --max-mult 8 --mem 0.3
+12-14 03:53 start: stage20sw_pos_s4_k9.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --out-tag _pos --offset 9
+12-14 03:57 finished: stage20sw_pos_s4_k9.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --out-tag _pos --offset 9
+12-14 03:58 start: stage20sw_pos_s4_k5.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --out-tag _pos --offset 5
+12-14 04:02 finished: stage20sw_pos_s4_k5.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --out-tag _pos --offset 5
+12-14 04:03 start: stage20sw_pos_s4_k1.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --out-tag _pos --offset 1
+12-14 04:08 finished: stage20sw_pos_s4_k1.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --out-tag _pos --offset 1
+12-14 04:08 start: stage20sw_pos_s4_k2.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --out-tag _pos --offset 2
+12-14 04:13 finished: stage20sw_pos_s4_k2.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --out-tag _pos --offset 2
+12-14 04:14 start: stage20sw_pos_s4_k3.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --out-tag _pos --offset 3
+12-14 04:18 finished: stage18sw_train_s5.txt stage18_official.py --train 5 --name sw --task swap --max-mult 8 --mem 0.3
+12-14 04:19 finished: stage20sw_pos_s4_k3.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --out-tag _pos --offset 3
+12-14 04:19 start: stage18sw_train_s6.txt stage18_official.py --train 6 --name sw --task swap --max-mult 8 --mem 0.3
+12-14 04:19 start: stage20sw_pos_s4_k4.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --out-tag _pos --offset 4
+12-14 04:23 finished: stage20sw_pos_s4_k4.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --out-tag _pos --offset 4
+12-14 04:24 start: stage20sw_pos_s4_k6.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --out-tag _pos --offset 6
+12-14 04:28 finished: stage18ad_train_s5.txt stage18_official.py --train 5 --name ad --max-mult 8 --mem 0.3
+12-14 04:28 finished: stage20sw_pos_s4_k6.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --out-tag _pos --offset 6
+12-14 04:29 start: stage18ad_train_s6.txt stage18_official.py --train 6 --name ad --max-mult 8 --mem 0.3
+12-14 04:29 start: stage20sw_pos_s4_k7.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --out-tag _pos --offset 7
+12-14 04:33 finished: stage20sw_pos_s4_k7.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --out-tag _pos --offset 7
+12-14 04:34 start: stage20sw_pos_s4_k8.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --out-tag _pos --offset 8
+12-14 04:38 finished: stage20sw_pos_s4_k8.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --out-tag _pos --offset 8
+12-14 04:39 start: stage20sw_pos_s4_K1024.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --out-tag _pos --offset 9 --K 1024 --fit-seqs 512
+12-14 04:45 finished: stage20sw_pos_s4_K1024.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --out-tag _pos --offset 9 --K 1024 --fit-seqs 512
+12-14 04:47 start: stage20sw_greedy_s4.txt stage19d_groups.py 4 --name sw --task swap --select greedy --at eq
+12-14 04:54 finished: stage20sw_greedy_s4.txt stage19d_groups.py 4 --name sw --task swap --select greedy --at eq
+12-14 04:54 start: stage20ad_greedy_s4.txt stage19d_groups.py 4 --name ad --task perm --select greedy --at eq --long 256
+12-14 05:00 finished: stage20ad_greedy_s4.txt stage19d_groups.py 4 --name ad --task perm --select greedy --at eq --long 256
+12-14 05:01 start: stage20sw_greedy_s1.txt stage19d_groups.py 1 --name sw --task swap --select greedy --at eq
+12-14 05:07 finished: stage20sw_greedy_s1.txt stage19d_groups.py 1 --name sw --task swap --select greedy --at eq
+12-14 05:08 finished: stage18sw_train_s6.txt stage18_official.py --train 6 --name sw --task swap --max-mult 8 --mem 0.3
+12-14 05:08 start: stage20ad_greedy_s1.txt stage19d_groups.py 1 --name ad --task perm --select greedy --at eq --long 256
+12-14 05:08 start: stage18sw_train_s7.txt stage18_official.py --train 7 --name sw --task swap --max-mult 8 --mem 0.3
+12-14 05:12 finished: stage20ad_greedy_s1.txt stage19d_groups.py 1 --name ad --task perm --select greedy --at eq --long 256
+12-14 05:13 start: stage20sw_greedy_s0.txt stage19d_groups.py 0 --name sw --task swap --select greedy --at eq
+12-14 05:20 finished: stage20sw_greedy_s0.txt stage19d_groups.py 0 --name sw --task swap --select greedy --at eq
+12-14 05:20 start: stage20ad_greedy_s0.txt stage19d_groups.py 0 --name ad --task perm --select greedy --at eq --long 256
+12-14 05:25 finished: stage20ad_greedy_s0.txt stage19d_groups.py 0 --name ad --task perm --select greedy --at eq --long 256
+12-14 05:25 start: stage20sw_greedy_s2.txt stage19d_groups.py 2 --name sw --task swap --select greedy --at eq
+12-14 05:30 finished: stage18ad_train_s6.txt stage18_official.py --train 6 --name ad --max-mult 8 --mem 0.3
+12-14 05:31 start: stage18ad_train_s7.txt stage18_official.py --train 7 --name ad --max-mult 8 --mem 0.3
+12-14 05:31 finished: stage20sw_greedy_s2.txt stage19d_groups.py 2 --name sw --task swap --select greedy --at eq
+12-14 05:32 start: stage20ad_greedy_s2.txt stage19d_groups.py 2 --name ad --task perm --select greedy --at eq --long 256
+12-14 05:36 finished: stage20ad_greedy_s2.txt stage19d_groups.py 2 --name ad --task perm --select greedy --at eq --long 256
+12-14 05:37 start: stage20sw_greedy_s3.txt stage19d_groups.py 3 --name sw --task swap --select greedy --at eq
+12-14 05:44 finished: stage20sw_greedy_s3.txt stage19d_groups.py 3 --name sw --task swap --select greedy --at eq
+12-14 05:44 start: stage20ad_greedy_s3.txt stage19d_groups.py 3 --name ad --task perm --select greedy --at eq --long 256
+12-14 05:49 finished: stage20ad_greedy_s3.txt stage19d_groups.py 3 --name ad --task perm --select greedy --at eq --long 256
+12-14 05:51 start: stage20dev_sw1_eq_K1024.txt stage19d_groups.py 1 --name sw --task swap --heads L15H0 L16H1 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw1_eq_K1024
+12-14 05:56 finished: stage18sw_train_s7.txt stage18_official.py --train 7 --name sw --task swap --max-mult 8 --mem 0.3
+12-14 05:57 finished: stage20dev_sw1_eq_K1024.txt stage19d_groups.py 1 --name sw --task swap --heads L15H0 L16H1 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw1_eq_K1024
+12-14 05:57 start: stage20dev_sw3_eq_K1024.txt stage19d_groups.py 3 --name sw --task swap --heads L13H7 L16H4 L17H0 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw3_eq_K1024
+12-14 05:57 start: stage18sw_train_s8.txt stage18_official.py --train 8 --name sw --task swap --max-mult 8 --mem 0.3
+12-14 06:03 finished: stage20dev_sw3_eq_K1024.txt stage19d_groups.py 3 --name sw --task swap --heads L13H7 L16H4 L17H0 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw3_eq_K1024
+12-14 06:03 start: stage20dev_ad0_eq_K1024.txt stage19d_groups.py 0 --name ad --task perm --long 256 --heads L13H4 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_ad0_eq_K1024
+12-14 06:08 finished: stage20dev_ad0_eq_K1024.txt stage19d_groups.py 0 --name ad --task perm --long 256 --heads L13H4 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_ad0_eq_K1024
+12-14 06:08 start: stage20dev_sw3_cmd_K256.txt stage19d_groups.py 3 --name sw --task swap --heads L13H7 L16H4 L17H0 --only-heads --at cmd --out-tag _dev_sw3_cmd_K256
+12-14 06:13 finished: stage20dev_sw3_cmd_K256.txt stage19d_groups.py 3 --name sw --task swap --heads L13H7 L16H4 L17H0 --only-heads --at cmd --out-tag _dev_sw3_cmd_K256
+12-14 06:13 start: stage20dev_sw1_cmd_K256.txt stage19d_groups.py 1 --name sw --task swap --heads L15H0 L16H1 --only-heads --at cmd --out-tag _dev_sw1_cmd_K256
+12-14 06:18 finished: stage20dev_sw1_cmd_K256.txt stage19d_groups.py 1 --name sw --task swap --heads L15H0 L16H1 --only-heads --at cmd --out-tag _dev_sw1_cmd_K256
+12-14 06:18 start: stage20dev_sw1t_eq_K256.txt stage19d_groups.py 1 --name sw --task swap --heads L15H0 L16H1 L17H7 --only-heads --at eq --out-tag _dev_sw1t_eq_K256
+12-14 06:23 finished: stage20dev_sw1t_eq_K256.txt stage19d_groups.py 1 --name sw --task swap --heads L15H0 L16H1 L17H7 --only-heads --at eq --out-tag _dev_sw1t_eq_K256
+12-14 06:23 start: stage20dev_sw1b_eq_K256.txt stage19d_groups.py 1 --name sw --task swap --heads L15H0 L17H7 --only-heads --at eq --out-tag _dev_sw1b_eq_K256
+12-14 06:28 finished: stage20dev_sw1b_eq_K256.txt stage19d_groups.py 1 --name sw --task swap --heads L15H0 L17H7 --only-heads --at eq --out-tag _dev_sw1b_eq_K256
+12-14 06:28 start: stage20dev_sw0t_eq_K256.txt stage19d_groups.py 0 --name sw --task swap --heads L10H6 L12H6 L12H7 L14H6 --only-heads --at eq --out-tag _dev_sw0t_eq_K256
+12-14 06:33 finished: stage20dev_sw0t_eq_K256.txt stage19d_groups.py 0 --name sw --task swap --heads L10H6 L12H6 L12H7 L14H6 --only-heads --at eq --out-tag _dev_sw0t_eq_K256
+12-14 06:33 start: stage20dev_ad4t_eq_K256.txt stage19d_groups.py 4 --name ad --task perm --long 256 --heads L13H5 L14H5 L17H2 --only-heads --at eq --out-tag _dev_ad4t_eq_K256
+12-14 06:33 finished: stage18ad_train_s7.txt stage18_official.py --train 7 --name ad --max-mult 8 --mem 0.3
+12-14 06:34 start: stage18ad_train_s8.txt stage18_official.py --train 8 --name ad --max-mult 8 --mem 0.3
+12-14 06:36 finished: stage20dev_ad4t_eq_K256.txt stage19d_groups.py 4 --name ad --task perm --long 256 --heads L13H5 L14H5 L17H2 --only-heads --at eq --out-tag _dev_ad4t_eq_K256
+12-14 06:37 start: stage20dev_sw0_eq_K1024.txt stage19d_groups.py 0 --name sw --task swap --heads L10H6 L12H7 L14H6 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw0_eq_K1024
+12-14 06:43 finished: stage20dev_sw0_eq_K1024.txt stage19d_groups.py 0 --name sw --task swap --heads L10H6 L12H7 L14H6 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw0_eq_K1024
+12-14 06:43 start: stage20dev_sw2_eq_K1024.txt stage19d_groups.py 2 --name sw --task swap --heads L13H7 L17H1 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw2_eq_K1024
+12-14 06:45 finished: stage18sw_train_s8.txt stage18_official.py --train 8 --name sw --task swap --max-mult 8 --mem 0.3
+12-14 06:49 finished: stage20dev_sw2_eq_K1024.txt stage19d_groups.py 2 --name sw --task swap --heads L13H7 L17H1 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw2_eq_K1024
+12-14 06:49 start: stage20dev_sw4_eq_K1024.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw4_eq_K1024
+12-14 06:55 finished: stage20dev_sw4_eq_K1024.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw4_eq_K1024
+12-14 06:55 start: stage20dev_ad1_eq_K1024.txt stage19d_groups.py 1 --name ad --task perm --long 256 --heads L16H3 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_ad1_eq_K1024
+12-14 07:00 finished: stage20dev_ad1_eq_K1024.txt stage19d_groups.py 1 --name ad --task perm --long 256 --heads L16H3 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_ad1_eq_K1024
+12-14 07:00 start: stage20dev_ad2_eq_K1024.txt stage19d_groups.py 2 --name ad --task perm --long 256 --heads L12H1 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_ad2_eq_K1024
+12-14 07:05 finished: stage20dev_ad2_eq_K1024.txt stage19d_groups.py 2 --name ad --task perm --long 256 --heads L12H1 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_ad2_eq_K1024
+12-14 07:05 start: stage20dev_ad3_eq_K1024.txt stage19d_groups.py 3 --name ad --task perm --long 256 --heads L16H1 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_ad3_eq_K1024
+12-14 07:09 finished: stage20dev_ad3_eq_K1024.txt stage19d_groups.py 3 --name ad --task perm --long 256 --heads L16H1 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_ad3_eq_K1024
+12-14 07:10 start: stage20dev_ad4_eq_K1024.txt stage19d_groups.py 4 --name ad --task perm --long 256 --heads L13H5 L17H2 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_ad4_eq_K1024
+12-14 07:15 finished: stage20dev_ad4_eq_K1024.txt stage19d_groups.py 4 --name ad --task perm --long 256 --heads L13H5 L17H2 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_ad4_eq_K1024
+12-14 07:15 start: stage20dev_sw1t_eq_K1024.txt stage19d_groups.py 1 --name sw --task swap --heads L15H0 L16H1 L17H7 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw1t_eq_K1024
+12-14 07:21 finished: stage20dev_sw1t_eq_K1024.txt stage19d_groups.py 1 --name sw --task swap --heads L15H0 L16H1 L17H7 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw1t_eq_K1024
+12-14 07:21 start: stage20dev_sw0t_eq_K1024.txt stage19d_groups.py 0 --name sw --task swap --heads L10H6 L12H6 L12H7 L14H6 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw0t_eq_K1024
+12-14 07:25 finished: stage18ad_train_s8.txt stage18_official.py --train 8 --name ad --max-mult 8 --mem 0.3
+12-14 07:27 finished: stage20dev_sw0t_eq_K1024.txt stage19d_groups.py 0 --name sw --task swap --heads L10H6 L12H6 L12H7 L14H6 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw0t_eq_K1024
+12-14 07:28 start: stage20dev_ad4t_eq_K1024.txt stage19d_groups.py 4 --name ad --task perm --long 256 --heads L13H5 L14H5 L17H2 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_ad4t_eq_K1024
+12-14 07:29 start: stage20dev_sw3t_cmd_K1024.txt stage19d_groups.py 3 --name sw --task swap --heads L13H7 L16H4 L16H7 L17H0 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_sw3t_cmd_K1024
+12-14 07:32 finished: stage20dev_ad4t_eq_K1024.txt stage19d_groups.py 4 --name ad --task perm --long 256 --heads L13H5 L14H5 L17H2 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_ad4t_eq_K1024
+12-14 07:33 start: stage20dev_sw3_cmd_K1024.txt stage19d_groups.py 3 --name sw --task swap --heads L13H7 L16H4 L17H0 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_sw3_cmd_K1024
+12-14 07:35 finished: stage20dev_sw3t_cmd_K1024.txt stage19d_groups.py 3 --name sw --task swap --heads L13H7 L16H4 L16H7 L17H0 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_sw3t_cmd_K1024
+12-14 07:36 start: stage20dev_sw3t_eq_K1024.txt stage19d_groups.py 3 --name sw --task swap --heads L13H7 L16H4 L16H7 L17H0 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw3t_eq_K1024
+12-14 07:39 finished: stage20dev_sw3_cmd_K1024.txt stage19d_groups.py 3 --name sw --task swap --heads L13H7 L16H4 L17H0 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_sw3_cmd_K1024
+12-14 07:39 start: stage20dev_sw1_cmd_K1024.txt stage19d_groups.py 1 --name sw --task swap --heads L15H0 L16H1 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_sw1_cmd_K1024
+12-14 07:42 finished: stage20dev_sw3t_eq_K1024.txt stage19d_groups.py 3 --name sw --task swap --heads L13H7 L16H4 L16H7 L17H0 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw3t_eq_K1024
+12-14 07:43 start: stage20dev_sw4t_eq_K1024.txt stage19d_groups.py 4 --name sw --task swap --heads L13H3 L14H7 L16H0 L17H2 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw4t_eq_K1024
+12-14 07:45 finished: stage20dev_sw1_cmd_K1024.txt stage19d_groups.py 1 --name sw --task swap --heads L15H0 L16H1 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_sw1_cmd_K1024
+12-14 07:45 start: stage20dev_sw0_cmd_K1024.txt stage19d_groups.py 0 --name sw --task swap --heads L10H6 L12H7 L14H6 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_sw0_cmd_K1024
+12-14 07:49 finished: stage20dev_sw4t_eq_K1024.txt stage19d_groups.py 4 --name sw --task swap --heads L13H3 L14H7 L16H0 L17H2 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw4t_eq_K1024
+12-14 07:51 finished: stage20dev_sw0_cmd_K1024.txt stage19d_groups.py 0 --name sw --task swap --heads L10H6 L12H7 L14H6 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_sw0_cmd_K1024
+12-14 07:51 start: stage20dev_sw1n_eq_K1024.txt stage19d_groups.py 1 --name sw --task swap --heads L15H0 L15H7 L16H1 L17H7 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw1n_eq_K1024
+12-14 07:51 start: stage20dev_sw2_cmd_K1024.txt stage19d_groups.py 2 --name sw --task swap --heads L13H7 L17H1 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_sw2_cmd_K1024
+12-14 07:56 finished: stage20dev_sw1n_eq_K1024.txt stage19d_groups.py 1 --name sw --task swap --heads L15H0 L15H7 L16H1 L17H7 --only-heads --at eq --K 1024 --fit-seqs 512 --out-tag _dev_sw1n_eq_K1024
+12-14 07:57 finished: stage20dev_sw2_cmd_K1024.txt stage19d_groups.py 2 --name sw --task swap --heads L13H7 L17H1 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_sw2_cmd_K1024
+12-14 07:57 start: stage20dev_sw0_cmd_K256.txt stage19d_groups.py 0 --name sw --task swap --heads L10H6 L12H7 L14H6 --only-heads --at cmd --out-tag _dev_sw0_cmd_K256
+12-14 08:01 finished: stage20dev_sw0_cmd_K256.txt stage19d_groups.py 0 --name sw --task swap --heads L10H6 L12H7 L14H6 --only-heads --at cmd --out-tag _dev_sw0_cmd_K256
+12-14 08:02 start: stage20dev_sw2_cmd_K256.txt stage19d_groups.py 2 --name sw --task swap --heads L13H7 L17H1 --only-heads --at cmd --out-tag _dev_sw2_cmd_K256
+12-14 08:06 finished: stage20dev_sw2_cmd_K256.txt stage19d_groups.py 2 --name sw --task swap --heads L13H7 L17H1 --only-heads --at cmd --out-tag _dev_sw2_cmd_K256
+12-14 08:09 start: stage20dev_ad0_cmd_K1024.txt stage19d_groups.py 0 --name ad --task perm --long 256 --heads L13H4 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_ad0_cmd_K1024
+12-14 08:10 start: stage20dev_ad3_cmd_K1024.txt stage19d_groups.py 3 --name ad --task perm --long 256 --heads L16H1 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_ad3_cmd_K1024
+12-14 08:12 start: stage21sw_v2_eq_s3.txt stage19d_groups.py 3 --name sw --task swap --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 08:13 finished: stage20dev_ad0_cmd_K1024.txt stage19d_groups.py 0 --name ad --task perm --long 256 --heads L13H4 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_ad0_cmd_K1024
+12-14 08:14 finished: stage20dev_ad3_cmd_K1024.txt stage19d_groups.py 3 --name ad --task perm --long 256 --heads L16H1 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_ad3_cmd_K1024
+12-14 08:15 start: stage20dev_ad1_cmd_K1024.txt stage19d_groups.py 1 --name ad --task perm --long 256 --heads L16H3 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_ad1_cmd_K1024
+12-14 08:16 start: stage20dev_ad4_cmd_K1024.txt stage19d_groups.py 4 --name ad --task perm --long 256 --heads L13H5 L17H2 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_ad4_cmd_K1024
+12-14 08:20 finished: stage20dev_ad1_cmd_K1024.txt stage19d_groups.py 1 --name ad --task perm --long 256 --heads L16H3 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_ad1_cmd_K1024
+12-14 08:20 finished: stage20dev_ad4_cmd_K1024.txt stage19d_groups.py 4 --name ad --task perm --long 256 --heads L13H5 L17H2 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_ad4_cmd_K1024
+12-14 08:21 start: stage20dev_ad2_cmd_K1024.txt stage19d_groups.py 2 --name ad --task perm --long 256 --heads L12H1 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_ad2_cmd_K1024
+12-14 08:22 start: stage20dev_sw4_cmd_K1024.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_sw4_cmd_K1024
+12-14 08:26 finished: stage20dev_ad2_cmd_K1024.txt stage19d_groups.py 2 --name ad --task perm --long 256 --heads L12H1 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_ad2_cmd_K1024
+12-14 08:28 finished: stage20dev_sw4_cmd_K1024.txt stage19d_groups.py 4 --name sw --task swap --heads L14H7 L16H0 L17H2 --only-heads --at cmd --K 1024 --fit-seqs 512 --out-tag _dev_sw4_cmd_K1024
+12-14 08:33 finished: stage21sw_v2_eq_s3.txt stage19d_groups.py 3 --name sw --task swap --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 08:34 start: stage21sw_v2_cmd_s3.txt stage19d_groups.py 3 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s3.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 08:52 finished: stage21sw_v2_cmd_s3.txt stage19d_groups.py 3 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s3.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 08:54 start: stage21ad_v2_eq_s0.txt stage19d_groups.py 0 --name ad --task perm --long 256 --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 09:12 finished: stage21ad_v2_eq_s0.txt stage19d_groups.py 0 --name ad --task perm --long 256 --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 09:13 start: stage21ad_v2_cmd_s0.txt stage19d_groups.py 0 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s0.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 09:30 finished: stage21ad_v2_cmd_s0.txt stage19d_groups.py 0 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s0.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 09:33 start: stage21sw_v2_eq_s5.txt stage19d_groups.py 5 --name sw --task swap --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 09:35 start: stage21sw_v2_eq_s6.txt stage19d_groups.py 6 --name sw --task swap --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 09:37 start: stage21sw_v2_eq_s7.txt stage19d_groups.py 7 --name sw --task swap --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 09:53 finished: stage21sw_v2_eq_s5.txt stage19d_groups.py 5 --name sw --task swap --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 09:54 finished: stage21sw_v2_eq_s6.txt stage19d_groups.py 6 --name sw --task swap --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 09:55 start: stage21sw_v2_cmd_s5.txt stage19d_groups.py 5 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s5.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 09:56 start: stage21sw_v2_cmd_s6.txt stage19d_groups.py 6 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s6.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 09:57 finished: stage21sw_v2_eq_s7.txt stage19d_groups.py 7 --name sw --task swap --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 09:59 start: stage21sw_v2_cmd_s7.txt stage19d_groups.py 7 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s7.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 10:14 finished: stage21sw_v2_cmd_s5.txt stage19d_groups.py 5 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s5.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 10:14 finished: stage21sw_v2_cmd_s6.txt stage19d_groups.py 6 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s6.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 10:15 start: stage21ad_v2_eq_s5.txt stage19d_groups.py 5 --name ad --task perm --long 256 --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 10:16 start: stage21ad_v2_eq_s6.txt stage19d_groups.py 6 --name ad --task perm --long 256 --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 10:17 finished: stage21sw_v2_cmd_s7.txt stage19d_groups.py 7 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s7.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 10:19 start: stage21ad_v2_eq_s7.txt stage19d_groups.py 7 --name ad --task perm --long 256 --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 10:34 finished: stage21ad_v2_eq_s5.txt stage19d_groups.py 5 --name ad --task perm --long 256 --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 10:35 finished: stage21ad_v2_eq_s6.txt stage19d_groups.py 6 --name ad --task perm --long 256 --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 10:36 start: stage21ad_v2_cmd_s5.txt stage19d_groups.py 5 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s5.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 10:37 start: stage21ad_v2_cmd_s6.txt stage19d_groups.py 6 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s6.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 10:37 finished: stage21ad_v2_eq_s7.txt stage19d_groups.py 7 --name ad --task perm --long 256 --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 10:39 start: stage21ad_v2_cmd_s7.txt stage19d_groups.py 7 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s7.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 10:53 finished: stage21ad_v2_cmd_s5.txt stage19d_groups.py 5 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s5.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 10:54 finished: stage21ad_v2_cmd_s6.txt stage19d_groups.py 6 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s6.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 10:55 start: stage21sw_v2_eq_s8.txt stage19d_groups.py 8 --name sw --task swap --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 10:56 start: stage21ad_v2_eq_s8.txt stage19d_groups.py 8 --name ad --task perm --long 256 --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 10:56 finished: stage21ad_v2_cmd_s7.txt stage19d_groups.py 7 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s7.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 11:14 finished: stage21ad_v2_eq_s8.txt stage19d_groups.py 8 --name ad --task perm --long 256 --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 11:16 finished: stage21sw_v2_eq_s8.txt stage19d_groups.py 8 --name sw --task swap --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 11:16 start: stage21ad_v2_cmd_s8.txt stage19d_groups.py 8 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s8.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 11:17 start: stage21sw_v2_cmd_s8.txt stage19d_groups.py 8 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s8.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 11:33 finished: stage21ad_v2_cmd_s8.txt stage19d_groups.py 8 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s8.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 11:35 finished: stage21sw_v2_cmd_s8.txt stage19d_groups.py 8 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s8.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 16:10 start: stage21sw_diag_s3.txt stage19d_groups.py 3 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --out-tag _v2diag --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s3.json --diag 64:8 256:1
+12-14 16:14 finished: stage21sw_diag_s3.txt stage19d_groups.py 3 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --out-tag _v2diag --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s3.json --diag 64:8 256:1
+12-14 16:15 start: stage21sw_diag_s7.txt stage19d_groups.py 7 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --out-tag _v2diag --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s7.json --diag 64:1 256:1 1024:1 1024:8
+12-14 16:16 start: stage21sw_diag_s6.txt stage19d_groups.py 6 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --out-tag _v2diag --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s6.json --diag 256:64 512:64 1024:64 1024:8
+12-14 16:17 start: stage21sw_diag_s5.txt stage19d_groups.py 5 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --out-tag _v2diag --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s5.json --diag 1024:1 512:64 1024:8
+12-14 16:28 finished: stage21sw_diag_s7.txt stage19d_groups.py 7 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --out-tag _v2diag --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s7.json --diag 64:1 256:1 1024:1 1024:8
+12-14 16:31 finished: stage21sw_diag_s6.txt stage19d_groups.py 6 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --out-tag _v2diag --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s6.json --diag 256:64 512:64 1024:64 1024:8
+12-14 16:31 finished: stage21sw_diag_s5.txt stage19d_groups.py 5 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --out-tag _v2diag --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s5.json --diag 1024:1 512:64 1024:8
+12-14 16:33 start: stage21sw_diag2_s7.txt stage19d_groups.py 7 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --out-tag _v2diag2 --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s7.json --diag 256:1 1024:1
+12-14 16:34 start: stage21sw_diag2_s6.txt stage19d_groups.py 6 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --out-tag _v2diag2 --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s6.json --diag 512:64 1024:64
+12-14 16:41 finished: stage21sw_diag2_s7.txt stage19d_groups.py 7 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --out-tag _v2diag2 --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s7.json --diag 256:1 1024:1
+12-14 16:44 finished: stage21sw_diag2_s6.txt stage19d_groups.py 6 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --out-tag _v2diag2 --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s6.json --diag 512:64 1024:64
+12-14 17:08 start: stage21sw_fscan_smoke.txt stage19d_groups.py 7 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s7.json --fscan 256:1:128:64 --fscan-seqs 16 --out-tag _v2fsmoke
+12-14 17:11 finished: stage21sw_fscan_smoke.txt stage19d_groups.py 7 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s7.json --fscan 256:1:128:64 --fscan-seqs 16 --out-tag _v2fsmoke
+12-14 17:13 start: stage21sw_fscan_s7.txt stage19d_groups.py 7 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s7.json --fscan 1024:1:512:64 --fscan-seqs 64 --out-tag _v2f
+12-14 17:14 start: stage21sw_fscan_s6.txt stage19d_groups.py 6 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s6.json --fscan 1024:64:512:64 --fscan-seqs 128 --out-tag _v2f
+12-14 17:23 finished: stage21sw_fscan_s7.txt stage19d_groups.py 7 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s7.json --fscan 1024:1:512:64 --fscan-seqs 64 --out-tag _v2f
+12-14 17:31 finished: stage21sw_fscan_s6.txt stage19d_groups.py 6 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s6.json --fscan 1024:64:512:64 --fscan-seqs 128 --out-tag _v2f
+12-14 17:34 start: stage21sw_fix_one_s7.txt stage19d_groups.py 7 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --grid union --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s7.json --heads2 L14H0 --out-tag _v2fix_one
+12-14 17:35 start: stage21sw_fix_one_s6.txt stage19d_groups.py 6 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --grid union --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s6.json --heads2 L16H6 --out-tag _v2fix_one
+12-14 17:50 finished: stage21sw_fix_one_s7.txt stage19d_groups.py 7 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --grid union --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s7.json --heads2 L14H0 --out-tag _v2fix_one
+12-14 17:51 finished: stage21sw_fix_one_s6.txt stage19d_groups.py 6 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --grid union --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s6.json --heads2 L16H6 --out-tag _v2fix_one
+12-14 17:51 start: stage21sw_fix_many_s7.txt stage19d_groups.py 7 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --grid union --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s7.json --heads2 L13H7 L14H0 L16H2 L17H7 --out-tag _v2fix_many
+12-14 17:52 start: stage21sw_fix_many_s6.txt stage19d_groups.py 6 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --grid union --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s6.json --heads2 L16H3 L16H6 L17H7 --out-tag _v2fix_many
+12-14 18:07 finished: stage21sw_fix_many_s7.txt stage19d_groups.py 7 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --grid union --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s7.json --heads2 L13H7 L14H0 L16H2 L17H7 --out-tag _v2fix_many
+12-14 18:07 finished: stage21sw_fix_many_s6.txt stage19d_groups.py 6 --name sw --task swap --at cmd --K 1024 --fit-seqs 512 --no-criteria --grid union --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s6.json --heads2 L16H3 L16H6 L17H7 --out-tag _v2fix_many
+12-14 18:10 start: stage18sw_train_s9.txt stage18_official.py --train 9 --name sw --task swap --max-mult 8 --mem 0.3
+12-14 18:12 start: stage18ad_train_s9.txt stage18_official.py --train 9 --name ad --max-mult 8 --mem 0.3
+12-14 18:13 start: stage22sw_dev_fmt_s7.txt stage19d_groups.py 7 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s7.json --at cmd --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-14 18:41 finished: stage22sw_dev_fmt_s7.txt stage19d_groups.py 7 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s7.json --at cmd --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-14 18:42 start: stage22sw_dev_fmt_s6.txt stage19d_groups.py 6 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s6.json --at cmd --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-14 19:02 finished: stage18sw_train_s9.txt stage18_official.py --train 9 --name sw --task swap --max-mult 8 --mem 0.3
+12-14 19:02 start: stage18sw_train_s10.txt stage18_official.py --train 10 --name sw --task swap --max-mult 8 --mem 0.3
+12-14 19:07 finished: stage22sw_dev_fmt_s6.txt stage19d_groups.py 6 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s6.json --at cmd --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-14 19:08 start: stage22sw_dev_fmt_s5.txt stage19d_groups.py 5 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s5.json --at cmd --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-14 19:12 finished: stage18ad_train_s9.txt stage18_official.py --train 9 --name ad --max-mult 8 --mem 0.3
+12-14 19:13 start: stage18ad_train_s10.txt stage18_official.py --train 10 --name ad --max-mult 8 --mem 0.3
+12-14 19:21 finished: stage22sw_dev_fmt_s5.txt stage19d_groups.py 5 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s5.json --at cmd --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-14 19:22 start: stage22ad_dev_fmt_s5.txt stage19d_groups.py 5 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s5.json --at eq --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-14 19:35 finished: stage22ad_dev_fmt_s5.txt stage19d_groups.py 5 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s5.json --at eq --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-14 19:36 start: stage22sw_dev_fmt_s8.txt stage19d_groups.py 8 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s8.json --at cmd --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-14 19:49 finished: stage22sw_dev_fmt_s8.txt stage19d_groups.py 8 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s8.json --at cmd --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-14 19:50 start: stage22ad_dev_fmt_s6.txt stage19d_groups.py 6 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s6.json --at cmd --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-14 20:05 finished: stage22ad_dev_fmt_s6.txt stage19d_groups.py 6 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s6.json --at cmd --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-14 20:06 start: stage22ad_dev_fmt_s7.txt stage19d_groups.py 7 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s7.json --at eq --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-14 20:09 finished: stage18sw_train_s10.txt stage18_official.py --train 10 --name sw --task swap --max-mult 8 --mem 0.3
+12-14 20:10 start: stage18sw_train_s11.txt stage18_official.py --train 11 --name sw --task swap --max-mult 8 --mem 0.3
+12-14 20:24 finished: stage22ad_dev_fmt_s7.txt stage19d_groups.py 7 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s7.json --at eq --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-14 20:25 start: stage22ad_dev_fmt_s8.txt stage19d_groups.py 8 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s8.json --at eq --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-14 20:44 finished: stage22ad_dev_fmt_s8.txt stage19d_groups.py 8 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s8.json --at eq --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-14 20:46 start: stage22sw_both_s7.txt stage19d_groups.py 7 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s7.json --heads2-from stage19dsw_thr0.25_K1024_v3_format_s7.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --format --grid union --out-tag _v3b
+12-14 20:59 finished: stage18ad_train_s10.txt stage18_official.py --train 10 --name ad --max-mult 8 --mem 0.3
+12-14 21:00 start: stage18ad_train_s11.txt stage18_official.py --train 11 --name ad --max-mult 8 --mem 0.3
+12-14 21:26 finished: stage22sw_both_s7.txt stage19d_groups.py 7 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s7.json --heads2-from stage19dsw_thr0.25_K1024_v3_format_s7.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --format --grid union --out-tag _v3b
+12-14 21:27 start: stage22sw_both_s6.txt stage19d_groups.py 6 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s6.json --heads2-from stage19dsw_thr0.25_K1024_v3_format_s6.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --format --grid union --out-tag _v3b
+12-14 21:32 finished: stage18sw_train_s11.txt stage18_official.py --train 11 --name sw --task swap --max-mult 8 --mem 0.3
+12-14 21:33 start: stage18sw_train_s12.txt stage18_official.py --train 12 --name sw --task swap --max-mult 8 --mem 0.3
+12-14 22:00 finished: stage18ad_train_s11.txt stage18_official.py --train 11 --name ad --max-mult 8 --mem 0.3
+12-14 22:01 start: stage18ad_train_s12.txt stage18_official.py --train 12 --name ad --max-mult 8 --mem 0.3
+12-14 22:01 finished: stage22sw_both_s6.txt stage19d_groups.py 6 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s6.json --heads2-from stage19dsw_thr0.25_K1024_v3_format_s6.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --format --grid union --out-tag _v3b
+12-14 22:05 start: stage22sw_eq_s9.txt stage19d_groups.py 9 --name sw --task swap --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 22:22 finished: stage18sw_train_s12.txt stage18_official.py --train 12 --name sw --task swap --max-mult 8 --mem 0.3
+12-14 22:23 start: stage22sw_eq_s10.txt stage19d_groups.py 10 --name sw --task swap --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 22:28 finished: stage22sw_eq_s9.txt stage19d_groups.py 9 --name sw --task swap --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 22:30 start: stage22sw_cmd_s9.txt stage19d_groups.py 9 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s9.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 22:44 finished: stage22sw_eq_s10.txt stage19d_groups.py 10 --name sw --task swap --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 22:49 start: stage22sw_cmd_s10.txt stage19d_groups.py 10 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s10.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 22:49 finished: stage22sw_cmd_s9.txt stage19d_groups.py 9 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s9.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 22:51 start: stage22sw_fmt_s9.txt stage19d_groups.py 9 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s9.json --at cmd --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-14 22:57 finished: stage18ad_train_s12.txt stage18_official.py --train 12 --name ad --max-mult 8 --mem 0.3
+12-14 22:58 start: stage22sw_eq_s12.txt stage19d_groups.py 12 --name sw --task swap --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 23:03 finished: stage22sw_fmt_s9.txt stage19d_groups.py 9 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s9.json --at cmd --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-14 23:05 start: stage22ad_eq_s9.txt stage19d_groups.py 9 --name ad --task perm --long 256 --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 23:08 finished: stage22sw_cmd_s10.txt stage19d_groups.py 10 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s10.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 23:10 start: stage22sw_fmt_s10.txt stage19d_groups.py 10 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s10.json --at cmd --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-14 23:19 finished: stage22sw_eq_s12.txt stage19d_groups.py 12 --name sw --task swap --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 23:21 start: stage22sw_cmd_s12.txt stage19d_groups.py 12 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s12.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 23:22 finished: stage22sw_fmt_s10.txt stage19d_groups.py 10 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s10.json --at cmd --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-14 23:24 start: stage22ad_eq_s10.txt stage19d_groups.py 10 --name ad --task perm --long 256 --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 23:24 finished: stage22ad_eq_s9.txt stage19d_groups.py 9 --name ad --task perm --long 256 --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 23:26 start: stage22ad_cmd_s9.txt stage19d_groups.py 9 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s9.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 23:40 finished: stage22sw_cmd_s12.txt stage19d_groups.py 12 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s12.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 23:41 start: stage22sw_fmt_s12.txt stage19d_groups.py 12 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s12.json --at cmd --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-14 23:43 finished: stage22ad_cmd_s9.txt stage19d_groups.py 9 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s9.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 23:44 finished: stage22ad_eq_s10.txt stage19d_groups.py 10 --name ad --task perm --long 256 --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 23:45 start: stage22ad_fmt_s9.txt stage19d_groups.py 9 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s9.json --at eq --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-14 23:46 start: stage22ad_cmd_s10.txt stage19d_groups.py 10 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s10.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-14 23:57 finished: stage22ad_fmt_s9.txt stage19d_groups.py 9 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s9.json --at eq --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-14 23:59 start: stage22sw_eq_s11.txt stage19d_groups.py 11 --name sw --task swap --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-15 00:04 finished: stage22ad_cmd_s10.txt stage19d_groups.py 10 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s10.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-15 00:05 finished: stage22sw_fmt_s12.txt stage19d_groups.py 12 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s12.json --at cmd --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-15 00:06 start: stage22ad_fmt_s10.txt stage19d_groups.py 10 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s10.json --at eq --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-15 00:07 start: stage22sw_both_s12.txt stage19d_groups.py 12 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s12.json --heads2-from stage19dsw_thr0.25_K1024_v3_format_s12.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --format --grid union --out-tag _v3b
+12-15 00:18 finished: stage22ad_fmt_s10.txt stage19d_groups.py 10 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s10.json --at eq --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-15 00:20 start: stage22ad_eq_s11.txt stage19d_groups.py 11 --name ad --task perm --long 256 --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-15 00:21 finished: stage22sw_eq_s11.txt stage19d_groups.py 11 --name sw --task swap --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-15 00:23 start: stage22sw_cmd_s11.txt stage19d_groups.py 11 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s11.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-15 00:39 finished: stage22ad_eq_s11.txt stage19d_groups.py 11 --name ad --task perm --long 256 --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-15 00:40 finished: stage22sw_both_s12.txt stage19d_groups.py 12 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s12.json --heads2-from stage19dsw_thr0.25_K1024_v3_format_s12.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --format --grid union --out-tag _v3b
+12-15 00:41 start: stage22ad_cmd_s11.txt stage19d_groups.py 11 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s11.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-15 00:41 start: stage22ad_eq_s12.txt stage19d_groups.py 12 --name ad --task perm --long 256 --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-15 00:42 finished: stage22sw_cmd_s11.txt stage19d_groups.py 11 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s11.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-15 00:44 start: stage22sw_fmt_s11.txt stage19d_groups.py 11 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s11.json --at cmd --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-15 00:57 finished: stage22sw_fmt_s11.txt stage19d_groups.py 11 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s11.json --at cmd --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-15 00:59 finished: stage22ad_cmd_s11.txt stage19d_groups.py 11 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s11.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-15 01:01 start: stage22ad_fmt_s11.txt stage19d_groups.py 11 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s11.json --at eq --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-15 01:01 finished: stage22ad_eq_s12.txt stage19d_groups.py 12 --name ad --task perm --long 256 --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-15 01:03 start: stage22ad_cmd_s12.txt stage19d_groups.py 12 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s12.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-15 01:13 finished: stage22ad_fmt_s11.txt stage19d_groups.py 11 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s11.json --at eq --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-15 01:20 finished: stage22ad_cmd_s12.txt stage19d_groups.py 12 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s12.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+12-15 01:22 start: stage22ad_fmt_s12.txt stage19d_groups.py 12 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s12.json --at eq --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-15 01:33 finished: stage22ad_fmt_s12.txt stage19d_groups.py 12 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s12.json --at eq --K 1024 --fit-seqs 512 --no-criteria --format --out-tag _v3
+12-15 02:03 start: stage23sw_long_s9.txt stage23_longer.py 9 --name sw --task swap
+12-15 02:04 start: stage23sw_long_s10.txt stage23_longer.py 10 --name sw --task swap
+12-15 02:42 stopped by the memory guard, will retry: stage23sw_long_s10.txt stage23_longer.py 10 --name sw --task swap
+12-15 02:42 finished: stage23sw_long_s9.txt stage23_longer.py 9 --name sw --task swap
+12-15 02:43 start: stage23ad_long_s9.txt stage23_longer.py 9 --name ad --task perm
+12-15 02:43 start: stage23sw_long_s10.txt stage23_longer.py 10 --name sw --task swap
+12-15 02:46 stopped by the memory guard, will retry: stage23sw_long_s10.txt stage23_longer.py 10 --name sw --task swap
+12-15 02:46 stopped by the memory guard, will retry: stage23ad_long_s9.txt stage23_longer.py 9 --name ad --task perm
+12-15 02:47 start: stage23ad_long_s9.txt stage23_longer.py 9 --name ad --task perm
+12-15 02:47 start: stage23sw_long_s10.txt stage23_longer.py 10 --name sw --task swap
+12-15 02:48 stopped by the memory guard, will retry: stage23ad_long_s9.txt stage23_longer.py 9 --name ad --task perm
+12-15 02:48 finished: stage23sw_long_s10.txt stage23_longer.py 10 --name sw --task swap
+12-15 02:49 start: stage23ad_long_s9.txt stage23_longer.py 9 --name ad --task perm
+12-15 02:49 start: stage23ad_long_s10.txt stage23_longer.py 10 --name ad --task perm
+12-15 02:50 stopped by the memory guard, will retry: stage23ad_long_s10.txt stage23_longer.py 10 --name ad --task perm
+12-15 02:50 finished: stage23ad_long_s9.txt stage23_longer.py 9 --name ad --task perm
+12-15 02:51 start: stage23sw_long_s11.txt stage23_longer.py 11 --name sw --task swap
+12-15 02:51 start: stage23ad_long_s10.txt stage23_longer.py 10 --name ad --task perm
+12-15 03:13 stopped by the memory guard, will retry: stage23sw_long_s11.txt stage23_longer.py 11 --name sw --task swap
+12-15 03:13 finished: stage23ad_long_s10.txt stage23_longer.py 10 --name ad --task perm
+12-15 03:14 start: stage23sw_long_s11.txt stage23_longer.py 11 --name sw --task swap
+12-15 03:14 start: stage23sw_long_s12.txt stage23_longer.py 12 --name sw --task swap
+12-15 03:16 stopped by the memory guard, will retry: stage23sw_long_s11.txt stage23_longer.py 11 --name sw --task swap
+12-15 03:16 finished: stage23sw_long_s12.txt stage23_longer.py 12 --name sw --task swap
+12-15 03:16 start: stage23sw_long_s11.txt stage23_longer.py 11 --name sw --task swap
+12-15 03:17 start: stage23ad_long_s12.txt stage23_longer.py 12 --name ad --task perm
+12-15 03:51 finished: stage23sw_long_s11.txt stage23_longer.py 11 --name sw --task swap
+12-15 03:51 start: stage23ad_long_s11.txt stage23_longer.py 11 --name ad --task perm
+12-15 03:52 stopped by the memory guard, will retry: stage23ad_long_s11.txt stage23_longer.py 11 --name ad --task perm
+12-15 03:52 finished: stage23ad_long_s12.txt stage23_longer.py 12 --name ad --task perm
+12-15 03:53 start: stage23ad_long_s11.txt stage23_longer.py 11 --name ad --task perm
+12-15 07:59 finished: stage23ad_long_s11.txt stage23_longer.py 11 --name ad --task perm
+12-15 08:00 start (rerun, mem 0.32): stage23sw_long_s9.txt
+12-15 08:00 start (rerun, mem 0.32): stage23sw_long_s12.txt
+12-15 08:17 finished (result files exist): stage23sw_long_s9.txt
+12-15 08:18 start (rerun, mem 0.32): stage23ad_long_s9.txt
+12-15 08:57 finished (result files exist): stage23sw_long_s12.txt
+12-15 08:58 start (rerun, mem 0.32): stage23sw_long_s10.txt
+12-15 10:26 finished (result files exist): stage23sw_long_s10.txt
+12-15 10:27 start (rerun, mem 0.32): stage23ad_long_s10.txt
+12-15 10:28 out of memory under cap 0.32, moved to the solo list: stage23ad_long_s10.txt
+12-15 13:05 finished (result files exist): stage23ad_long_s9.txt
+12-15 13:06 start (rerun, mem 0.32): stage23ad_long_s12.txt
+12-15 13:07 out of memory under cap 0.32, moved to the solo list: stage23ad_long_s12.txt
+12-15 13:08 start (rerun, mem 0.4): stage23ad_long_s10.txt
+12-15 16:39 finished (result files exist): stage23ad_long_s10.txt
+12-15 16:40 start (rerun, mem 0.4): stage23ad_long_s12.txt
+12-15 20:10 finished (result files exist): stage23ad_long_s12.txt
+12-15 20:11 start (table for a failed control): stage23ad_failedeval_s9.txt
+12-15 20:17 finished (table exists): stage23ad_failedeval_s9.txt
+12-15 20:18 start (table for a failed control): stage23ad_failedeval_s10.txt
+12-15 20:24 finished (table exists): stage23ad_failedeval_s10.txt
+12-15 20:25 start (table for a failed control): stage23ad_failedeval_s11.txt
+12-15 20:31 finished (table exists): stage23ad_failedeval_s11.txt
+12-15 20:32 start (table for a failed control): stage23ad_failedeval_s12.txt
+12-15 20:38 finished (table exists): stage23ad_failedeval_s12.txt
+12-15 20:39 start (stage 23b, lr 1e-4): stage23bad_long_s9.txt
+12-15 21:32 ended: stage23bad_long_s9.txt (2 result files)
+12-15 21:33 start (stage 23b, lr 1e-4): stage23bad_long_s10.txt
+12-15 22:25 ended: stage23bad_long_s10.txt (2 result files)
+12-15 22:26 start (stage 23b, lr 1e-4): stage23bad_long_s11.txt
+12-15 23:19 ended: stage23bad_long_s11.txt (2 result files)
+12-15 23:20 start (stage 23b, lr 1e-4): stage23bad_long_s12.txt
+12-16 00:13 ended: stage23bad_long_s12.txt (2 result files)
+12-16 00:32 start (stage 24, position cmd): stage24sw_long_s9.txt
+12-16 00:34 start (stage 24, position cmd): stage24sw_long_s10.txt
+12-16 00:37 start (stage 24, position cmd): stage24sw_long_s11.txt
+12-16 01:36 ended: stage24sw_long_s9.txt (table file: yes)
+12-16 01:37 start (stage 24, position eq): stage24ad_long_s9.txt
+12-16 01:38 ended: stage24sw_long_s10.txt (table file: yes)
+12-16 01:39 start (stage 24, position eq): stage24ad_long_s10.txt
+12-16 01:40 ended: stage24sw_long_s11.txt (table file: yes)
+12-16 01:42 start (stage 24, position eq): stage24ad_long_s11.txt
+12-16 02:40 ended: stage24ad_long_s9.txt (table file: yes)
+12-16 02:41 start (stage 24, position cmd, two groups): stage24sw_long_s12.txt
+12-16 02:43 ended: stage24ad_long_s10.txt (table file: yes)
+12-16 02:44 start (stage 24, position eq): stage24ad_long_s12.txt
+12-16 02:44 ended: stage24ad_long_s11.txt (table file: yes)
+12-16 03:46 ended: stage24ad_long_s12.txt (table file: yes)
+12-16 03:50 ended: stage24sw_long_s12.txt (table file: yes)

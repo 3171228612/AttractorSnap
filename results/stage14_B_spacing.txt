@@ -1,0 +1,24 @@
+== B seed 0  []
+   length  8192: spacing 8: 0.9915 (all correct 0.47)   spacing 64: 0.7151 (all correct 0.00)   spacing 512: 0.4800 (all correct 0.44)
+   length 32768: spacing 8: 0.9899 (all correct 0.03)   spacing 64: 0.6009 (all correct 0.00)   spacing 512: 0.3764 (all correct 0.00)
+== B seed 1  []
+   length  8192: spacing 8: 0.9863 (all correct 0.19)   spacing 64: 0.6710 (all correct 0.00)   spacing 512: 0.4100 (all correct 0.38)
+   length 32768: spacing 8: 0.9807 (all correct 0.00)   spacing 64: 0.6365 (all correct 0.00)   spacing 512: 0.3855 (all correct 0.02)
+== B seed 2  []
+   length  8192: spacing 8: 0.9929 (all correct 0.48)   spacing 64: 0.6722 (all correct 0.02)   spacing 512: 0.3900 (all correct 0.39)
+   length 32768: spacing 8: 0.9913 (all correct 0.03)   spacing 64: 0.6247 (all correct 0.00)   spacing 512: 0.3946 (all correct 0.05)
+== B seed 3  []
+   length  8192: spacing 8: 0.8125 (all correct 0.00)   spacing 64: 0.5542 (all correct 0.00)   spacing 512: 0.4600 (all correct 0.41)
+   length 32768: spacing 8: 0.7712 (all correct 0.00)   spacing 64: 0.4294 (all correct 0.00)   spacing 512: 0.3537 (all correct 0.03)
+== B seed 4  []
+   length  8192: spacing 8: 0.9634 (all correct 0.05)   spacing 64: 0.5447 (all correct 0.00)   spacing 512: 0.5000 (all correct 0.47)
+   length 32768: spacing 8: 0.9633 (all correct 0.00)   spacing 64: 0.4915 (all correct 0.00)   spacing 512: 0.3605 (all correct 0.03)
+== lstmB seed 0  []
+   length  8192: spacing 8: 0.9675 (all correct 0.08)   spacing 64: 0.8045 (all correct 0.08)   spacing 512: 0.5900 (all correct 0.48)
+   length 32768: spacing 8: 0.9649 (all correct 0.00)   spacing 64: 0.7882 (all correct 0.00)   spacing 512: 0.5737 (all correct 0.06)
+== lstmB seed 1  []
+   length  8192: spacing 8: 0.6919 (all correct 0.00)   spacing 64: 0.6603 (all correct 0.00)   spacing 512: 0.6600 (all correct 0.58)
+   length 32768: spacing 8: 0.6922 (all correct 0.00)   spacing 64: 0.6711 (all correct 0.00)   spacing 512: 0.6735 (all correct 0.16)
+== lstmB seed 2  []
+   length  8192: spacing 8: 0.5930 (all correct 0.00)   spacing 64: 0.4184 (all correct 0.00)   spacing 512: 0.3300 (all correct 0.36)
+   length 32768: spacing 8: 0.5960 (all correct 0.00)   spacing 64: 0.4196 (all correct 0.00)   spacing 512: 0.3379 (all correct 0.00)

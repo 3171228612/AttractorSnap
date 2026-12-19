@@ -1,0 +1,7 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+pieces (cmd, every 1): agreement with one pass 0.9995, 16 cuts
+pieces (tok, every 32): agreement with one pass 0.9995, 14 cuts
+layer 0: rebuilt state vs cached state, relative error 4.60e-03
+layer 8: rebuilt state vs cached state, relative error 5.57e-03
+layer 17: rebuilt state vs cached state, relative error 7.88e-03
+states zeroed at every cut: agreement with one pass 0.8873 (must be below 1)

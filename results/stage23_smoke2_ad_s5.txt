@@ -1,0 +1,13 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+continuing stage18ad_s5: stages [(128, 16)], 100 optimizer steps per stage, at most 100, 83 warm-up steps
+stage (128, 16): 2818 tokens per trace, 2 traces x 18 accumulation steps
+step 25  (128 commands, spacing 16, 25 steps in this stage)  loss 0.2287  answers 0.973 (last 0.922)  87s
+step 50  (128 commands, spacing 16, 50 steps in this stage)  loss 0.2238  answers 0.998 (last 0.984)  131s
+step 75  (128 commands, spacing 16, 75 steps in this stage)  loss 0.2228  answers 1.000 (last 1.000)  186s
+step 100  (128 commands, spacing 16, 100 steps in this stage)  loss 0.2227  answers 0.998 (last 1.000)  233s
+stage (128, 16) ended after 100 steps (3600 traces)
+peak GPU memory 4796 MiB
+base     seed 5     64 commands, spacing   8 (  1474 tokens,    8 reveals): mean 1.000  final 1.000  all correct 1.00
+base     seed 5     64 commands, spacing  16 (  1422 tokens,    4 reveals): mean 1.000  final 1.000  all correct 1.00
+base     seed 5    128 commands, spacing   8 (  2922 tokens,   16 reveals): mean 0.999  final 0.984  all correct 0.98
+base     seed 5    128 commands, spacing  16 (  2818 tokens,    8 reveals): mean 0.996  final 0.969  all correct 0.97

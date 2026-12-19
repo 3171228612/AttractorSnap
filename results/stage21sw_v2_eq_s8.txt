@@ -1,0 +1,31 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+greedy selection over 144 heads; answers equal to those after a transplant of all heads: without any transplant 0.203
+  round 1: 1 heads improve; best L15H5 0.219
+  round 2: 5 heads improve; best L14H1 0.812  L16H6 0.344  L14H3 0.297  L16H2 0.250  L11H4 0.234
+  round 3: 11 heads improve; best L14H3 1.000  L16H6 1.000  L16H2 0.992  L11H4 0.945  L15H3 0.867  L12H4 0.828
+selected: L14H1 + L14H3 + L15H5; answers equal to a transplant of all heads 1.000
+3 heads
+L14H1: 1024 codewords, distortion / variance 0.259, purity by state 0.999
+L14H3: 1024 codewords, distortion / variance 0.382, purity by state 0.990
+L15H5: 1024 codewords, distortion / variance 0.293, purity by state 0.998
+largest agreements between two heads: 0.383 0.340 0.334
+group 0: L14H1+L14H3+L15H5  agreement inside 0.334-0.383, with other heads at most nan; joint clustering: 1024 codewords, purity by state 0.999
+none    : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 0.652 final 0.156
+group 0 : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 1.000 final 1.000
+none    : transplant in range: follows P 1.000   (follows Q 0.203)
+group 0 : transplant in range: follows P 0.203   (follows Q 1.000)
+chosen by C (lowest follows P): group 0 = L14H1+L14H3+L15H5
+chosen by B (highest mean on 512 commands): group 0 = L14H1+L14H3+L15H5
+evaluation table, selected: L14H1+L14H3+L15H5
+selected    64 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+selected    64 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+selected    64 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+selected   256 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+selected   256 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+selected   256 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+selected   512 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+selected   512 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+selected   512 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+selected  1024 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+selected  1024 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+selected  1024 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00

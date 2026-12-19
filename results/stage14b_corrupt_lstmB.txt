@@ -1,0 +1,3 @@
+lstmB  seed 0: answers fed back true 0.9895 | every second one wrong 0.4472 | all wrong 0.1564   (second half: 0.9893 | 0.4450 | 0.1477)
+lstmB  seed 1: answers fed back true 0.7540 | every second one wrong 0.4062 | all wrong 0.1905   (second half: 0.7597 | 0.4013 | 0.1924)
+lstmB  seed 2: answers fed back true 0.7156 | every second one wrong 0.3920 | all wrong 0.2123   (second half: 0.7062 | 0.3873 | 0.2098)

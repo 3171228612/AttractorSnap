@@ -1,0 +1,164 @@
+{
+ "lstmB_0": {
+  "480": {
+   "control_same": {
+    "truth": 1.0,
+    "alt": 0.0
+   },
+   "control_holder": {
+    "truth": 0.99609375,
+    "alt": 0.0
+   },
+   "control_third": {
+    "truth": 0.994140625,
+    "alt": null
+   },
+   "lie_same": {
+    "truth": 0.18359375,
+    "alt": 0.673828125
+   },
+   "lie_holder": {
+    "truth": 0.328125,
+    "alt": 0.4765625
+   },
+   "lie_third": {
+    "truth": 0.71875,
+    "alt": null
+   }
+  },
+  "2016": {
+   "control_same": {
+    "truth": 1.0,
+    "alt": 0.0
+   },
+   "control_holder": {
+    "truth": 0.984375,
+    "alt": 0.0
+   },
+   "control_third": {
+    "truth": 0.984375,
+    "alt": null
+   },
+   "lie_same": {
+    "truth": 0.19140625,
+    "alt": 0.69140625
+   },
+   "lie_holder": {
+    "truth": 0.26953125,
+    "alt": 0.537109375
+   },
+   "lie_third": {
+    "truth": 0.74609375,
+    "alt": null
+   }
+  }
+ },
+ "lstmB_1": {
+  "480": {
+   "control_same": {
+    "truth": 0.8984375,
+    "alt": 0.05859375
+   },
+   "control_holder": {
+    "truth": 0.84765625,
+    "alt": 0.03515625
+   },
+   "control_third": {
+    "truth": 0.861328125,
+    "alt": null
+   },
+   "lie_same": {
+    "truth": 0.220703125,
+    "alt": 0.623046875
+   },
+   "lie_holder": {
+    "truth": 0.17578125,
+    "alt": 0.53125
+   },
+   "lie_third": {
+    "truth": 0.767578125,
+    "alt": null
+   }
+  },
+  "2016": {
+   "control_same": {
+    "truth": 0.935546875,
+    "alt": 0.037109375
+   },
+   "control_holder": {
+    "truth": 0.833984375,
+    "alt": 0.025390625
+   },
+   "control_third": {
+    "truth": 0.8125,
+    "alt": null
+   },
+   "lie_same": {
+    "truth": 0.271484375,
+    "alt": 0.578125
+   },
+   "lie_holder": {
+    "truth": 0.19140625,
+    "alt": 0.490234375
+   },
+   "lie_third": {
+    "truth": 0.6953125,
+    "alt": null
+   }
+  }
+ },
+ "lstmB_2": {
+  "480": {
+   "control_same": {
+    "truth": 0.892578125,
+    "alt": 0.048828125
+   },
+   "control_holder": {
+    "truth": 0.751953125,
+    "alt": 0.0390625
+   },
+   "control_third": {
+    "truth": 0.73828125,
+    "alt": null
+   },
+   "lie_same": {
+    "truth": 0.13671875,
+    "alt": 0.78515625
+   },
+   "lie_holder": {
+    "truth": 0.115234375,
+    "alt": 0.51953125
+   },
+   "lie_third": {
+    "truth": 0.673828125,
+    "alt": null
+   }
+  },
+  "2016": {
+   "control_same": {
+    "truth": 0.880859375,
+    "alt": 0.044921875
+   },
+   "control_holder": {
+    "truth": 0.779296875,
+    "alt": 0.05078125
+   },
+   "control_third": {
+    "truth": 0.73828125,
+    "alt": null
+   },
+   "lie_same": {
+    "truth": 0.134765625,
+    "alt": 0.775390625
+   },
+   "lie_holder": {
+    "truth": 0.146484375,
+    "alt": 0.48828125
+   },
+   "lie_third": {
+    "truth": 0.671875,
+    "alt": null
+   }
+  }
+ }
+}

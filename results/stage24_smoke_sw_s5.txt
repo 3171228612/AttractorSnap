@@ -1,0 +1,16 @@
+heads from stage19dsw_thr0.25_eq_K1024_v2_criteria_s5.json: L12H4 + L16H6
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+2 heads
+L12H4: 1024 codewords, distortion / variance 0.558, purity by state 0.365
+L16H6: 1024 codewords, distortion / variance 0.197, purity by state 1.000
+largest agreements between two heads: 0.201
+group 0: L12H4+L16H6  agreement inside 0.201-0.201, with other heads at most nan; joint clustering: 1024 codewords, purity by state 0.978
+none    : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 0.717 final 0.250
+group 0 : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 1.000 final 1.000
+none    : transplant in range: follows P 1.000   (follows Q 0.203)
+group 0 : transplant in range: follows P 0.203   (follows Q 1.000)
+chosen by C (lowest follows P): group 0 = L12H4+L16H6
+chosen by B (highest mean on 512 commands): group 0 = L12H4+L16H6
+evaluation table, selected: L12H4+L16H6
+selected  1024 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+selected  2048 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00

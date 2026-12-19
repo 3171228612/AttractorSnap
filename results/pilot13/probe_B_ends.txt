@@ -1,0 +1,8 @@
+seed 0 layer 1 head 3, statement ends   : k-means error / total variance with 6 codewords 0.335, with 16 0.279;  variance within a true state / total 0.335  (n=2137)
+seed 0 layer 1 head 3, inside statements: k-means error / total variance with 6 codewords 0.704, with 16 0.539;  variance within a true state / total 0.777  (n=12711)
+seed 2 layer 1 head 2, statement ends   : k-means error / total variance with 6 codewords 0.384, with 16 0.265;  variance within a true state / total 0.304  (n=2137)
+seed 2 layer 1 head 2, inside statements: k-means error / total variance with 6 codewords 0.690, with 16 0.500;  variance within a true state / total 0.785  (n=12711)
+seed 3 layer 1 head 1, statement ends   : k-means error / total variance with 6 codewords 0.358, with 16 0.195;  variance within a true state / total 0.237  (n=2137)
+seed 3 layer 1 head 1, inside statements: k-means error / total variance with 6 codewords 0.602, with 16 0.412;  variance within a true state / total 0.704  (n=12711)
+seed 4 layer 1 head 3, statement ends   : k-means error / total variance with 6 codewords 0.429, with 16 0.265;  variance within a true state / total 0.315  (n=2137)
+seed 4 layer 1 head 3, inside statements: k-means error / total variance with 6 codewords 0.707, with 16 0.533;  variance within a true state / total 0.798  (n=12711)

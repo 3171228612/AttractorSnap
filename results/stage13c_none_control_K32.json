@@ -1,0 +1,179 @@
+{
+ "3": {
+  "heads": [
+   {
+    "layer": 0,
+    "head": 1,
+    "move_top": 0.8234710693359375,
+    "control_dims": 2,
+    "value_dims": 3,
+    "codewords": 16,
+    "purity_in_range": 0.9995814561843872,
+    "quant_ratio": 0.165610209107399,
+    "used": true
+   }
+  ],
+  "base": {
+   "128": {
+    "var_acc": 1.0,
+    "reg_acc": 1.0,
+    "seq_all_var_correct": 1.0,
+    "horizon": 128,
+    "var_acc_last_window": 1.0,
+    "var_acc_windows": [
+     1.0
+    ]
+   },
+   "512": {
+    "var_acc": 0.9780993461608887,
+    "reg_acc": 1.0,
+    "seq_all_var_correct": 0.3828125,
+    "horizon": 256,
+    "var_acc_last_window": 0.9562072157859802,
+    "var_acc_windows": [
+     1.0,
+     0.9562
+    ]
+   },
+   "2048": {
+    "var_acc": 0.8016084432601929,
+    "reg_acc": 1.0,
+    "seq_all_var_correct": 0.0,
+    "horizon": 256,
+    "var_acc_last_window": 0.7238979339599609,
+    "var_acc_windows": [
+     1.0,
+     0.9454,
+     0.7867,
+     0.754,
+     0.7392,
+     0.7288,
+     0.735,
+     0.7239
+    ]
+   },
+   "8192": {
+    "var_acc": 0.767800509929657,
+    "reg_acc": 0.9997010827064514,
+    "seq_all_var_correct": 0.0,
+    "horizon": 256,
+    "var_acc_last_window": 0.7565485239028931,
+    "var_acc_windows": [
+     1.0,
+     0.9408,
+     0.7958,
+     0.7458,
+     0.7492,
+     0.7524,
+     0.7683,
+     0.764,
+     0.7675,
+     0.7446,
+     0.7688,
+     0.7598,
+     0.747,
+     0.7464,
+     0.7415,
+     0.7633,
+     0.7698,
+     0.775,
+     0.7563,
+     0.7427,
+     0.7564,
+     0.7381,
+     0.7455,
+     0.7462,
+     0.7468,
+     0.751,
+     0.7506,
+     0.7511,
+     0.7685,
+     0.7278,
+     0.7372,
+     0.7565
+    ]
+   }
+  },
+  "snap": {
+   "128": {
+    "var_acc": 1.0,
+    "reg_acc": 1.0,
+    "seq_all_var_correct": 1.0,
+    "horizon": 128,
+    "var_acc_last_window": 1.0,
+    "var_acc_windows": [
+     1.0
+    ]
+   },
+   "512": {
+    "var_acc": 1.0,
+    "reg_acc": 1.0,
+    "seq_all_var_correct": 1.0,
+    "horizon": 512,
+    "var_acc_last_window": 1.0,
+    "var_acc_windows": [
+     1.0,
+     1.0
+    ]
+   },
+   "2048": {
+    "var_acc": 1.0,
+    "reg_acc": 1.0,
+    "seq_all_var_correct": 1.0,
+    "horizon": 2048,
+    "var_acc_last_window": 1.0,
+    "var_acc_windows": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   },
+   "8192": {
+    "var_acc": 1.0,
+    "reg_acc": 0.9996637105941772,
+    "seq_all_var_correct": 1.0,
+    "horizon": 8192,
+    "var_acc_last_window": 1.0,
+    "var_acc_windows": [
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0,
+     1.0
+    ]
+   }
+  }
+ }
+}

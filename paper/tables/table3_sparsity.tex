@@ -1,0 +1,19 @@
+\begin{table}[pos=htbp]
+  \centering
+  \caption{Temporal sparsity accuracy and end-to-end runtime ratio versus unsnapped inference across all $8$ held-out models at $L=1024$ ($S=8$).}
+  \label{tab:sparsity}
+  \begin{tabular}{lccccc}
+    \toprule
+    Snap cadence ($\Delta$) & Cuts ($1024$) & Mean acc. ($n=8$) & Final acc. ($n=8$) & Swap time ratio & Perm time ratio \\
+    \midrule
+    $\Delta=1$ (dense) & $1024$ & $1.000$ & $1.000$ & $6.30\times$ & $2.89\times$ \\
+    $\Delta=2$ & $512$ & $1.000$ & $1.000$ & $3.13\times$ & $1.38\times$ \\
+    $\Delta=4$ & $256$ & $1.000$ & $1.000$ & $1.49\times$ & $0.88\times$ \\
+    $\Delta=8$ & $128$ & $1.000$ & $1.000$ & $0.94\times$ & $0.81\times$ \\
+    $\Delta=16$ & $64$ & $0.999$ & $1.000$ & $0.84\times$ & $0.89\times$ \\
+    $\Delta=32$ & $32$ & $0.958$ & $0.910$ & $0.92\times$ & $1.01\times$ \\
+    $\Delta=64$ & $16$ & $0.793$ & $0.711$ & $1.01\times$ & $1.02\times$ \\
+    None ($\infty$) & $0$ & $0.368$ & $0.160$ & $1.00\times$ & $1.00\times$ \\
+    \bottomrule
+  \end{tabular}
+\end{table}

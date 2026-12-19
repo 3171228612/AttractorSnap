@@ -1,0 +1,20 @@
+snap_sparse seed 0  dense reveals: 8192: var 1.0000 reg 0.9967 all-correct 1.00  32768: var 1.0000 reg 0.9959 all-correct 1.00
+                    purity at statement ends [1.0, 607, 6], inside statements [0.7191, 3425, 29]  [purity, snaps, codewords used]
+snap_sparse seed 2  dense reveals: 8192: var 0.9999 reg 0.9979 all-correct 0.98  32768: var 0.9999 reg 0.9972 all-correct 0.94
+                    purity at statement ends [1.0, 607, 6], inside statements [0.6826, 3425, 28]  [purity, snaps, codewords used]
+snap_sparse seed 3  dense reveals: 8192: var 1.0000 reg 0.9985 all-correct 1.00  32768: var 1.0000 reg 0.9971 all-correct 1.00
+                    purity at statement ends [1.0, 607, 6], inside statements [0.7153, 3425, 28]  [purity, snaps, codewords used]
+snap_sparse seed 4  dense reveals: 8192: var 1.0000 reg 0.9992 all-correct 1.00  32768: var 1.0000 reg 0.9979 all-correct 1.00
+                    purity at statement ends [1.0, 607, 6], inside statements [0.6914, 3425, 24]  [purity, snaps, codewords used]
+snap_dense  seed 0  dense reveals: 8192: var 0.9999 reg 0.9973 all-correct 0.98  32768: var 1.0000 reg 0.9966 all-correct 1.00
+                    purity at statement ends [1.0, 607, 6], inside statements [0.7177, 3425, 29]  [purity, snaps, codewords used]
+snap_dense  seed 2  dense reveals: 8192: var 1.0000 reg 0.9990 all-correct 1.00  32768: var 0.9999 reg 0.9968 all-correct 0.94
+                    purity at statement ends [1.0, 607, 6], inside statements [0.6826, 3425, 28]  [purity, snaps, codewords used]
+snap_dense  seed 3  dense reveals: 8192: var 1.0000 reg 0.9964 all-correct 1.00  32768: var 1.0000 reg 0.9957 all-correct 1.00
+                    purity at statement ends [1.0, 607, 6], inside statements [0.7153, 3425, 28]  [purity, snaps, codewords used]
+snap_dense  seed 4  dense reveals: 8192: var 0.9999 reg 0.9987 all-correct 0.97  32768: var 0.9998 reg 0.9979 all-correct 0.81
+                    purity at statement ends [1.0, 607, 6], inside statements [0.6818, 3425, 24]  [purity, snaps, codewords used]
+ctrl_sparse seed 0  dense reveals: 8192: var 0.9997 reg 0.9998 all-correct 0.92  32768: var 0.9995 reg 0.9998 all-correct 0.81
+ctrl_sparse seed 2  dense reveals: 8192: var 0.9996 reg 0.9998 all-correct 0.88  32768: var 0.9987 reg 1.0000 all-correct 0.44
+ctrl_sparse seed 3  dense reveals: 8192: var 0.9968 reg 1.0000 all-correct 0.66  32768: var 0.9980 reg 0.9998 all-correct 0.56
+ctrl_sparse seed 4  dense reveals: 8192: var 0.9984 reg 0.9979 all-correct 0.75  32768: var 0.9978 reg 0.9979 all-correct 0.50

@@ -1,0 +1,25 @@
+{
+ "variant": "gru",
+ "seed": 1,
+ "train_seconds": 11.6,
+ "final_loss": 5.1749862905126065e-05,
+ "params": 75654,
+ "len_a": {
+  "length": 2048,
+  "state_perfect": 1.0,
+  "state_acc": {
+   "1-128": 1.0,
+   "129-512": 1.0,
+   "513-2048": 1.0
+  }
+ },
+ "len_b": {
+  "length": 8192,
+  "state_perfect": 1.0,
+  "state_acc": {
+   "1-128": 1.0,
+   "129-512": 1.0,
+   "513-8192": 1.0
+  }
+ }
+}

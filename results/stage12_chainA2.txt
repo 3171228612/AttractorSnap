@@ -1,0 +1,7 @@
+{"config": "a5_h6", "seed": 2, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 320, "errors_per_seq": 7399.203125, "train_seconds": 259.2}
+{"config": "a5_L2048", "seed": 0, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 4096, "errors_per_seq": 813.078125, "train_seconds": 234.3}
+{"config": "a5_L2048", "seed": 1, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 3200, "errors_per_seq": 1807.03125, "train_seconds": 164.8}
+{"config": "a5_L2048", "seed": 2, "phase1_acc": 0.997314453125, "final_train_acc": 1.0, "state_perfect": 0.0, "horizon": 4544, "errors_per_seq": 507.453125, "train_seconds": 161.6}
+{"config": "a5_L2048", "seed": 0, "state_perfect": 0.0, "horizon": 4096, "errors_per_seq": 55751.875}
+{"config": "a5_L2048", "seed": 1, "state_perfect": 0.0, "horizon": 3520, "errors_per_seq": 57577.6875}
+{"config": "a5_L2048", "seed": 2, "state_perfect": 0.0, "horizon": 4544, "errors_per_seq": 55336.75}

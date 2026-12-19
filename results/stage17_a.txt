@@ -1,0 +1,2 @@
+   run: stage13_repl.py --level B --run B:5 --n-var 3 --train-len 512 --batch 64 --steps 3000
+   run: stage16_labelfree.py all 5 --variant B

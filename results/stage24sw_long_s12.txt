@@ -1,0 +1,29 @@
+heads from stage19dsw_thr0.25_eq_K1024_v2_criteria_s12.json: L12H1 + L17H6
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+4 heads
+L12H1: 1024 codewords, distortion / variance 0.240, purity by state 0.998
+L15H1: 1024 codewords, distortion / variance 0.181, purity by state 0.086
+L17H5: 1024 codewords, distortion / variance 0.172, purity by state 0.083
+L17H6: 1024 codewords, distortion / variance 0.247, purity by state 0.998
+largest agreements between two heads: 0.388 0.176 0.026 0.024 0.020 0.019
+group 0: L12H1+L17H6  agreement inside 0.388-0.388, with other heads at most 0.026; joint clustering: 1024 codewords, purity by state 0.998
+group 1: L15H1+L17H5  agreement inside 0.176-0.176, with other heads at most 0.026; joint clustering: 1024 codewords, purity by state 0.087
+none    : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 0.582 final 0.109
+group 0 : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 0.964 final 0.906
+group 1 : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 0.660 final 0.297
+union   : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 1.000 final 1.000
+none    : transplant in range: follows P 1.000   (follows Q 0.203)
+group 0 : transplant in range: follows P 0.203   (follows Q 1.000)
+group 1 : transplant in range: follows P 1.000   (follows Q 0.203)
+union   : transplant in range: follows P 0.203   (follows Q 1.000)
+chosen by C (lowest follows P): group 0 = L12H1+L17H6
+chosen by B (highest mean on 512 commands): group 0 = L12H1+L17H6
+evaluation table, union: L12H1+L17H6 | L15H1+L17H5
+union  2048 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+union  2048 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+union  2048 commands, spacing  32: mean 1.000  final 1.000  all correct 1.00
+union  2048 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+union  4096 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+union  4096 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+union  4096 commands, spacing  32: mean 1.000  final 1.000  all correct 1.00
+union  4096 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00

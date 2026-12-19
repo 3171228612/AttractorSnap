@@ -1,0 +1,45 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+resumed at step 550 (stage 1, 50 steps in it)
+continuing stage18sw_s11: stages [(128, 16), (256, 32)], 416 optimizer steps per stage, at most 3328, 83 warm-up steps
+step 600  (256 commands, spacing 32, 100 steps in this stage)  loss 0.3210  answers 1.000 (last 1.000)  1459s
+step 700  (256 commands, spacing 32, 200 steps in this stage)  loss 0.3207  answers 1.000 (last 1.000)  1799s
+step 800  (256 commands, spacing 32, 300 steps in this stage)  loss 0.3204  answers 1.000 (last 1.000)  2146s
+step 900  (256 commands, spacing 32, 400 steps in this stage)  loss 0.3208  answers 0.990 (last 0.938)  2489s
+step 1000  (256 commands, spacing 32, 500 steps in this stage)  loss 0.3209  answers 1.000 (last 1.000)  2851s
+stage (256, 32) ended after 500 steps (18000 traces)
+peak GPU memory 4644 MiB
+base     seed 11     64 commands, spacing   1 (  1434 tokens,   64 reveals): mean 1.000  final 1.000  all correct 1.00
+base     seed 11     64 commands, spacing   8 (   706 tokens,    8 reveals): mean 1.000  final 1.000  all correct 1.00
+base     seed 11     64 commands, spacing  16 (   654 tokens,    4 reveals): mean 1.000  final 1.000  all correct 1.00
+base     seed 11     64 commands, spacing  32 (   628 tokens,    2 reveals): mean 1.000  final 1.000  all correct 1.00
+base     seed 11     64 commands, spacing  64 (   615 tokens,    1 reveals): mean 1.000  final 1.000  all correct 1.00
+base     seed 11    128 commands, spacing   1 (  2842 tokens,  128 reveals): mean 0.981  final 0.938  all correct 0.31
+base     seed 11    128 commands, spacing   8 (  1386 tokens,   16 reveals): mean 1.000  final 1.000  all correct 1.00
+base     seed 11    128 commands, spacing  16 (  1282 tokens,    8 reveals): mean 1.000  final 1.000  all correct 1.00
+base     seed 11    128 commands, spacing  32 (  1230 tokens,    4 reveals): mean 1.000  final 1.000  all correct 1.00
+base     seed 11    128 commands, spacing  64 (  1204 tokens,    2 reveals): mean 1.000  final 1.000  all correct 1.00
+base     seed 11    256 commands, spacing   1 (  5658 tokens,  256 reveals): mean 0.746  final 0.266  all correct 0.00
+base     seed 11    256 commands, spacing   8 (  2746 tokens,   32 reveals): mean 1.000  final 0.984  all correct 0.98
+base     seed 11    256 commands, spacing  16 (  2538 tokens,   16 reveals): mean 1.000  final 1.000  all correct 1.00
+base     seed 11    256 commands, spacing  32 (  2434 tokens,    8 reveals): mean 1.000  final 1.000  all correct 1.00
+base     seed 11    256 commands, spacing  64 (  2382 tokens,    4 reveals): mean 1.000  final 1.000  all correct 1.00
+base     seed 11    512 commands, spacing   1 ( 11290 tokens,  512 reveals): mean 0.478  final 0.281  all correct 0.00
+base     seed 11    512 commands, spacing   8 (  5466 tokens,   64 reveals): mean 0.967  final 0.781  all correct 0.36
+base     seed 11    512 commands, spacing  16 (  5050 tokens,   32 reveals): mean 0.993  final 0.969  all correct 0.81
+base     seed 11    512 commands, spacing  32 (  4842 tokens,   16 reveals): mean 0.996  final 0.953  all correct 0.94
+base     seed 11    512 commands, spacing  64 (  4738 tokens,    8 reveals): mean 0.998  final 0.984  all correct 0.98
+base     seed 11   1024 commands, spacing   1 ( 22554 tokens, 1024 reveals): mean 0.333  final 0.172  all correct 0.00
+base     seed 11   1024 commands, spacing   8 ( 10906 tokens,  128 reveals): mean 0.717  final 0.250  all correct 0.00
+base     seed 11   1024 commands, spacing  16 ( 10074 tokens,   64 reveals): mean 0.822  final 0.391  all correct 0.00
+base     seed 11   1024 commands, spacing  32 (  9658 tokens,   32 reveals): mean 0.879  final 0.391  all correct 0.06
+base     seed 11   1024 commands, spacing  64 (  9450 tokens,   16 reveals): mean 0.896  final 0.578  all correct 0.28
+base     seed 11   2048 commands, spacing   1 ( 45082 tokens, 2048 reveals): mean 0.270  final 0.141  all correct 0.00
+base     seed 11   2048 commands, spacing   8 ( 21786 tokens,  256 reveals): mean 0.456  final 0.266  all correct 0.00
+base     seed 11   2048 commands, spacing  16 ( 20122 tokens,  128 reveals): mean 0.544  final 0.281  all correct 0.00
+base     seed 11   2048 commands, spacing  32 ( 19290 tokens,   64 reveals): mean 0.575  final 0.234  all correct 0.00
+base     seed 11   2048 commands, spacing  64 ( 18874 tokens,   32 reveals): mean 0.639  final 0.281  all correct 0.00
+base     seed 11   4096 commands, spacing   1 ( 90138 tokens, 4096 reveals): mean 0.236  final 0.125  all correct 0.00
+base     seed 11   4096 commands, spacing   8 ( 43546 tokens,  512 reveals): mean 0.332  final 0.141  all correct 0.00
+base     seed 11   4096 commands, spacing  16 ( 40218 tokens,  256 reveals): mean 0.357  final 0.250  all correct 0.00
+base     seed 11   4096 commands, spacing  32 ( 38554 tokens,  128 reveals): mean 0.402  final 0.125  all correct 0.00
+base     seed 11   4096 commands, spacing  64 ( 37722 tokens,   64 reveals): mean 0.399  final 0.203  all correct 0.00

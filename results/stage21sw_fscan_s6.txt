@@ -1,0 +1,10 @@
+heads from stage19dsw_thr0.25_eq_K1024_v2_criteria_s6.json: L17H5
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+1 heads
+L17H5: 1024 codewords, distortion / variance 0.132, purity by state 1.000
+largest agreements between two heads: 
+group 0: L17H5  agreement inside nan-nan, with other heads at most nan; joint clustering: 1024 codewords, purity by state 1.000
+fscan 1024 commands, spacing 64, stops after commands 512, 576, ..., 1152 answers; state heads L17H5 snapped
+  nothing replaced: right 0.9436 (a digit 0.9436);  all 143 other heads replaced: right 1.0000 (a digit 1.0000)
+  round 1: best L16H6 1.0000  L17H7 1.0000  L16H3 0.9991  L16H5 0.9635  L14H1 0.9566  L17H1 0.9540  L16H0 0.9531  L1H4 0.9505   | median 0.9436, lowest L17H0 0.9071
+  selected: L16H6; right 1.0000

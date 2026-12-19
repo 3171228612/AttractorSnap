@@ -1,0 +1,6 @@
+{"config": "s3_L2048b", "seed": 0, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 1.0, "horizon": 8192, "errors_per_seq": 0.0, "train_seconds": 571.7}
+{"config": "s3_L2048b", "seed": 1, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 1.0, "horizon": 8192, "errors_per_seq": 0.0, "train_seconds": 544.6}
+{"config": "s3_L2048b", "seed": 2, "phase1_acc": 1.0, "final_train_acc": 1.0, "state_perfect": 1.0, "horizon": 8192, "errors_per_seq": 0.0, "train_seconds": 548.6}
+{"config": "s3_L2048b", "seed": 0, "state_perfect": 0.0, "horizon": 21952, "errors_per_seq": 20821.9375}
+{"config": "s3_L2048b", "seed": 1, "state_perfect": 0.0, "horizon": 11008, "errors_per_seq": 22481.5625}
+{"config": "s3_L2048b", "seed": 2, "state_perfect": 0.0, "horizon": 12160, "errors_per_seq": 27578.25}

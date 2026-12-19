@@ -1,0 +1,1 @@
+{"variant": "B", "seed": 8, "train_seconds": 4943.6, "eval": {"512": {"var_acc": 1.0, "reg_acc": 1.0, "seq_all_var_correct": 1.0, "horizon": 512, "var_acc_last_window": 1.0}}}

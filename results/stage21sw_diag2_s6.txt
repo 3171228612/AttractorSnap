@@ -1,0 +1,27 @@
+heads from stage19dsw_thr0.25_eq_K1024_v2_criteria_s6.json: L17H5
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+1 heads
+L17H5: 1024 codewords, distortion / variance 0.132, purity by state 1.000
+largest agreements between two heads: 
+group 0: L17H5  agreement inside nan-nan, with other heads at most nan; joint clustering: 1024 codewords, purity by state 1.000
+diagnostic: 1024 codewords used in the fit; fit memories whose codeword stands for their state 1.0000
+diag   512 commands, spacing  64, snap: tokens printed in place of the answer: {'variable 4': 13, 'variable 1': 4}
+diag   512 commands, spacing  64, snap: answers 0.967 (final 0.922); state right at 1.0000 of the snaps; traces whose state is ever wrong 0.000, after the first wrong snap wrong at None
+     wrong answers 17 of 512: state right 17, state wrong and answer follows it 0, state wrong and answer differs 0; right answers with a wrong state 0; wrong answers that are digits 0.0
+     state right by eighth of the trace: 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+     answers right by eighth:            1.000 1.000 0.984 0.984 0.969 0.969 0.906 0.922
+diag   512 commands, spacing  64, none: tokens printed in place of the answer: {'digit 2': 63, 'variable 1': 45, 'variable 4': 33, 'digit 4': 7, 'digit 0': 5, 'digit 3': 5}
+diag   512 commands, spacing  64, none: answers 0.682 (final 0.344); state right at 0.7895 of the snaps; traces whose state is ever wrong 1.000, after the first wrong snap wrong at 0.549
+     wrong answers 163 of 512: state right 72, state wrong and answer follows it 24, state wrong and answer differs 67; right answers with a wrong state 44; wrong answers that are digits 0.5030674846625767
+     state right by eighth of the trace: 1.000 1.000 0.998 0.965 0.875 0.699 0.483 0.296
+     answers right by eighth:            1.000 0.969 0.859 0.734 0.641 0.516 0.391 0.344
+diag  1024 commands, spacing  64, snap: tokens printed in place of the answer: {'variable 1': 25, 'variable 4': 14, 'variable 3': 1}
+diag  1024 commands, spacing  64, snap: answers 0.961 (final 0.953); state right at 1.0000 of the snaps; traces whose state is ever wrong 0.000, after the first wrong snap wrong at None
+     wrong answers 40 of 1024: state right 40, state wrong and answer follows it 0, state wrong and answer differs 0; right answers with a wrong state 0; wrong answers that are digits 0.0
+     state right by eighth of the trace: 1.000 1.000 1.000 1.000 1.000 1.000 1.000 1.000
+     answers right by eighth:            0.992 0.977 0.977 0.938 0.961 0.953 0.922 0.969
+diag  1024 commands, spacing  64, none: tokens printed in place of the answer: {'digit 2': 235, 'variable 1': 173, 'variable 4': 83, 'digit 3': 32, 'digit 4': 24, 'digit 0': 17}
+diag  1024 commands, spacing  64, none: answers 0.435 (final 0.156); state right at 0.4046 of the snaps; traces whose state is ever wrong 1.000, after the first wrong snap wrong at 0.841
+     wrong answers 579 of 1024: state right 78, state wrong and answer follows it 126, state wrong and answer differs 375; right answers with a wrong state 139; wrong answers that are digits 0.5492227979274611
+     state right by eighth of the trace: 1.000 0.958 0.741 0.326 0.114 0.053 0.031 0.015
+     answers right by eighth:            0.977 0.844 0.594 0.359 0.195 0.203 0.117 0.188

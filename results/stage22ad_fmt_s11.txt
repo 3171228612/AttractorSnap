@@ -1,0 +1,9 @@
+heads from stage19dad_thr0.25_eq_K1024_v2_criteria_s11.json: L15H6
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+1 heads
+L15H6: 1024 codewords, distortion / variance 0.238, purity by state 0.997
+largest agreements between two heads: 
+group 0: L15H6  agreement inside nan-nan, with other heads at most nan; joint clustering: 1024 codewords, purity by state 0.997
+format check, 1024 commands, a print after every  1: a digit is printed at 0.9998 of the answers (last quarter 1.0000); right answers, printout only: 0.9998
+format check, 1024 commands, a print after every  8: a digit is printed at 1.0000 of the answers (last quarter 1.0000); right answers, printout only: 1.0000
+format check, 1024 commands, a print after every 64: a digit is printed at 1.0000 of the answers (last quarter 1.0000); right answers, printout only: 1.0000

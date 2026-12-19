@@ -1,0 +1,58 @@
+0 already done, 7 to run
+started a5_c32:0, free RAM 18.1 GB
+finished a5_c32:0 (exit 0), free RAM 16.7 GB
+started a5_none:0, free RAM 16.7 GB
+finished a5_none:0 (exit 0), free RAM 17.8 GB
+started a5_c32:1, free RAM 17.8 GB
+finished a5_c32:1 (exit 0), free RAM 17.8 GB
+started a5_none:1, free RAM 17.8 GB
+finished a5_none:1 (exit 0), free RAM 17.8 GB
+started a5_c32:2, free RAM 17.8 GB
+finished a5_c32:2 (exit 0), free RAM 18.0 GB
+started a5_none:2, free RAM 18.0 GB
+finished a5_none:2 (exit 0), free RAM 18.0 GB
+started a5_f32:0, free RAM 18.0 GB
+finished a5_f32:0 (exit 0), free RAM 18.0 GB
+all done
+0 already done, 7 to run
+started a5_z64:2, free RAM 19.6 GB
+finished a5_z64:2 (exit 0), free RAM 17.9 GB
+started a5_z8:0, free RAM 17.9 GB
+finished a5_z8:0 (exit 0), free RAM 18.1 GB
+started a5_z8:1, free RAM 18.1 GB
+finished a5_z8:1 (exit 0), free RAM 18.0 GB
+started a5_o32:2, free RAM 18.0 GB
+finished a5_o32:2 (exit 0), free RAM 18.1 GB
+started a5_z64:3, free RAM 18.1 GB
+finished a5_z64:3 (exit 0), free RAM 18.1 GB
+started a5_z8:2, free RAM 18.1 GB
+finished a5_z8:2 (exit 0), free RAM 18.0 GB
+started a5_z64:4, free RAM 18.0 GB
+finished a5_z64:4 (exit 0), free RAM 18.1 GB
+all done
+{"name": "a5_z64", "seed": 0, "train_k": 64, "len65536": {"perfect": 1.0, "errors_per_seq": 0.0, "acc_last_8192": 1.0}, "test_k": {"8": {"perfect": 1.0, "acc": 1.0}, "16": {"perfect": 1.0, "acc": 1.0}, "32": {"perfect": 1.0, "acc": 1.0}, "64": {"perfect": 1.0, "acc": 1.0}, "128": {"perfect": 0.640625, "acc": 0.9997367858886719}, "256": {"perfect": 0.0, "acc": 0.9834709167480469}}}
+{"name": "a5_z64", "seed": 1, "train_k": 64, "len65536": {"perfect": 1.0, "errors_per_seq": 0.0, "acc_last_8192": 1.0}, "test_k": {"8": {"perfect": 1.0, "acc": 1.0}, "16": {"perfect": 1.0, "acc": 1.0}, "32": {"perfect": 1.0, "acc": 1.0}, "64": {"perfect": 1.0, "acc": 1.0}, "128": {"perfect": 0.7109375, "acc": 0.9998550415039062}, "256": {"perfect": 0.0, "acc": 0.9881591796875}}}
+{"name": "a5_z64", "seed": 2, "train_k": 64, "len65536": {"perfect": 1.0, "errors_per_seq": 0.0, "acc_last_8192": 1.0}, "test_k": {"8": {"perfect": 1.0, "acc": 1.0}, "16": {"perfect": 1.0, "acc": 1.0}, "32": {"perfect": 1.0, "acc": 1.0}, "64": {"perfect": 1.0, "acc": 1.0}, "128": {"perfect": 0.7109375, "acc": 0.9997940063476562}, "256": {"perfect": 0.0, "acc": 0.9877166748046875}}}
+{"name": "a5_z64", "seed": 3, "train_k": 64, "len65536": {"perfect": 1.0, "errors_per_seq": 0.0, "acc_last_8192": 1.0}, "test_k": {"8": {"perfect": 1.0, "acc": 1.0}, "16": {"perfect": 1.0, "acc": 1.0}, "32": {"perfect": 1.0, "acc": 1.0}, "64": {"perfect": 1.0, "acc": 1.0}, "128": {"perfect": 0.734375, "acc": 0.9998207092285156}, "256": {"perfect": 0.0, "acc": 0.9865837097167969}}}
+{"name": "a5_z64", "seed": 4, "train_k": 64, "len65536": {"perfect": 0.9375, "errors_per_seq": 0.0625, "acc_last_8192": 1.0}, "test_k": {"8": {"perfect": 1.0, "acc": 1.0}, "16": {"perfect": 1.0, "acc": 1.0}, "32": {"perfect": 1.0, "acc": 1.0}, "64": {"perfect": 1.0, "acc": 1.0}, "128": {"perfect": 0.734375, "acc": 0.9998435974121094}, "256": {"perfect": 0.0, "acc": 0.9889602661132812}}}
+{"name": "a5_z8", "seed": 0, "train_k": 8, "len65536": {"perfect": 1.0, "errors_per_seq": 0.0, "acc_last_8192": 1.0}, "test_k": {"8": {"perfect": 1.0, "acc": 1.0}, "16": {"perfect": 1.0, "acc": 1.0}, "32": {"perfect": 1.0, "acc": 1.0}, "64": {"perfect": 0.7109375, "acc": 0.9998321533203125}, "128": {"perfect": 0.0, "acc": 0.9913101196289062}, "256": {"perfect": 0.0, "acc": 0.9284934997558594}}}
+{"name": "a5_z8", "seed": 1, "train_k": 8, "len65536": {"perfect": 1.0, "errors_per_seq": 0.0, "acc_last_8192": 1.0}, "test_k": {"8": {"perfect": 1.0, "acc": 1.0}, "16": {"perfect": 1.0, "acc": 1.0}, "32": {"perfect": 1.0, "acc": 1.0}, "64": {"perfect": 0.765625, "acc": 0.9998626708984375}, "128": {"perfect": 0.0, "acc": 0.9938201904296875}, "256": {"perfect": 0.0, "acc": 0.94512939453125}}}
+{"name": "a5_z8", "seed": 2, "train_k": 8, "len65536": {"perfect": 1.0, "errors_per_seq": 0.0, "acc_last_8192": 1.0}, "test_k": {"8": {"perfect": 1.0, "acc": 1.0}, "16": {"perfect": 1.0, "acc": 1.0}, "32": {"perfect": 1.0, "acc": 1.0}, "64": {"perfect": 0.7890625, "acc": 0.9998893737792969}, "128": {"perfect": 0.0, "acc": 0.9936790466308594}, "256": {"perfect": 0.0, "acc": 0.9412078857421875}}}
+{"name": "a5_o32", "seed": 0, "train_k": 32, "len65536": {"perfect": 0.0, "errors_per_seq": 3.9375, "acc_last_8192": 0.9999542236328125}, "test_k": {"8": {"perfect": 1.0, "acc": 1.0}, "16": {"perfect": 0.9921875, "acc": 0.9999961853027344}, "32": {"perfect": 0.953125, "acc": 0.9999732971191406}, "64": {"perfect": 0.3828125, "acc": 0.9993858337402344}, "128": {"perfect": 0.0, "acc": 0.9878349304199
+{"name": "a5_o32", "seed": 1, "train_k": 32, "len65536": {"perfect": 1.0, "errors_per_seq": 0.0, "acc_last_8192": 1.0}, "test_k": {"8": {"perfect": 1.0, "acc": 1.0}, "16": {"perfect": 1.0, "acc": 1.0}, "32": {"perfect": 1.0, "acc": 1.0}, "64": {"perfect": 0.828125, "acc": 0.9999122619628906}, "128": {"perfect": 0.0, "acc": 0.9953536987304688}, "256": {"perfect": 0.0, "acc": 0.9527206420898438}}}
+{"name": "a5_o32", "seed": 2, "train_k": 32, "len65536": {"perfect": 0.0, "errors_per_seq": 4.375, "acc_last_8192": 0.9999237060546875}, "test_k": {"8": {"perfect": 0.984375, "acc": 0.9999923706054688}, "16": {"perfect": 0.9765625, "acc": 0.9999885559082031}, "32": {"perfect": 0.9296875, "acc": 0.9999656677246094}, "64": {"perfect": 0.3203125, "acc": 0.9994735717773438}, "128": {"perfect": 0.0, "a
+{"name": "a5_o32", "seed": 3, "train_k": 32, "len65536": {"perfect": 1.0, "errors_per_seq": 0.0, "acc_last_8192": 1.0}, "test_k": {"8": {"perfect": 1.0, "acc": 1.0}, "16": {"perfect": 1.0, "acc": 1.0}, "32": {"perfect": 1.0, "acc": 1.0}, "64": {"perfect": 0.828125, "acc": 0.9999046325683594}, "128": {"perfect": 0.0, "acc": 0.9941253662109375}, "256": {"perfect": 0.0, "acc": 0.9371871948242188}}}
+{"name": "a5_o32", "seed": 4, "train_k": 32, "len65536": {"perfect": 0.0, "errors_per_seq": 570.5625, "acc_last_8192": 0.9916152954101562}, "test_k": {"8": {"perfect": 0.6640625, "acc": 0.9997711181640625}, "16": {"perfect": 0.515625, "acc": 0.9996261596679688}, "32": {"perfect": 0.171875, "acc": 0.9990425109863281}, "64": {"perfect": 0.0, "acc": 0.9957847595214844}, "128": {"perfect": 0.0, "acc":
+0 already done, 5 to run
+started a5_c32:3, free RAM 15.3 GB
+finished a5_c32:3 (exit 0), free RAM 15.6 GB
+started a5_none:3, free RAM 15.6 GB
+finished a5_none:3 (exit 0), free RAM 16.0 GB
+started a5_c32:4, free RAM 16.0 GB
+finished a5_c32:4 (exit 0), free RAM 16.8 GB
+started a5_none:4, free RAM 16.8 GB
+finished a5_none:4 (exit 0), free RAM 16.9 GB
+started a5_f32:1, free RAM 16.9 GB
+finished a5_f32:1 (exit 0), free RAM 17.2 GB
+all done
+chain A done

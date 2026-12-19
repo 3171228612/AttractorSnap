@@ -1,0 +1,22 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+continuing stage18sw_s10: stages [(128, 16), (256, 32)], 416 optimizer steps per stage, at most 3328, 83 warm-up steps
+stage (128, 16): 1282 tokens per trace, 3 traces x 12 accumulation steps
+step 100  (128 commands, spacing 16, 100 steps in this stage)  loss 0.3104  answers 0.996 (last 0.984)  233s
+step 200  (128 commands, spacing 16, 200 steps in this stage)  loss 0.3102  answers 0.992 (last 0.953)  430s
+step 300  (128 commands, spacing 16, 300 steps in this stage)  loss 0.3451  answers 0.240 (last 0.203)  618s
+step 400  (128 commands, spacing 16, 400 steps in this stage)  loss 0.3195  answers 0.236 (last 0.328)  819s
+step 500  (128 commands, spacing 16, 500 steps in this stage)  loss 0.3205  answers 0.213 (last 0.234)  1009s
+step 600  (128 commands, spacing 16, 600 steps in this stage)  loss 0.3194  answers 0.217 (last 0.156)  1219s
+step 700  (128 commands, spacing 16, 700 steps in this stage)  loss 0.3199  answers 0.174 (last 0.172)  1439s
+step 800  (128 commands, spacing 16, 800 steps in this stage)  loss 0.3200  answers 0.209 (last 0.266)  1635s
+step 900  (128 commands, spacing 16, 900 steps in this stage)  loss 0.3203  answers 0.205 (last 0.188)  1835s
+step 1000  (128 commands, spacing 16, 1000 steps in this stage)  loss 0.3195  answers 0.184 (last 0.172)  2043s
+step 1100  (128 commands, spacing 16, 1100 steps in this stage)  loss 0.3198  answers 0.199 (last 0.203)  2251s
+VRAM 13850 MiB: stopped my WSL process
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+resumed at step 1100 (stage 0, 1100 steps in it)
+continuing stage18sw_s10: stages [(128, 16), (256, 32)], 416 optimizer steps per stage, at most 3328, 83 warm-up steps
+VRAM 13777 MiB: stopped my WSL process
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+resumed at step 1150 (stage 0, 1150 steps in it)
+continuing stage18sw_s10: stages [(128, 16), (256, 32)], 416 optimizer steps per stage, at most 3328, 83 warm-up steps

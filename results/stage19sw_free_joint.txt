@@ -1,0 +1,19 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+4 heads: L10H6 L12H6 L12H7 L14H6
+L10H6: 256 codewords, distortion / variance 0.519, purity by state 0.827
+L12H6: 256 codewords, distortion / variance 0.542, purity by state 0.922
+L12H7: 256 codewords, distortion / variance 0.334, purity by state 0.999
+L14H6: 256 codewords, distortion / variance 0.350, purity by state 0.913
+joint: 256 codewords, purity by state 0.997
+10.6+12.6+12.7+14.6_joint K256 every 1     64 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+10.6+12.6+12.7+14.6_joint K256 every 1     64 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+10.6+12.6+12.7+14.6_joint K256 every 1     64 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+10.6+12.6+12.7+14.6_joint K256 every 1    256 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+10.6+12.6+12.7+14.6_joint K256 every 1    256 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+10.6+12.6+12.7+14.6_joint K256 every 1    256 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+10.6+12.6+12.7+14.6_joint K256 every 1    512 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+10.6+12.6+12.7+14.6_joint K256 every 1    512 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+10.6+12.6+12.7+14.6_joint K256 every 1    512 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+10.6+12.6+12.7+14.6_joint K256 every 1   1024 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+10.6+12.6+12.7+14.6_joint K256 every 1   1024 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+10.6+12.6+12.7+14.6_joint K256 every 1   1024 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00

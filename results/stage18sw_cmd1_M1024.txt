@@ -1,0 +1,52 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+cmd1_M1024: 34 heads snapped: L0H0 1d 1024cw q0.145; L0H1 1d 1024cw q0.166; L0H2 2d 1024cw q0.346; L0H3 1d 1024cw q0.211; L0H4 1d 1024cw q0.142; L8H2 1d 1024cw q0.142; L10H6 7d 1024cw q0.267; L10H7 1d 1024cw q0.245; L11H5 1d 1024cw q0.248; L12H1 2d 1024cw q0.194; L12H6 2d 1024cw q0.406; L12H7 2d 1024cw q0.143; L13H2 1d 1024cw q0.255; L13H3 1d 1024cw q0.214; L13H6 2d 1024cw q0.009; L14H4 4d 1024cw q0.298; L14H5 2d 1024cw q0.249; L14H6 2d 1024cw q0.275; L15H0 4d 1024cw q0.356; L15H3 4d 1024cw q0.472; L15H6 4d 1024cw q0.012; L15H7 5d 1024cw q0.050; L16H1 1d 1024cw q0.081; L16H2 2d 1024cw q0.148; L16H3 1d 1024cw q0.207; L16H5 2d 1024cw q0.109; L16H6 2d 1024cw q0.299; L16H7 1d 1024cw q0.243; L17H2 1d 1024cw q0.281; L17H3 2d 1024cw q0.020; L17H4 3d 1024cw q0.207; L17H5 2d 1024cw q0.213; L17H6 2d 1024cw q0.226; L17H7 3d 1024cw q0.278
+   L0H0: purity 0.200, 907 codewords used, 120 states seen
+   L0H1: purity 0.194, 868 codewords used, 120 states seen
+   L0H2: purity 0.187, 798 codewords used, 120 states seen
+   L0H3: purity 0.190, 841 codewords used, 120 states seen
+   L0H4: purity 0.191, 856 codewords used, 120 states seen
+   L8H2: purity 0.202, 917 codewords used, 120 states seen
+   L10H6: purity 0.995, 983 codewords used, 120 states seen
+   L10H7: purity 0.198, 927 codewords used, 120 states seen
+   L11H5: purity 0.190, 902 codewords used, 120 states seen
+   L12H1: purity 0.191, 938 codewords used, 120 states seen
+   L12H6: purity 0.209, 946 codewords used, 120 states seen
+   L12H7: purity 0.220, 980 codewords used, 120 states seen
+   L13H2: purity 0.203, 950 codewords used, 120 states seen
+   L13H3: purity 0.206, 958 codewords used, 120 states seen
+   L13H6: purity 0.211, 953 codewords used, 120 states seen
+   L14H4: purity 0.198, 952 codewords used, 120 states seen
+   L14H5: purity 0.208, 903 codewords used, 120 states seen
+   L14H6: purity 0.226, 996 codewords used, 120 states seen
+   L15H0: purity 0.206, 963 codewords used, 120 states seen
+   L15H3: purity 0.203, 924 codewords used, 120 states seen
+   L15H6: purity 0.214, 976 codewords used, 120 states seen
+   L15H7: purity 0.210, 1000 codewords used, 120 states seen
+   L16H1: purity 0.207, 985 codewords used, 120 states seen
+   L16H2: purity 0.207, 969 codewords used, 120 states seen
+   L16H3: purity 0.200, 940 codewords used, 120 states seen
+   L16H5: purity 0.205, 985 codewords used, 120 states seen
+   L16H6: purity 0.195, 918 codewords used, 120 states seen
+   L16H7: purity 0.208, 915 codewords used, 120 states seen
+   L17H2: purity 0.203, 938 codewords used, 120 states seen
+   L17H3: purity 0.216, 982 codewords used, 120 states seen
+   L17H4: purity 0.204, 980 codewords used, 120 states seen
+   L17H5: purity 0.197, 951 codewords used, 120 states seen
+   L17H6: purity 0.196, 936 codewords used, 120 states seen
+   L17H7: purity 0.197, 954 codewords used, 120 states seen
+cmd1_M1024        64 commands, spacing   1: mean 0.968  final 0.906  all correct 0.53
+cmd1_M1024        64 commands, spacing   8: mean 0.996  final 1.000  all correct 0.97
+cmd1_M1024        64 commands, spacing  16: mean 1.000  final 1.000  all correct 1.00
+cmd1_M1024        64 commands, spacing  64: mean 0.984  final 0.984  all correct 0.98
+cmd1_M1024       128 commands, spacing   1: mean 0.877  final 0.625  all correct 0.08
+cmd1_M1024       128 commands, spacing   8: mean 0.933  final 0.734  all correct 0.58
+cmd1_M1024       128 commands, spacing  16: mean 0.928  final 0.750  all correct 0.67
+cmd1_M1024       128 commands, spacing  64: mean 0.883  final 0.781  all correct 0.78
+cmd1_M1024       256 commands, spacing   1: mean 0.676  final 0.375  all correct 0.00
+cmd1_M1024       256 commands, spacing   8: mean 0.782  final 0.344  all correct 0.06
+cmd1_M1024       256 commands, spacing  16: mean 0.760  final 0.547  all correct 0.14
+cmd1_M1024       256 commands, spacing  64: mean 0.750  final 0.438  all correct 0.28
+cmd1_M1024       512 commands, spacing   1: mean 0.460  final 0.156  all correct 0.00
+cmd1_M1024       512 commands, spacing   8: mean 0.532  final 0.203  all correct 0.00
+cmd1_M1024       512 commands, spacing  16: mean 0.525  final 0.234  all correct 0.00
+cmd1_M1024       512 commands, spacing  64: mean 0.482  final 0.188  all correct 0.02

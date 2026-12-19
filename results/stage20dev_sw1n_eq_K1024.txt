@@ -1,0 +1,14 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+4 heads
+L15H0: 1024 codewords, distortion / variance 0.285, purity by state 0.999
+L15H7: 1024 codewords, distortion / variance 0.576, purity by state 0.300
+L16H1: 1024 codewords, distortion / variance 0.575, purity by state 0.775
+L17H7: 1024 codewords, distortion / variance 0.457, purity by state 0.969
+largest agreements between two heads: 0.313 0.228 0.190 0.184 0.156 0.089
+group 0: L15H0+L15H7+L16H1+L17H7  agreement inside 0.089-0.313, with other heads at most nan; joint clustering: 1024 codewords, purity by state 0.962
+none    : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 0.700 final 0.234
+group 0 : snap in range (64 commands) mean 1.000 final 1.000   snap on 512 commands mean 1.000 final 1.000
+none    : transplant in range: follows P 1.000   (follows Q 0.203)
+group 0 : transplant in range: follows P 0.203   (follows Q 1.000)
+chosen by C (lowest follows P): group 0 = L15H0+L15H7+L16H1+L17H7
+chosen by B (highest mean on 512 commands): group 0 = L15H0+L15H7+L16H1+L17H7

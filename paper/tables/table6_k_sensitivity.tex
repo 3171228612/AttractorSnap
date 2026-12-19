@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+  \centering
+  \caption{Codebook capacity sensitivity ($K \in \{128, 256, 512, 1024, 2048\}$) on four held-out checkpoints (Stage~26 Exp-C), reporting $L=64$ cluster purity over $512$ fit traces and $L=1024, S=8$ evaluation under sparse cadence $\Delta=8$ (Final / All-correct).}
+  \label{tab:ksensitivity}
+  \footnotesize
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{lcccccccc}
+    \toprule
+    $K$ & Mean purity & Mean Final & Mean All-corr. & \texttt{sw\_s9} & \texttt{sw\_s10} & \texttt{ad\_s9} & \texttt{ad\_s10} \\
+    \midrule
+    $128$ & $0.8992$ & $0.363$ & $0.000$ & $0.219 / 0.00$ & $0.422 / 0.00$ & $0.391 / 0.00$ & $0.422 / 0.00$ \\
+    $256$ & $0.9960$ & $0.961$ & $0.820$ & $1.000 / 1.00$ & $0.844 / 0.30$ & $1.000 / 1.00$ & $1.000 / 0.98$ \\
+    $512$ & $0.9970$ & $1.000$ & $1.000$ & $1.000 / 1.00$ & $1.000 / 1.00$ & $1.000 / 1.00$ & $1.000 / 1.00$ \\
+    $1024$ & $0.9927$ & $1.000$ & $1.000$ & $1.000 / 1.00$ & $1.000 / 1.00$ & $1.000 / 1.00$ & $1.000 / 1.00$ \\
+    $2048$ & $0.9815$ & $1.000$ & $1.000$ & $1.000 / 1.00$ & $1.000 / 1.00$ & $1.000 / 1.00$ & $1.000 / 1.00$ \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}

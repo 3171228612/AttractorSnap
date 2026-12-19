@@ -1,0 +1,35 @@
+# Exclude large binary model weights (~12 GB) and generated archives
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.ckpt
+*.zip
+
+# Python cache and editor artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# LaTeX intermediate build files
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.toc
+paper/*.fls
+paper/*.fdb_latexmk
+paper/*.synctex.gz
+paper/pdf_preview/
+paper/figs/preview/
+paper/_check/
+paper/main.abs
+
+# Keep submission packages out of the code repository if not desired
+# (Comment out the next line if you want to version PDFs/packages too)
+submission/

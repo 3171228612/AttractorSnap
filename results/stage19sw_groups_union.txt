@@ -1,0 +1,18 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+34 heads from the movement spectrum
+largest agreements between two heads: 0.596 0.592 0.583 0.490 0.472 0.466 0.388 0.378 0.343 0.206 0.203 0.199
+group 0: L10H6+L12H6+L12H7+L14H6  agreement inside 0.466-0.596, with other heads at most 0.025; joint clustering: 256 codewords, purity by state 0.997
+group 1: L15H6+L15H7+L17H3  agreement inside 0.343-0.388, with other heads at most 0.182; joint clustering: 256 codewords, purity by state 0.065
+evaluation table, union: L10H6+L12H6+L12H7+L14H6 | L15H6+L15H7+L17H3
+union    64 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+union    64 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+union    64 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+union   256 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+union   256 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+union   256 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+union   512 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+union   512 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+union   512 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00
+union  1024 commands, spacing   1: mean 1.000  final 1.000  all correct 1.00
+union  1024 commands, spacing   8: mean 1.000  final 1.000  all correct 1.00
+union  1024 commands, spacing  64: mean 1.000  final 1.000  all correct 1.00

@@ -1,0 +1,30 @@
+== seed 0: snapped heads layer 0 head 0 (3 control dims, 4 value dims, 16 codewords, purity 1.000, quant ratio 0.0402, used); layer 0 head 2 (1 control dims, 29 value dims, 16 codewords, purity 0.187, quant ratio 0.5994, used)
+   length   128: variable answers 1.0000 -> 1.0000   all correct 1.00 -> 1.00   horizon 128 -> 128   last window 1.000 -> 1.000   registers 1.000 -> 1.000
+   length   512: variable answers 0.9197 -> 1.0000   all correct 0.02 -> 1.00   horizon 256 -> 512   last window 0.839 -> 1.000   registers 0.983 -> 1.000
+   length  2048: variable answers 0.6917 -> 1.0000   all correct 0.00 -> 1.00   horizon 256 -> 2048   last window 0.629 -> 1.000   registers 0.923 -> 0.996
+   length  8192: variable answers 0.6292 -> 0.9999   all correct 0.00 -> 0.95   horizon 256 -> 8192   last window 0.621 -> 1.000   registers 0.896 -> 0.995
+   length 32768: variable answers 0.6068 -> 0.9999   all correct 0.00 -> 0.75   horizon 256 -> 32768   last window 0.601 -> 1.000   registers 0.890 -> 0.996
+== seed 1: snapped heads layer 0 head 2 (2 control dims, 3 value dims, 16 codewords, purity 1.000, quant ratio 0.0202, used)
+   length   128: variable answers 1.0000 -> 1.0000   all correct 1.00 -> 1.00   horizon 128 -> 128   last window 1.000 -> 1.000   registers 1.000 -> 1.000
+   length   512: variable answers 0.9836 -> 1.0000   all correct 0.50 -> 1.00   horizon 256 -> 512   last window 0.968 -> 1.000   registers 1.000 -> 1.000
+   length  2048: variable answers 0.5746 -> 1.0000   all correct 0.00 -> 1.00   horizon 256 -> 2048   last window 0.371 -> 1.000   registers 1.000 -> 1.000
+   length  8192: variable answers 0.3979 -> 1.0000   all correct 0.00 -> 1.00   horizon 256 -> 8192   last window 0.302 -> 1.000   registers 0.999 -> 1.000
+   length 32768: variable answers 0.3477 -> 1.0000   all correct 0.00 -> 1.00   horizon 512 -> 32768   last window 0.360 -> 1.000   registers 0.999 -> 1.000
+== seed 2: snapped heads layer 0 head 2 (3 control dims, 6 value dims, 16 codewords, purity 1.000, quant ratio 0.0364, used)
+   length   128: variable answers 1.0000 -> 1.0000   all correct 1.00 -> 1.00   horizon 128 -> 128   last window 1.000 -> 1.000   registers 1.000 -> 1.000
+   length   512: variable answers 0.7760 -> 0.9037   all correct 0.00 -> 0.21   horizon 0 -> 256   last window 0.565 -> 0.812   registers 0.991 -> 0.994
+   length  2048: variable answers 0.3402 -> 0.7774   all correct 0.00 -> 0.00   horizon 0 -> 256   last window 0.151 -> 0.728   registers 0.963 -> 0.984
+   length  8192: variable answers 0.1905 -> 0.7331   all correct 0.00 -> 0.00   horizon 0 -> 256   last window 0.130 -> 0.717   registers 0.939 -> 0.981
+   length 32768: variable answers 0.1488 -> 0.7595   all correct 0.00 -> 0.00   horizon 0 -> 256   last window 0.133 -> 0.761   registers 0.945 -> 0.980
+== seed 3: snapped heads layer 0 head 1 (2 control dims, 3 value dims, 16 codewords, purity 1.000, quant ratio 0.1656, used)
+   length   128: variable answers 1.0000 -> 1.0000   all correct 1.00 -> 1.00   horizon 128 -> 128   last window 1.000 -> 1.000   registers 1.000 -> 1.000
+   length   512: variable answers 0.9781 -> 1.0000   all correct 0.38 -> 1.00   horizon 256 -> 512   last window 0.956 -> 1.000   registers 1.000 -> 1.000
+   length  2048: variable answers 0.8016 -> 1.0000   all correct 0.00 -> 1.00   horizon 256 -> 2048   last window 0.724 -> 1.000   registers 1.000 -> 1.000
+   length  8192: variable answers 0.7678 -> 1.0000   all correct 0.00 -> 1.00   horizon 256 -> 8192   last window 0.757 -> 1.000   registers 1.000 -> 1.000
+   length 32768: variable answers 0.7703 -> 1.0000   all correct 0.00 -> 1.00   horizon 256 -> 32768   last window 0.791 -> 1.000   registers 1.000 -> 1.000
+== seed 4: snapped heads layer 0 head 0 (3 control dims, 10 value dims, 16 codewords, purity 1.000, quant ratio 0.0876, used); layer 0 head 2 (3 control dims, 17 value dims, 16 codewords, purity 0.741, quant ratio 0.1970, used)
+   length   128: variable answers 1.0000 -> 1.0000   all correct 1.00 -> 1.00   horizon 128 -> 128   last window 1.000 -> 1.000   registers 1.000 -> 1.000
+   length   512: variable answers 0.9996 -> 1.0000   all correct 0.97 -> 1.00   horizon 512 -> 512   last window 0.999 -> 1.000   registers 1.000 -> 1.000
+   length  2048: variable answers 0.9963 -> 1.0000   all correct 0.56 -> 1.00   horizon 2048 -> 2048   last window 0.995 -> 1.000   registers 0.999 -> 0.999
+   length  8192: variable answers 0.9957 -> 1.0000   all correct 0.36 -> 1.00   horizon 8192 -> 8192   last window 0.995 -> 1.000   registers 0.998 -> 1.000
+   length 32768: variable answers 0.9955 -> 1.0000   all correct 0.06 -> 1.00   horizon 5376 -> 32768   last window 0.998 -> 1.000   registers 0.997 -> 1.000

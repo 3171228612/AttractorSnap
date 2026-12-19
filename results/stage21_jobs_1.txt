@@ -1,0 +1,6 @@
+stage21sw_v2_eq_s5.txt stage19d_groups.py 5 --name sw --task swap --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+stage21sw_v2_cmd_s5.txt stage19d_groups.py 5 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s5.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+stage21ad_v2_eq_s5.txt stage19d_groups.py 5 --name ad --task perm --long 256 --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+stage21ad_v2_cmd_s5.txt stage19d_groups.py 5 --name ad --task perm --long 256 --heads-from stage19dad_thr0.25_eq_K1024_v2_criteria_s5.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+stage21sw_v2_eq_s8.txt stage19d_groups.py 8 --name sw --task swap --select greedy --at eq --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2
+stage21sw_v2_cmd_s8.txt stage19d_groups.py 8 --name sw --task swap --heads-from stage19dsw_thr0.25_eq_K1024_v2_criteria_s8.json --at cmd --K 1024 --fit-seqs 512 --a-seqs 256 --grid selected --out-tag _v2

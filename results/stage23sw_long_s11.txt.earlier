@@ -1,0 +1,15 @@
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+continuing stage18sw_s11: stages [(128, 16), (256, 32)], 416 optimizer steps per stage, at most 3328, 83 warm-up steps
+stage (128, 16): 1282 tokens per trace, 3 traces x 12 accumulation steps
+step 100  (128 commands, spacing 16, 100 steps in this stage)  loss 0.3113  answers 0.998 (last 0.984)  239s
+step 200  (128 commands, spacing 16, 200 steps in this stage)  loss 0.3101  answers 0.967 (last 0.906)  446s
+step 300  (128 commands, spacing 16, 300 steps in this stage)  loss 0.3093  answers 1.000 (last 1.000)  646s
+step 400  (128 commands, spacing 16, 400 steps in this stage)  loss 0.3427  answers 0.285 (last 0.266)  848s
+step 500  (128 commands, spacing 16, 500 steps in this stage)  loss 0.3098  answers 1.000 (last 1.000)  1056s
+stage (128, 16) ended after 500 steps (18000 traces)
+stage (256, 32): 2434 tokens per trace, 2 traces x 18 accumulation steps
+VRAM 15104 MiB: stopped my WSL process
+Current Python version 3.10 is below the recommended 3.11 version. It is recommended to upgrade to Python 3.11 or higher for the best experience.
+resumed at step 550 (stage 1, 50 steps in it)
+continuing stage18sw_s11: stages [(128, 16), (256, 32)], 416 optimizer steps per stage, at most 3328, 83 warm-up steps
+VRAM 14483 MiB: stopped my WSL process
