@@ -144,7 +144,9 @@ def main():
     make_docx(cover_paras, docx_path)
     verify_docx(docx_path)
 
-    checklist = """# Machine Learning (Springer 10994) Pre-Submission Checklist
+    checklist = """# Machine Learning (Springer 10994) Final Pre-Submission Checklist
+
+All manuscript `[TO_FILL]` placeholders have been filled (`0` remaining in `main.tex`).
 
 ## Verified Compliant Items
 - **Article type (SNAPP portal)**: Select **Research**.
@@ -152,15 +154,13 @@ def main():
 - **Authors & ORCIDs**: `Wuyang Luan` (School of Artificial Intelligence, Jilin University, Changchun, China; `0009-0005-6715-5706`) and `Junhui Li`, Corresponding Author (College of Computer Science, Chongqing University, Chongqing, China; `0009-0001-5681-2273`).
 - **Abstract**: 183 words (within Springer's 150–250 word guideline), self-contained, zero citations/figures.
 - **Keywords**: 6 keywords (within Springer's 4–6 keyword guideline).
-- **Single editable LaTeX file**: `latex_source.zip` now contains a flattened single `main.tex` (all sections, tables, and macros inlined) plus `refs.bib` and `figs/fig1..fig7.pdf`.
-- **Declarations present**: Funding, Competing interests, Ethics approval, Consent to participate, Consent for publication, Data availability, Code availability (`https://github.com/3171228612/AttractorSnap`), Author contributions, Use of generative AI.
+- **Single editable LaTeX file**: `latex_source.zip` contains a flattened single `main.tex` (all sections, tables, and macros inlined) plus `refs.bib` and `figs/fig1..fig7.pdf`.
+- **Declarations complete**: Funding (`Not applicable. No funding was received.`), Competing interests, Ethics approval, Consent to participate, Consent for publication, Data availability, Code availability (`https://github.com/3171228612/AttractorSnap`), Author contributions, Use of generative AI (language polishing, code organization, and data curation).
 - **Reference style**: Author-year (`natbib` `[authoryear,round]` / `plainnat`).
 
-## Remaining Items Before Clicking Submit
-- **Declarations -> Funding**: Replace `[TO_FILL: State funding sources, grant numbers, or state "Not applicable."]` in `main.tex` (and re-run compile/packaging).
-- **Declarations -> Use of generative AI**: Fill Springer Nature's required AI disclosure (or state none used).
-- **Declarations -> Author contributions**: Confirm the drafted contribution wording matches both authors' actual roles.
-- **GitHub Repository**: Confirm `https://github.com/3171228612/AttractorSnap` is set to Public before editors click the link.
+## Portal Upload Steps
+1. Upload `latex_source.zip` (and `manuscript.pdf` if requested for review preview) plus `cover_letter.docx` / `cover_letter.md`.
+2. Confirm `https://github.com/3171228612/AttractorSnap` is set to **Public** and push has completed.
 """
     open(os.path.join(PKG, "TO_FILL_CHECKLIST_ML.md"), "w", encoding="utf-8").write(checklist)
 

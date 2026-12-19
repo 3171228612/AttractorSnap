@@ -31,6 +31,6 @@
 
 ## 4. Author Action Checklist (`[TO_FILL]`) & Style Checks
 - Authors filled: `Wuyang Luan` (School of Artificial Intelligence, Jilin University) and `Junhui Li` (College of Computer Science, Chongqing University, Corresponding Author).
-- Remaining placeholders in `main.tex`: Funding grant statement, confirmation of author contribution roles, and Generative AI disclosure (GitHub URL filled: `https://github.com/3171228612/AttractorSnap`).
+- All `[TO_FILL]` placeholders filled (`Funding`, `Code availability`, `Author contributions`, `Use of generative AI`). Zero remaining placeholders in `main.tex`.
 - `check_draft.py` (all 7 sections): `0 error(s), 0 warning(s), 1 note(s)`. `style_metrics.py`: Abstract `183` words / mean `22.9`w / `4` numbers; Intro `667` words / mean `20.8`w / `3` numbers. `check_figures.py --layout one`: `0 error(s)` (`7` figs, `7` tables for 20-page journal manuscript).
 - **Notes for Limitations (kept out of Abstract/Intro, documented in Sec. 5.8)**: finite tabular codebooks vs product/residual VQ for open-ended state; head-level separability vs low-rank subspace projections; single pretrained family (`80.6M` negative-eigenvalue DeltaNet) pending cross-architecture LLM validation; Python segment-dispatch overhead at `L=4096, batch=8` (`1.89x–4.05x`).
